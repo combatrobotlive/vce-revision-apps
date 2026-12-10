@@ -1,0 +1,1557 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>VCE Geography | Exam Simulator 2027</title>
+<style>
+:root{--navy:#1c2947;--blue:#345586;--gold:#d2a34a;--bg:#f3f6fa;--ink:#1c2947;--muted:#58687d;--line:#d8e0eb;--paper:#fff;--good:#20714f;--radius:12px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:var(--navy);color:white;padding:25px 20px 20px;border-bottom:4px solid var(--gold)}.wrap{max-width:1120px;margin:auto}.head{display:flex;align-items:center;gap:15px;flex-wrap:wrap}h1{font-size:clamp(23px,4vw,34px);line-height:1.2;margin:4px 0}.kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#e8c981;font-weight:700}.sub{font-size:14px;color:#dae3f5;margin-top:6px}.brandlogo{width:60px;height:60px;object-fit:contain;background:white;border-radius:8px;padding:4px}nav{display:flex;gap:8px;flex-wrap:wrap;background:white;padding:12px max(14px,calc((100% - 1120px)/2));border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}button,.button{font:inherit;font-weight:650;cursor:pointer;text-decoration:none;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy);padding:9px 14px;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:42px}button:hover,.button:hover{border-color:var(--blue);background:#e9eff9}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}button.primary,.button.primary,nav button.active{background:var(--blue);color:#fff;border-color:var(--blue)}button.danger{color:#9b2b2b;border-color:#e0b5b5}button:disabled{opacity:.5;cursor:not-allowed}main{max-width:1120px;margin:auto;padding:22px 16px 48px}section.panel,article.panel,.panel{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 16px;box-shadow:0 2px 8px #1c294708}.panel h2,.panel h3{margin:0 0 12px;line-height:1.25}h2{font-size:24px}h3{font-size:19px}p{margin:8px 0 14px}.muted,.small{color:var(--muted)}.small{font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.metric{background:#f6f8fc;border:1px solid var(--line);border-radius:10px;padding:15px}.metric b{font-size:27px;display:block;font-variant-numeric:tabular-nums}.metric span{color:var(--muted);font-size:13px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.field{display:flex;flex-direction:column;gap:5px;margin:9px 0}input,textarea,select{font:inherit;color:var(--ink);border:1px solid #b8c6d9;border-radius:7px;background:#fff;padding:10px;max-width:100%}input[type=number]{width:82px}input[type=color]{width:70px;height:44px;padding:3px}textarea{width:100%;resize:vertical;min-height:100px;line-height:1.55}.notice{border-left:4px solid var(--gold);padding:11px 14px;background:#fff9ed;border-radius:0 8px 8px 0;margin:12px 0}.status{font-size:13px;padding:6px 10px;border-radius:20px;background:#edf2f9;white-space:nowrap;font-weight:700}.status.good{background:#e6f4eb;color:var(--good)}.status.warn{background:#fff1d4;color:#82530b}.timer{font-variant-numeric:tabular-nums;font-size:27px;font-weight:750;letter-spacing:.04em}.progress{height:9px;border-radius:10px;background:#e2e8f0;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:var(--blue)}.qnav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.qnav button{min-width:43px;padding:6px}.qnav .done{background:#e7f3e9;color:#23613d}.qnav .selected{outline:3px solid var(--gold);outline-offset:1px}.part{border-top:1px solid var(--line);padding:15px 0;margin-top:9px}.part .stem{font-weight:600;white-space:pre-wrap}.marks{white-space:nowrap;color:var(--muted);font-weight:600;font-size:13px}.examgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;align-items:start}.databook{position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto}.fig{margin:10px 0 18px;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff}.fig img{display:block;width:100%;height:auto}.fig figcaption{font-size:13px;color:var(--muted)}.fig button{margin-top:6px}.guide{background:#eef5ef;border-left:4px solid #408159;padding:12px 14px;margin:12px 0;white-space:pre-wrap}.answer{background:#f5f7fb;border:1px solid var(--line);padding:11px;border-radius:7px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:40px}.sketch{width:100%;max-width:620px;height:auto;aspect-ratio:2/1;border:1px solid #adbdd0;border-radius:7px;touch-action:none;background:#fff}.sketch-preview{max-width:100%;border:1px solid var(--line)}.table{border-collapse:collapse;width:100%}.table th,.table td{border-bottom:1px solid var(--line);text-align:left;padding:9px;vertical-align:top}.table th{background:#f0f3f8}footer{max-width:1120px;margin:auto;padding:10px 16px 28px;color:var(--muted);font-size:12px}a{color:var(--blue)}[hidden]{display:none!important}#printArea{display:none}.code{font:14px ui-monospace,monospace;overflow-wrap:anywhere}.log{font:13px ui-monospace,monospace;white-space:pre-wrap;max-height:320px;overflow:auto}.dialog{border:0;border-radius:12px;width:min(900px,94vw);box-shadow:0 8px 45px #0005}.dialog::backdrop{background:#15223e99}.dialog img{width:100%;height:auto}.printline{border-bottom:1px solid #aaa;height:23px}.noWrap{white-space:nowrap}.paperheading{border-bottom:2px solid #1c2947;padding-bottom:12px}.print-q{break-inside:avoid}.print-figure{break-inside:avoid}.print-figure img{max-width:95%;height:auto;display:block;margin:8px auto}.print-sketch{border:1px solid #999;height:130px}.print-guide{border-left:3px solid #555;padding-left:10px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:780px){.examgrid{grid-template-columns:1fr}.databook{position:static;max-height:none}.panel{padding:15px!important}nav{position:static}main{padding:12px 10px 30px}.timer{font-size:23px}.table{font-size:13px}.table th,.table td{padding:6px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:11px}.metric b{font-size:22px}}@media print{body{background:#fff;color:#111;font:12pt/1.35 Arial,sans-serif}header,nav,main,footer,dialog{display:none!important}#printArea{display:block!important;margin:0;padding:0}.print-q h3{font-size:15pt;margin-top:18px}.print-q p{margin:8px 0}.print-figure{break-inside:avoid}.page-break{break-before:page}.printline{height:22px}.paperheading h1{font-size:24pt}.print-brand{max-height:52px;max-width:100px;float:right}@page{size:A4;margin:15mm}}
+</style>
+<script id="vce-hosted-analytics">(function(){'use strict';const l=window.location;if(l.protocol!=='https:'||l.hostname!=='combatrobotlive.github.io'||l.pathname!=='/vce-revision-apps/vce-geography-exam.html')return;window.goatcounter={path:()=>l.pathname,title:()=> 'VCE Geography — Exam Simulator',no_events:true,referrer:()=>{try{return document.referrer?new URL(document.referrer).origin:''}catch(e){return ''}}};const s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://vce-revision-apps.goatcounter.com/count');document.head.appendChild(s)})();</script>
+<script id="exam-bank" type="application/json">{
+ "version": "GEO27-E1",
+ "topics": [
+  "U3 AOS1 · Land cover change",
+  "U3 AOS2 · Land use change",
+  "U4 AOS1 · Population dynamics",
+  "U4 AOS2 · Population issues and challenges"
+ ],
+ "slots": [
+  6,
+  8,
+  8,
+  8,
+  10,
+  8,
+  8,
+  6,
+  8,
+  10
+ ],
+ "pools": [
+  [
+   {
+    "id": "EX01-01",
+    "family": "EX01-01",
+    "title": "Biomes and climate",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain two controls on the broad global distribution of forests, grasslands and tundra.",
+      "guide": "2 marks: climate (temperature/precipitation) controls growing season and water availability, with example; 2: soil, elevation or disturbance controls cover, with example.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why natural wetlands can be concentrated along low-lying river valleys.",
+      "guide": "1: low relief or high water table permits water accumulation; 1: repeated inundation or poor drainage sustains wetland vegetation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX01-02",
+    "family": "EX01-02",
+    "title": "Land cover through time",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Compare the land cover of high northern latitudes at the Last Glacial Maximum and the Holocene warm period, explaining one driver of change.",
+      "guide": "1: more extensive land ice during LGM; 1: retreat and vegetation expansion in warmer period; 2: temperature/orbital forcing and altered accumulation/ablation or biome suitability.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how lower sea level during a glacial period changes the distribution of exposed land.",
+      "guide": "1: water stored on land in ice sheets lowers sea level; 1: shallow continental shelves become exposed, extending land area.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX01-03",
+    "family": "EX01-03",
+    "title": "Spatial associations",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Distinguish land cover from land use using one named type of landscape.",
+      "guide": "1: physical surface material or vegetation; 1: human purpose/activity, illustrated with a consistent example.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Compare the environmental conditions associated with tundra and tropical rainforest. Explain how two of these conditions influence vegetation.",
+      "guide": "2: appropriate contrasts in temperature, precipitation, season length or soils; 2: linked mechanisms such as frozen soil limiting rooting and warmth/moisture supporting year-round growth.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX01-04",
+    "family": "EX01-04",
+    "title": "Climate and terrain",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Describe a broad latitudinal pattern in the distribution of permanent land ice.",
+      "guide": "1: concentrated at high latitudes; 1: also high-elevation mountain environments away from poles.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how latitude and elevation affect the location of the boundary between forest and alpine or tundra vegetation.",
+      "guide": "2: lower solar energy and shorter growing season towards poles; 2: temperature generally decreases with elevation, reducing growing season and limiting trees.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX01-05",
+    "family": "EX01-05",
+    "title": "Land-cover transitions",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Identify two natural characteristics that distinguish a grassland from a closed forest.",
+      "guide": "1 each: grasses dominate rather than trees, lower/less continuous tree canopy, or valid related physical contrast.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how a change in precipitation and a change in fire frequency could alter the distribution of grassland and forest.",
+      "guide": "2: water limitation reduces tree establishment or increased moisture supports trees; 2: frequent fire can suppress tree recruitment where grasses recover, with relevant conditions.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX02-01",
+    "family": "EX02-01",
+    "title": "Forest conversion drivers",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain how road expansion and international demand for agricultural commodities can interact to cause Amazon forest conversion.",
+      "guide": "2: road access lowers transport costs and opens previously remote land; 2: commodity demand raises expected returns and encourages conversion; spatial interaction along roads.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For a named deforestation location you have studied, analyse how the pattern of clearing affects one ecosystem process. Support your explanation with specific evidence.",
+      "guide": "1: accurate case location and spatial pattern; 1: relevant evidence with date/scale; 2: linked process such as fragmentation reducing connectivity, or runoff/erosion.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX02-02",
+    "family": "EX02-02",
+    "title": "Fire and forest conversion",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain how drought and land management can interact to increase forest loss in a tropical region.",
+      "guide": "2: drought dries fuel and stresses trees; 2: ignition, logging or fragmentation increases fire vulnerability and can produce persistent conversion.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Using your studied forest-loss location, analyse how an economic activity and an environmental condition reinforce forest loss.",
+      "guide": "1 each: specific economic activity and environmental condition; 2: linked reinforcing mechanisms with place-specific evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX02-03",
+    "family": "EX02-03",
+    "title": "Forest impacts",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For your studied deforestation location, explain one impact at the local scale and one at a wider scale. Use location-specific evidence.",
+      "guide": "2: local example such as soil loss, biodiversity or livelihoods with mechanism; 2: regional/global example such as moisture recycling or greenhouse gas emissions, supported by evidence.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Discuss a conflict between two stakeholders affected by this change at your selected location.",
+      "guide": "1 each: two specific stakeholder interests; 1: explanation of conflict over land, tenure, jobs or conservation; 1: case evidence illustrating why the conflict matters.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX02-04",
+    "family": "EX02-04",
+    "title": "Deforestation response scales",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Distinguish a local and a national response to deforestation in your chosen location and explain how each addresses a cause or impact.",
+      "guide": "2: local mechanism e.g. community forest management or restoration; 2: national mechanism e.g. protected areas, supply-chain enforcement or tenure; relate to actual case.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how the spatial distribution of deforestation makes one of these responses difficult to implement. Use evidence from your location.",
+      "guide": "1: pattern such as dispersed frontier clearing; 1: relevant evidence; 2: linked monitoring, enforcement, tenure or access challenge.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX02-05",
+    "family": "EX02-05",
+    "title": "Interconnected forest change",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Name a studied deforestation location and describe the spatial extent of change.",
+      "guide": "1: precise location; 1: accurate spatial description supported by a mapped or quantified example.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Analyse two interconnected causes of deforestation at that location and discuss how one resulting impact varies across scales.",
+      "guide": "2: two documented causes with links; 2: causal mechanism between causes and clearing pattern; 2: specific impact at two scales supported by case evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX02-06",
+    "family": "EX02-06",
+    "title": "Forest monitoring",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "A remote sensing map shows a 12% loss of tree cover. Explain two checks needed before concluding that permanent deforestation occurred.",
+      "guide": "2: match season, cloud cover, resolution/classification and dates; 2: compare repeated imagery/ground observations and distinguish harvest, fire or regrowth from conversion.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For your studied location, explain how an additional geospatial dataset could help identify which people or environments are most affected by forest conversion.",
+      "guide": "1: appropriate dataset, e.g. tenure, settlement, habitat or catchment; 1: map overlay/comparison procedure; 2: explain differentiated exposure and a data limitation using the named place.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX03-01",
+    "family": "EX03-01",
+    "title": "Glacier loss by zone",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "ice-change",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare glacier area loss in two zones.",
+      "guide": "2: low valley 24 vs high basin 5 with contrast",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain a physical mechanism.",
+      "guide": "2: warmer lower elevation can raise ablation",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate what extra evidence is needed to assess mass loss.",
+      "guide": "2: initial area/ice thickness or elevation change needed; area alone is insufficient.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why glacial meltwater can change seasonal water availability downstream.",
+      "guide": "1: increased melt can initially increase warm-season flows; 1: depleted ice storage can later reduce dry-season supply.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX03-02",
+    "family": "EX03-02",
+    "title": "Glacier trends",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "ice-trend",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare total losses of X and Y.",
+      "guide": "2: X lost 40 km², Y lost 9 km²",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe the trend after 2010.",
+      "guide": "2: X declined much more steeply after 2010, Y gradual decline",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why different glacier trends may occur.",
+      "guide": "2: accumulation, elevation/aspect/debris or ocean exposure affects mass balance, area alone cannot isolate cause.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why loss of grounded ice contributes to sea-level rise.",
+      "guide": "1: ice mass was stored on land; 1: meltwater or ice discharged to the ocean adds water mass.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX03-03",
+    "family": "EX03-03",
+    "title": "Catchment adaptation",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "ice-adapt",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Identify two outcomes.",
+      "guide": "2: exposed homes 120→40, supply 450→510 ML",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why a remaining risk matters.",
+      "guide": "2: remaining exposure/shortfall affects safety or demand",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate the response against targets.",
+      "guide": "2: partial effectiveness, targets unmet and $6m exceeds $5m budget; justify.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Identify one geospatial input that would improve estimates of the remaining exposure and explain its use.",
+      "guide": "1: current elevation, lake extent or building locations; 1: overlay/inundation model or identify buildings in hazard zones.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX03-04",
+    "family": "EX03-04",
+    "title": "Different rates of ice retreat",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain why two mountain glaciers at similar latitude may have different rates of retreat.",
+      "guide": "2: elevation/aspect/debris cover affect melt energy; 2: differing snowfall or topography affects accumulation/flow. Link each to net mass balance.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "With reference to a glacier or ice-sheet region studied in class, explain how one natural and one human-influenced process affect ice mass balance.",
+      "guide": "2: natural process such as snowfall, circulation or terrain affecting accumulation/ablation; 2: greenhouse-driven warming or soot reducing albedo with a mechanism and location-specific evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX03-05",
+    "family": "EX03-05",
+    "title": "Ice change evidence",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "A satellite-derived glacier area shrinks. Explain two limitations of using area alone to infer mass loss.",
+      "guide": "2: thickness may change with little outline change; 2: seasonal snow/debris can obscure boundaries or calving/front movement may not reflect total balance; use repeat elevation or mass balance.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For a glacier or ice-sheet location you studied, explain one social or economic impact and one environmental impact of ice loss. Use named evidence from your own case.",
+      "guide": "2: named place plus mechanism linking ice loss to water supply, infrastructure or livelihoods; 2: named evidence and linked ecosystem, sea-level or geomorphic impact. No invented statistics.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX04-01",
+    "family": "EX04-01",
+    "title": "Forest conservation evidence",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "forest-response",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Quantify the local change.",
+      "guide": "2: reserve loss fell 24 km²/yr (42 to 18)",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain a possible unintended spatial effect.",
+      "guide": "2: nearby loss rose 11, possible displacement/leakage, not proven",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate the programme against two criteria.",
+      "guide": "2: ecological gain but income fell/nearby loss rose; qualified judgement and need for broader monitoring.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Suggest how the monitoring boundary could be changed to test the unintended effect.",
+      "guide": "1: include the reserve and surrounding comparable land; 1: compare changes against baseline/control to test displacement.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX04-02",
+    "family": "EX04-02",
+    "title": "Clearing frontier",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "forest-pair",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate the number of forest cells lost.",
+      "guide": "2: forest declined from 16 to 10 cells, loss of 6",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe the spatial direction of clearing.",
+      "guide": "2: clearing expanded westward from eastern edge, deeper penetration in second and fourth rows",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how the map could be used with another dataset to test a cause.",
+      "guide": "2: overlay roads/land ownership/commodity sites and test timing, with ground verification.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain one limitation of treating each mapped cell as entirely forest or entirely cleared.",
+      "guide": "1: mixed pixels/partial cover can occur; 1: coarse resolution can hide fragmentation or underestimate small clearings.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX04-03",
+    "family": "EX04-03",
+    "title": "Global forest response",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Name a global response to deforestation and outline its objective.",
+      "guide": "1: actual response such as REDD+; 1: accurate objective, e.g. reduce emissions from forest loss.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Using the global forest response studied in class (e.g. REDD+), explain its mechanism and evaluate it using effectiveness, equity and permanence.",
+      "guide": "2: mechanism such as results-based finance and forest monitoring; 2: credible reduction relative to baseline and leakage/permanence limitations; 2: rights/benefit sharing and justified overall judgement with case evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX04-04",
+    "family": "EX04-04",
+    "title": "Climate mitigation and glaciers",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Distinguish adaptation and mitigation in relation to glacier retreat.",
+      "guide": "1: adaptation reduces harm from impacts; 1: mitigation addresses drivers such as greenhouse gas emissions.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Using a global response to the impacts or drivers of glacier and ice-sheet melt studied in class (e.g. Paris Agreement mitigation), explain its mechanism and evaluate its likely effectiveness.",
+      "guide": "2: collective emissions commitments and reporting or relevant response mechanism; 2: achievements/limits such as ambition, implementation, delayed ice response; 2: criteria-based judgement supported by actual case evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX04-05",
+    "family": "EX04-05",
+    "title": "Forest loss near infrastructure",
+    "topic": "U3 AOS1 · Land cover change",
+    "context": "",
+    "figure": "forest-loss",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Describe two spatial contrasts.",
+      "guide": "2: road edge 32 vs interior 6; reserve 4 vs river 18, or another accurate contrast",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain a plausible cause of the pattern.",
+      "guide": "2: access/market expansion and clearing",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Identify a GIS layer and explain how to test the cause.",
+      "guide": "2: overlay roads or land tenure and assess change with controls, association not causation.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how a targeted response could address the spatial pattern shown.",
+      "guide": "1: prioritise high-loss road-edge corridors for enforcement, restoration or land-use control; 1: connect to the observed higher loss or access mechanism.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX05-01",
+    "family": "EX05-01",
+    "title": "Fieldwork: investigating a change",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Name the location of your fieldwork investigation and specify the land-use transition that you investigated.",
+      "guide": "1: specific location; 1: prior and new/planned land use.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how two primary-data collection methods helped answer your geographical research question.",
+      "guide": "2 per method: name an actual technique and explain how its spatial/temporal data address the research question. Use your own evidence.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate one positive and one negative impact on people or the environment using your fieldwork evidence.",
+      "guide": "2 per impact: relevant finding, explicit evidence, mechanism and qualified judgement. Recognise differing stakeholders or spatial scale.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX05-02",
+    "family": "EX05-02",
+    "title": "Fieldwork: mapping redevelopment",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "State your fieldwork site and the specific land-use change.",
+      "guide": "1: location; 1: accurate change from/to.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Draw a labelled sketch map showing the location of the change and two significant geographical characteristics. Include orientation and an appropriate legend or labels.",
+      "guide": "1: recognisable layout and change location; 1: orientation; 1 each: two accurately positioned and labelled characteristics.",
+      "draw": true
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how the two characteristics shown in your sketch influenced the change or its impacts.",
+      "guide": "2 each: characteristic and a defensible mechanism supported by case evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX05-03",
+    "family": "EX05-03",
+    "title": "Fieldwork: reliability",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "State the geographical research question and identify your fieldwork location.",
+      "guide": "1: specific, testable research question; 1: named place.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Compare one primary and one secondary dataset used in your investigation. Explain how each supported your analysis of land-use change.",
+      "guide": "2 per dataset: describe actual source, information and contribution to analysis.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate two limitations of the evidence collected and propose an improvement for each.",
+      "guide": "2 each: concrete limitation affecting validity/reliability and a matched feasible improvement, e.g. repeat counts at matched times.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX05-04",
+    "family": "EX05-04",
+    "title": "Fieldwork: human and environmental factors",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Identify the study site and the stage of the land-use change (completed, underway or planned).",
+      "guide": "1: specific location; 1: accurate stage and change.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Analyse how one physical and one human characteristic of the site influenced the change.",
+      "guide": "2 per characteristic: named evidence and linked mechanism.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate how the change affects two different groups of people. Support each point with geographical evidence.",
+      "guide": "2 each: named stakeholder, effect and evidence with qualified judgement.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX05-05",
+    "family": "EX05-05",
+    "title": "Fieldwork: spatial evidence",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "State the location and one conclusion reached in your land-use investigation.",
+      "guide": "1: named site; 1: defensible conclusion linked to research question.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Describe a spatial representation (such as a GIS map or field sketch) you produced and explain how it supported the conclusion.",
+      "guide": "1: name representation and mapped variable; 1: explain mapped pattern; 2: interpret pattern with actual evidence and link to conclusion.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate whether the evidence establishes that the land-use change caused the observed outcome.",
+      "guide": "1: identify association; 1: consider confounding influence; 1: compare or repeat data to test cause; 1: qualified conclusion based on own data.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX05-06",
+    "family": "EX05-06",
+    "title": "Fieldwork: transfer to an unfamiliar site",
+    "topic": "U3 AOS2 · Land use change",
+    "context": "",
+    "figure": "redevelop-pair",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Count industrial cells before and after.",
+      "guide": "2: industry 8 to 2 cells",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe two spatial changes.",
+      "guide": "2: housing expands centrally; park expands in southwest, river unchanged",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain one benefit and one possible cost of the change.",
+      "guide": "2: new housing/park access versus lost industrial jobs or service pressure, with mechanism.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Compare one impact shown or suggested by the maps with an impact at your own named fieldwork site. Use specific evidence from your investigation.",
+      "guide": "1: name actual fieldwork location/change; 1: relevant map-based impact; 1: specific evidence of own site impact; 1: explicit similarity or difference and explanation.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX06-01",
+    "family": "EX06-01",
+    "title": "Demographic transition and migration",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "dtm-five",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Identify the stage with highest natural increase.",
+      "guide": "2: stage 2 (38−14=24 per 1,000)",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Calculate natural change in stages 4 and 5 per 1,000.",
+      "guide": "2: stage 4 +1, stage 5 −5",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate one reason actual populations may not follow the model.",
+      "guide": "2: migration, policy, shocks or differing historical development affect change; model generalises.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how net immigration can alter total population growth in a country experiencing stage 5 natural change.",
+      "guide": "1: immigration exceeds emigration; 1: if positive net migration exceeds natural decrease total population grows.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX06-02",
+    "family": "EX06-02",
+    "title": "Historical population growth",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "world-growth",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare the absolute growth in 1850–1900 and 1950–2000.",
+      "guide": "2: approximately 0.5 billion vs 3.6 billion",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain two reasons for the acceleration.",
+      "guide": "2: mortality decline through sanitation/medicine/food and continued high fertility/population momentum",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Discuss one uncertainty of the projection.",
+      "guide": "2: assumptions about future fertility, life expectancy and shocks vary; not a confirmed forecast.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain one way age structure creates population momentum after fertility declines.",
+      "guide": "1: a large cohort enters reproductive ages; 1: total births can remain high despite fewer births per woman.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX06-03",
+    "family": "EX06-03",
+    "title": "Population distribution and density",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Describe two contrasting broad global population distribution patterns and explain one physical and one human influence on them.",
+      "guide": "1: dense South/East Asian or major river/coastal regions; 1: sparse deserts, high mountains or polar areas; 1: physical factor linked to pattern; 1: historical settlement, employment or infrastructure linked to pattern.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain why a choropleth map of national population density can hide important internal distribution differences.",
+      "guide": "1: country averages conceal local concentrations; 1: cities/corridors may be dense amid sparse hinterland; 1: boundaries/aggregation affect pattern; 1: use finer-scale grid or local density data.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX06-04",
+    "family": "EX06-04",
+    "title": "Population projections and resources",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Distinguish a projection of global population from a prediction with certainty and explain two sources of uncertainty in 21st-century projections.",
+      "guide": "1: projections depend on assumptions; 1: future fertility differs; 1: mortality/life expectancy may change; 1: policy, shocks or migration affect regional totals. Explain any two factors.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate the claim that population growth alone causes food insecurity. Use a Malthusian idea and a counterargument.",
+      "guide": "2: population pressure can exceed food/resource capacity, with mechanism; 2: distribution, poverty, technology, consumption or conflict also shape access; qualified judgement.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX06-05",
+    "family": "EX06-05",
+    "title": "Demographic transition in practice",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Compare natural increase in stages 2 and 4 of the five-stage DTM and explain one limitation of using it to classify every country.",
+      "guide": "1: stage 2 high births and falling deaths; 1: rapid increase versus stage 4 low rates and small natural increase; 2: model simplifies history and omits migration or varied political/economic trajectories.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain why a stage 5 population can still grow overall and why its crude death rate may be higher despite advanced healthcare.",
+      "guide": "2: positive net migration can exceed negative natural increase; 2: ageing increases proportion at ages with higher mortality despite high life expectancy.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX06-06",
+    "family": "EX06-06",
+    "title": "Resources and demographic change",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain a Malthusian positive check and preventive check, then identify a limitation of the model.",
+      "guide": "1: positive check raises deaths (e.g. famine); 1: preventive check lowers births; 2: innovation, fertility transitions or unequal access alter resource/population relationship, explain.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain why global population growth accelerated after the mid-20th century and why growth rates have subsequently slowed in many regions.",
+      "guide": "2: improvements in sanitation, medicine, food and child survival lowered mortality while fertility remained high; 2: urbanisation, education, contraception and changing family preferences lowered fertility.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX07-01",
+    "family": "EX07-01",
+    "title": "Origins and destinations",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain one economic impact on a source region and one social impact on a destination region when working-age adults move abroad.",
+      "guide": "2: remittances support income or skilled-worker loss reduces capacity; 2: receiving communities gain workforce/cultural diversity or face integration/housing needs, with mechanism.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Using a named example, explain how one push factor and one pull factor shape a migration flow.",
+      "guide": "1: specific origin/destination; 1: appropriate push factor; 1: pull factor; 1: clear connection to direction or scale of movement.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX07-02",
+    "family": "EX07-02",
+    "title": "Forced displacement",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Explain how forced internal displacement after a prolonged drought may change population distribution and environmental pressure.",
+      "guide": "2: movement from affected rural areas concentrates population in safer settlements; 2: higher demand for water, shelter and sanitation can intensify local environmental stress.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Compare forced and voluntary movement using two named origin–destination examples. Explain why the distinction may be complex.",
+      "guide": "2: two valid examples with distinguishing motives; 2: constrained choices, overlapping pressures or mixed drivers explained using evidence.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX07-03",
+    "family": "EX07-03",
+    "title": "Age-selective migration",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "migration-ages",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate net migration for two age groups.",
+      "guide": "2: 0–14 +700; 15–64 +5,200; 65+ −300, any two",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe the age selectivity.",
+      "guide": "2: strongly working-age positive, older negative",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain one possible consequence for the destination and one for origins.",
+      "guide": "2: destination labour supply and source skill loss/remittances or dependency changes.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why the figures cannot establish whether migration was permanent.",
+      "guide": "1: annual counts show movements over one period; 1: duration, return movements or individual histories are not given.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX07-04",
+    "family": "EX07-04",
+    "title": "Migration scales",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Compare internal rural-to-urban migration and international labour migration using one named example of each.",
+      "guide": "1 each: accurate origin/destination and scale; 2: explicit comparison of drivers or distance/border/impacts.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Analyse one consequence of each flow for the origin region.",
+      "guide": "2 each: specific consequence and linked mechanism, e.g. remittances or labour shortages; evidence appropriate to each example.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX07-05",
+    "family": "EX07-05",
+    "title": "Population redistribution",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Distinguish immigration and emigration from the viewpoint of a destination country.",
+      "guide": "1: immigration enters the country; 1: emigration leaves it.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "A country gained 70,000 immigrants and lost 50,000 emigrants during one year. Calculate its net migration.",
+      "guide": "1: subtract emigrants from immigrants; 1: +20,000 people.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain two ways age-selective migration can affect the distribution of services in receiving regions.",
+      "guide": "2 each: demographic mechanism and linked service consequence, such as young adults creating childcare demand or older migrants requiring healthcare.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX08-01",
+    "family": "EX08-01",
+    "title": "Young age structure",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "youth-pyramid",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate the share aged 0–14.",
+      "guide": "2: 17+16=33%",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe the shape and infer a fertility trend.",
+      "guide": "2: broad base, tapering, consistent with high recent fertility/young structure",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain one likely service demand and one limitation of the inference.",
+      "guide": "2: schools/child health demand and age structure alone cannot establish exact fertility or migration.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX08-02",
+    "family": "EX08-02",
+    "title": "Ageing structure",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "age-pyramid",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate the share aged 60+.",
+      "guide": "2: 9+10+7+10=36%",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Describe one age and one sex contrast.",
+      "guide": "2: narrower 0–14 than 45–59; female share exceeds male at 75+ (10 vs 7)",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain a possible policy implication and a limitation.",
+      "guide": "2: aged care/accessible services; migration and mortality data needed for causal explanation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX08-03",
+    "family": "EX08-03",
+    "title": "Natural change and migration",
+    "topic": "U4 AOS1 · Population dynamics",
+    "context": "",
+    "figure": "dtm-rates",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate natural increase in A and C per 1,000.",
+      "guide": "2: A 26; C −4",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Justify a likely DTM stage for each.",
+      "guide": "2: A stage 2 consistent with high birth/low death, C stage 5 low births below deaths",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why C may still grow.",
+      "guide": "2: +6 net migration offsets −4 natural change to +2 per 1,000.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX08-04",
+    "family": "EX08-04",
+    "title": "Regional growth pressures",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": "growth-regional",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare rates and urbanisation.",
+      "guide": "2: capital 4.2%,88% urban vs dry north 1.4%,19%",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain why the capital region may grow faster.",
+      "guide": "2: labour/education attraction, migration and/or natural increase, not proved",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate the usefulness of these data for targeting services.",
+      "guide": "2: population and rates reveal growth pressure but age structure, neighbourhood access and projections needed.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX08-05",
+    "family": "EX08-05",
+    "title": "Regional ageing patterns",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": "age-regional",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Describe two geographic contrasts.",
+      "guide": "2: mountain 43% older vs metro 23%, clinic 51 vs 91%",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how migration may contribute to ageing.",
+      "guide": "2: negative migration may selectively remove younger people, cannot establish age of migrants from table",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Recommend and evaluate an appropriate spatial strategy.",
+      "guide": "2: target remote clinics/mobile care using travel-time data and assess access/cost/outcomes.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX09-01",
+    "family": "EX09-01",
+    "title": "Growth drivers and education",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For the growing-population country studied in class (for example, Niger), explain two causes of its population growth using country-specific evidence.",
+      "guide": "2: relevant fertility driver such as childbearing preferences, education or contraception access; 2: mortality decline/young age structure/momentum or migration, mechanisms and actual case evidence.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For this same country, evaluate a real response to pressure on education services. Use a criterion of effectiveness and evidence of outcomes.",
+      "guide": "1: name actual response and explain target; 1: link to education pressure; 1: relevant measured outcome or coverage evidence; 1: reasoned judgement and limitation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX09-02",
+    "family": "EX09-02",
+    "title": "Uneven growth and equity",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For your growing-population country, describe where rapid growth or its impacts are concentrated and explain two resulting challenges.",
+      "guide": "1: specific location/region pattern; 1: named evidence; 1 each: linked housing, employment, education, water, health or environmental challenge. Use actual case data.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Compare two responses to a population issue within your growing-population country. Use a criterion of effectiveness and one of equity.",
+      "guide": "2: accurately identify two real strategies and mechanisms; 2: compare measured outcomes/coverage and barriers for underserved groups; supported judgement using case data.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX09-03",
+    "family": "EX09-03",
+    "title": "Growth and the environment",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Using your growing-population country, explain how population trends contribute to an environmental issue. Support your answer with evidence from two scales.",
+      "guide": "1: name country and trend; 1: identify environmental issue; 2: causal link supported by local/regional and national evidence.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Evaluate a strategy implemented in that country to reduce the issue.",
+      "guide": "1: accurate strategy; 1: mechanism; 1: evidence of effectiveness; 1: justified conclusion considering an environmental or social limitation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX09-04",
+    "family": "EX09-04",
+    "title": "Services in a growing population",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Using your named growing-population country, describe the change in its age structure and analyse how it affects healthcare or housing demand.",
+      "guide": "1: named country; 1: specific age-structure trend/evidence; 2: mechanism linking age structure to service or housing demand.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "Explain how geospatial data could support a real or proposed strategy to respond to this demand. Evaluate one limitation.",
+      "guide": "1: identify strategy and dataset; 1: explain spatial targeting; 1: evaluate limitation such as informal settlement undercount; 1: link to case geography.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX09-05",
+    "family": "EX09-05",
+    "title": "Responses and growth evidence",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": "growth-policy",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare reach and geographic equity.",
+      "guide": "2: B reaches 81% vs 72%, rural 75% vs 46%",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain how the two strategies address different population challenges.",
+      "guide": "2: A supports reproductive choice/health, B meets education demand",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate which is more effective, noting a limitation of the data.",
+      "guide": "2: conditional judgement using cost and aims, need outcome measures not just reach; unlike aims prevent simple rank.",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Name a growing-population country you studied and explain one factor that would affect whether either strategy transfers successfully there.",
+      "guide": "1: country with relevant specific factor; 1: mechanism relating to access, funding, culture or governance.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX09-06",
+    "family": "EX09-06",
+    "title": "Age structure sketch",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For your named country with a growing population, sketch a representative population pyramid and annotate two features that indicate its demographic situation.",
+      "guide": "1: axes and age/sex labels; 1: plausible shape; 1 each: two valid annotated features linked to case evidence.",
+      "draw": true
+     },
+     {
+      "marks": 4,
+      "stem": "Analyse how those features create two distinct issues or opportunities for that country.",
+      "guide": "2 each: linked demographic mechanism and specific issue or opportunity with case evidence.",
+      "draw": false
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "EX10-01",
+    "family": "EX10-01",
+    "title": "Ageing and policy",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For the ageing-population country studied in class (for example, Japan), explain two causes of ageing using country-specific evidence.",
+      "guide": "2: low fertility linked to family costs, work or preferences; 2: longevity or selective migration/age structure, mechanism and actual case evidence.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Evaluate a strategy implemented in the same country to address one consequence of ageing. Use at least two criteria and evidence from your case study.",
+      "guide": "2: named strategy and mechanism linked to a specific consequence; 2: evaluate against two relevant criteria such as outcomes, access, sustainability or cost using specific evidence; 2: balanced judgement recognising limitation and geographic variation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX10-02",
+    "family": "EX10-02",
+    "title": "Regional ageing and service provision",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For your ageing-population country, compare ageing in two regions and explain how population movement can contribute to the difference.",
+      "guide": "2: named regional contrast supported by case data; 2: youth/working-age outmigration or migrant concentration changes denominator and age structure.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Compare two strategies implemented to meet service needs in the same country. Justify which is more suitable for one named region.",
+      "guide": "2: two actual strategies and mechanisms; 2: compare using evidence of reach, outcomes or cost; 2: region-specific judgement and limitation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX10-03",
+    "family": "EX10-03",
+    "title": "Ageing and labour markets",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "For the ageing country you have studied, analyse how changing age structure influences the size and composition of its workforce.",
+      "guide": "1: country and relevant age evidence; 1: relationship to working-age share; 2: linked impacts of retirement, participation, migration or sectoral demand.",
+      "draw": false
+     },
+     {
+      "marks": 6,
+      "stem": "Discuss the effectiveness of one real workforce response and one real care response implemented in that country.",
+      "guide": "2: describe both strategies and mechanisms; 2: assess specific outcome evidence; 2: comparison/qualified judgement using relevant criteria and actual geographic context.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX10-04",
+    "family": "EX10-04",
+    "title": "Spatial equity in aged care",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": "age-policy",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Compare waiting-time improvement.",
+      "guide": "2: home −18 days vs facility −23",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Analyse differences in equity and cost.",
+      "guide": "2: rural coverage 66 vs 30%, costs $8k vs $21k",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate which should be prioritised for rural residents.",
+      "guide": "2: home care likely more accessible/cost-effective for suitable patients, facility needed for complex care; quality/case mix evidence required.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For your named ageing-population country, evaluate whether a similar home-care strategy would address a specific spatial disparity. Use real case evidence.",
+      "guide": "1: named country and spatial disparity; 1: case evidence; 1: mechanism of home care; 1: justified conditional judgement including limitation.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX10-05",
+    "family": "EX10-05",
+    "title": "Service access and population change",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": "age-care",
+    "parts": [
+     {
+      "marks": 2,
+      "stem": "Calculate care places per 1,000 older people for the mountain area (nearest whole number) and metro core.",
+      "guide": "2: mountain 42, metro 108 per 1,000",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Explain the spatial disparity.",
+      "guide": "2: mountain also 61 vs 14 min travel, dispersed settlement or service economies",
+      "draw": false
+     },
+     {
+      "marks": 2,
+      "stem": "Evaluate a geographically targeted response.",
+      "guide": "2: mobile/home care or transport targeted to underserved areas, assess staff/cost and actual care needs.",
+      "draw": false
+     },
+     {
+      "marks": 4,
+      "stem": "For your own ageing-country example, explain one reason services are geographically uneven and evaluate one existing response.",
+      "guide": "1: named region and case evidence; 1: linked cause of disparity; 1: actual response; 1: justified evaluation using a relevant criterion.",
+      "draw": false
+     }
+    ]
+   },
+   {
+    "id": "EX10-06",
+    "family": "EX10-06",
+    "title": "Ageing population structure",
+    "topic": "U4 AOS2 · Population issues and challenges",
+    "context": "",
+    "figure": null,
+    "parts": [
+     {
+      "marks": 4,
+      "stem": "Sketch and annotate the population structure of your named ageing country, showing two features supported by evidence from your case.",
+      "guide": "1: labelled age and sex axes; 1: appropriate shape; 1 each: two accurate annotated features.",
+      "draw": true
+     },
+     {
+      "marks": 6,
+      "stem": "Evaluate how two policies in that country address different challenges associated with ageing.",
+      "guide": "2: describe two actual policies and link to different challenges; 2: evaluate using actual evidence and relevant criteria; 2: justified comparison, limitations and differentiated effects.",
+      "draw": false
+     }
+    ]
+   }
+  ]
+ ],
+ "figures": {
+  "age-care": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGFnZWluZyBjb3VudHJ5OiBkaXN0cmljdHM8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQxIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IG9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBwcmFjdGljZSBkYXRhIChub3Qgb2JzZXJ2YXRpb25zKTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iNTIiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNkY2U3ZjYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5EaXN0cmljdDwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkFnZSA2NSs8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5DYXJlIHBsYWNlczwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPlRyYXZlbCB0aW1lPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5NZXRybyBjb3JlPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjQ4MDAwPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjUyMDA8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+MTQgbWluPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+Q29hc3RhbCB0b3duPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjMyMDAwPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjIyMDA8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+MjggbWluPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxNTQiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmMmY1ZjkiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+TW91bnRhaW4gYXJlYTwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj4xMjAwMDwvdGV4dD48dGV4dCB4PSIzMjcuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj41MDA8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+NjEgbWluPC90ZXh0PjwvZz48L3N2Zz4=",
+  "age-policy": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjE4IiB2aWV3Qm94PSIwIDAgNjQwIDIxOCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGFnZWluZyBzdHJhdGVneSBvdXRjb21lczwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPlNvdXJjZTogb3JpZ2luYWwgaWxsdXN0cmF0aXZlIHByYWN0aWNlIGRhdGEgKG5vdCBvYnNlcnZhdGlvbnMpPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI1MiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2RjZTdmNiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkluZGljYXRvcjwvdGV4dD48dGV4dCB4PSIyMjUuMzMzMzMzMzMzMzMzMzQiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5Ib21lIGNhcmU8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9Ijc0IiBmb250LXNpemU9IjEyIj5DYXJlIGZhY2lsaXR5PC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5XYWl0aW5nIHRpbWUgYmVmb3JlPC90ZXh0Pjx0ZXh0IHg9IjIyNS4zMzMzMzMzMzMzMzMzNCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj40MiBkYXlzPC90ZXh0Pjx0ZXh0IHg9IjQyOC42NjY2NjY2NjY2NjY3IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjQyIGRheXM8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjEyMCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTQyIiBmb250LXNpemU9IjEyIj5XYWl0aW5nIHRpbWUgYWZ0ZXI8L3RleHQ+PHRleHQgeD0iMjI1LjMzMzMzMzMzMzMzMzM0IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjI0IGRheXM8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+MTkgZGF5czwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTU0IiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjJmNWY5IiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPlJ1cmFsIGNvdmVyYWdlPC90ZXh0Pjx0ZXh0IHg9IjIyNS4zMzMzMzMzMzMzMzMzNCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj42NiU8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+MzAlPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxODgiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjIxMCIgZm9udC1zaXplPSIxMiI+Q29zdCBwZXIgdXNlci95ZWFyPC90ZXh0Pjx0ZXh0IHg9IjIyNS4zMzMzMzMzMzMzMzMzNCIgeT0iMjEwIiBmb250LXNpemU9IjEyIj4kOCwwMDA8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjIxMCIgZm9udC1zaXplPSIxMiI+JDIxLDAwMDwvdGV4dD48L2c+PC9zdmc+",
+  "age-pyramid": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgNjQwIDMwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIENvdW50cnkgUywgYWdlIGFuZCBzZXg8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQwIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IGZpY3Rpb25hbCBjZW5zdXM7IHNoYXJlIG9mIHRvdGFsIHBvcHVsYXRpb24gKCUpPC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iNTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1hbGU8L3RleHQ+PHRleHQgeD0iNDYwIiB5PSI1OSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmVtYWxlPC90ZXh0PjxyZWN0IHg9IjEzOC4wIiB5PSI3MCIgd2lkdGg9IjE1NC4wIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMzQ4IiB5PSI3MCIgd2lkdGg9IjIyMC4wIiBoZWlnaHQ9IjIzIiBmaWxsPSIjYzA4YzM1Ii8+PHRleHQgeD0iMTM0LjAiIHk9Ijg2IiB0ZXh0LWFuY2hvcj0iZW5kIj43PC90ZXh0Pjx0ZXh0IHg9IjU3Mi4wIiB5PSI4NiI+MTA8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSI4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+NzUrPC90ZXh0PjxyZWN0IHg9Ijk0LjAiIHk9Ijk5IiB3aWR0aD0iMTk4LjAiIGhlaWdodD0iMjMiIGZpbGw9IiMzNDU1ODYiLz48cmVjdCB4PSIzNDgiIHk9Ijk5IiB3aWR0aD0iMjIwLjAiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSI5MC4wIiB5PSIxMTUiIHRleHQtYW5jaG9yPSJlbmQiPjk8L3RleHQ+PHRleHQgeD0iNTcyLjAiIHk9IjExNSI+MTA8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIxMTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjYw4oCTNzQ8L3RleHQ+PHJlY3QgeD0iNzIuMCIgeT0iMTI4IiB3aWR0aD0iMjIwLjAiIGhlaWdodD0iMjMiIGZpbGw9IiMzNDU1ODYiLz48cmVjdCB4PSIzNDgiIHk9IjEyOCIgd2lkdGg9IjIyMC4wIiBoZWlnaHQ9IjIzIiBmaWxsPSIjYzA4YzM1Ii8+PHRleHQgeD0iNjguMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDwvdGV4dD48dGV4dCB4PSI1NzIuMCIgeT0iMTQ0Ij4xMDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjE0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+NDXigJM1OTwvdGV4dD48cmVjdCB4PSI5NC4wIiB5PSIxNTciIHdpZHRoPSIxOTguMCIgaGVpZ2h0PSIyMyIgZmlsbD0iIzM0NTU4NiIvPjxyZWN0IHg9IjM0OCIgeT0iMTU3IiB3aWR0aD0iMTk4LjAiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSI5MC4wIiB5PSIxNzMiIHRleHQtYW5jaG9yPSJlbmQiPjk8L3RleHQ+PHRleHQgeD0iNTUwLjAiIHk9IjE3MyI+OTwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjE3MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MzDigJM0NDwvdGV4dD48cmVjdCB4PSIxMzguMCIgeT0iMTg2IiB3aWR0aD0iMTU0LjAiIGhlaWdodD0iMjMiIGZpbGw9IiMzNDU1ODYiLz48cmVjdCB4PSIzNDgiIHk9IjE4NiIgd2lkdGg9IjE1NC4wIiBoZWlnaHQ9IjIzIiBmaWxsPSIjYzA4YzM1Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjIwMiIgdGV4dC1hbmNob3I9ImVuZCI+NzwvdGV4dD48dGV4dCB4PSI1MDYuMCIgeT0iMjAyIj43PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj4xNeKAkzI5PC90ZXh0PjxyZWN0IHg9IjE2MC4wIiB5PSIyMTUiIHdpZHRoPSIxMzIuMCIgaGVpZ2h0PSIyMyIgZmlsbD0iIzM0NTU4NiIvPjxyZWN0IHg9IjM0OCIgeT0iMjE1IiB3aWR0aD0iMTMyLjAiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSIxNTYuMCIgeT0iMjMxIiB0ZXh0LWFuY2hvcj0iZW5kIj42PC90ZXh0Pjx0ZXh0IHg9IjQ4NC4wIiB5PSIyMzEiPjY8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMzEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjDigJMxNDwvdGV4dD48dGV4dCB4PSIyOTIuMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj4wPC90ZXh0Pjx0ZXh0IHg9IjM0OC4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjA8L3RleHQ+PHRleHQgeD0iMjM3LjAiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCI+Mi41PC90ZXh0Pjx0ZXh0IHg9IjQwMy4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjIuNTwvdGV4dD48dGV4dCB4PSIxODIuMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj41PC90ZXh0Pjx0ZXh0IHg9IjQ1OC4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjU8L3RleHQ+PHRleHQgeD0iMTI3LjAiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCI+Ny41PC90ZXh0Pjx0ZXh0IHg9IjUxMy4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjcuNTwvdGV4dD48dGV4dCB4PSI3Mi4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjEwPC90ZXh0Pjx0ZXh0IHg9IjU2OC4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjEwPC90ZXh0PjxwYXRoIGQ9Ik03MiAyNDYgSDI5MiBNMzQ4IDI0NiBINTY4IiBzdHJva2U9IiMxYzI5NDciLz48dGV4dCB4PSIzMjAiIHk9IjI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVyY2VudCBvZiB0b3RhbCBwb3B1bGF0aW9uPC90ZXh0PjwvZz48L3N2Zz4=",
+  "age-regional": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGNvdW50cnkgd2l0aCBhZ2VpbmcgcG9wdWxhdGlvbjwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPlNvdXJjZTogb3JpZ2luYWwgaWxsdXN0cmF0aXZlIHByYWN0aWNlIGRhdGEgKG5vdCBvYnNlcnZhdGlvbnMpPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI1MiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2RjZTdmNiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPlJlZ2lvbjwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkFnZSA2NSs8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5OZXQgbWlncmF0aW9uL3lyPC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSI3NCIgZm9udC1zaXplPSIxMiI+Q2xpbmljIGFjY2VzczwvdGV4dD48cmVjdCB4PSIxNSIgeT0iODYiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmMmY1ZjkiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+TWV0cm9wb2xpczwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTA4IiBmb250LXNpemU9IjEyIj4yMyU8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+KzEuMiU8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+OTElPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+Q29hc3RhbCB0b3duczwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTQyIiBmb250LXNpemU9IjEyIj4zNCU8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+4oiSMC40JTwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTQyIiBmb250LXNpemU9IjEyIj43NiU8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjE1NCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj5Nb3VudGFpbiB2aWxsYWdlczwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj40MyU8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+4oiSMS44JTwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj41MSU8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "dtm-five": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAyIiB2aWV3Qm94PSIwIDAgNjQwIDMwMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+Rml2ZS1zdGFnZSBEZW1vZ3JhcGhpYyBUcmFuc2l0aW9uIE1vZGVsPC90ZXh0Pjx0ZXh0IHg9IjE1IiB5PSI0MSIgZm9udC1zaXplPSIxMSI+T3JpZ2luYWwgaWxsdXN0cmF0aXZlIG1vZGVsL2RhdGEsIG5vdCBhIGZvcmVjYXN0PC90ZXh0Pjx0ZXh0IHg9IjciIHk9IjU1IiBmb250LXNpemU9IjExIj5wZXIgMSwwMDA8L3RleHQ+PHBhdGggZD0iTTY0IDIzMi4wIEg2MDIiIHN0cm9rZT0iI2NiZDVlMSIvPjx0ZXh0IHg9IjU3IiB5PSIyMzYuMCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48cGF0aCBkPSJNNjQgMTg4LjUgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjE5Mi41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDwvdGV4dD48cGF0aCBkPSJNNjQgMTQ1LjAgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjE0OS4wIiB0ZXh0LWFuY2hvcj0iZW5kIj4yMDwvdGV4dD48cGF0aCBkPSJNNjQgMTAxLjUgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjEwNS41IiB0ZXh0LWFuY2hvcj0iZW5kIj4zMDwvdGV4dD48cGF0aCBkPSJNNjQgNTguMCBINjAyIiBzdHJva2U9IiNjYmQ1ZTEiLz48dGV4dCB4PSI1NyIgeT0iNjIuMCIgdGV4dC1hbmNob3I9ImVuZCI+NDA8L3RleHQ+PHRleHQgeD0iNjQuMCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj5TdGFnZSAxPC90ZXh0Pjx0ZXh0IHg9IjE5OC41IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPlN0YWdlIDI8L3RleHQ+PHRleHQgeD0iMzMzLjAiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+U3RhZ2UgMzwvdGV4dD48dGV4dCB4PSI0NjcuNSIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj5TdGFnZSA0PC90ZXh0Pjx0ZXh0IHg9IjYwMi4wIiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPlN0YWdlIDU8L3RleHQ+PHBhdGggZD0iTTY0IDU4IFYyMzIgSDYwMiIgc3Ryb2tlPSIjMWMyOTQ3IiBmaWxsPSJub25lIi8+PHBvbHlsaW5lIHBvaW50cz0iNjQuMCw2Ni42OTk5OTk5OTk5OTk5OSAxOTguNSw2Ni42OTk5OTk5OTk5OTk5OSAzMzMuMCwxMjcuNiA0NjcuNSwxODQuMTUgNjAyLjAsMjAxLjU1IiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjY0LjAiIGN5PSI2Ni42OTk5OTk5OTk5OTk5OSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iMTk4LjUiIGN5PSI2Ni42OTk5OTk5OTk5OTk5OSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iMzMzLjAiIGN5PSIxMjcuNiIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iNDY3LjUiIGN5PSIxODQuMTUiIHI9IjMuNSIgZmlsbD0iIzM0NTU4NiIvPjxjaXJjbGUgY3g9IjYwMi4wIiBjeT0iMjAxLjU1IiByPSIzLjUiIGZpbGw9IiMzNDU1ODYiLz48cGF0aCBkPSJNNjQgMjc3IGgyMiIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSI5MSIgeT0iMjgxIiBmb250LXNpemU9IjExIj5CaXJ0aCByYXRlPC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjY0LjAsNzUuNCAxOTguNSwxNzEuMSAzMzMuMCwxOTIuODUgNDY3LjUsMTg4LjUgNjAyLjAsMTc5LjgiIHN0cm9rZT0iI2IyNzIyNiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iNjQuMCIgY3k9Ijc1LjQiIHI9IjMuNSIgZmlsbD0iI2IyNzIyNiIvPjxjaXJjbGUgY3g9IjE5OC41IiBjeT0iMTcxLjEiIHI9IjMuNSIgZmlsbD0iI2IyNzIyNiIvPjxjaXJjbGUgY3g9IjMzMy4wIiBjeT0iMTkyLjg1IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48Y2lyY2xlIGN4PSI0NjcuNSIgY3k9IjE4OC41IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48Y2lyY2xlIGN4PSI2MDIuMCIgY3k9IjE3OS44IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48cGF0aCBkPSJNMjM5IDI3NyBoMjIiIHN0cm9rZT0iI2IyNzIyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMjY2IiB5PSIyODEiIGZvbnQtc2l6ZT0iMTEiPkRlYXRoIHJhdGU8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "dtm-rates": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGNvdW50cmllczogYW5udWFsIHJhdGVzIHBlciAxLDAwMDwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPlNvdXJjZTogb3JpZ2luYWwgaWxsdXN0cmF0aXZlIHByYWN0aWNlIGRhdGEgKG5vdCBvYnNlcnZhdGlvbnMpPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI1MiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2RjZTdmNiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkNvdW50cnk8L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5CaXJ0aHM8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5EZWF0aHM8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5OZXQgbWlncmF0aW9uPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5BPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjM2PC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjEwPC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPi0yPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+QjwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTQyIiBmb250LXNpemU9IjEyIj4xODwvdGV4dD48dGV4dCB4PSIzMjcuMCIgeT0iMTQyIiBmb250LXNpemU9IjEyIj43PC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjM8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjE1NCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj5DPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjg8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+MTI8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+NjwvdGV4dD48L2c+PC9zdmc+",
+  "forest-loss": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjc1IiB2aWV3Qm94PSIwIDAgNjQwIDI3NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTYiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+Rm9yZXN0IGxvc3MgYnkgem9uZSwgMjAxNeKAkzIwMjU8L3RleHQ+PHRleHQgeD0iMTYiIHk9IjQxIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IG9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBwcmFjdGljZSBkYXRhPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9IjQ5Ij5rbcKyPC90ZXh0PjxwYXRoIGQ9Ik02NSA1MyBWMjQ0IEg2MTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFjMjk0NyIvPjxwYXRoIGQ9Ik02NSAyNDQuMCBINjEwIiBzdHJva2U9IiNkNGRkZTkiLz48dGV4dCB4PSI1OSIgeT0iMjQ4LjAiIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PHBhdGggZD0iTTY1IDE5Ni4yNSBINjEwIiBzdHJva2U9IiNkNGRkZTkiLz48dGV4dCB4PSI1OSIgeT0iMjAwLjI1IiB0ZXh0LWFuY2hvcj0iZW5kIj44PC90ZXh0PjxwYXRoIGQ9Ik02NSAxNDguNSBINjEwIiBzdHJva2U9IiNkNGRkZTkiLz48dGV4dCB4PSI1OSIgeT0iMTUyLjUiIHRleHQtYW5jaG9yPSJlbmQiPjE2PC90ZXh0PjxwYXRoIGQ9Ik02NSAxMDAuNzUgSDYxMCIgc3Ryb2tlPSIjZDRkZGU5Ii8+PHRleHQgeD0iNTkiIHk9IjEwNC43NSIgdGV4dC1hbmNob3I9ImVuZCI+MjQ8L3RleHQ+PHBhdGggZD0iTTY1IDUzLjAgSDYxMCIgc3Ryb2tlPSIjZDRkZGU5Ii8+PHRleHQgeD0iNTkiIHk9IjU3LjAiIHRleHQtYW5jaG9yPSJlbmQiPjMyPC90ZXh0PjxyZWN0IHg9Ijg1LjAiIHk9IjUzLjAiIHdpZHRoPSI4MC4zMjUiIGhlaWdodD0iMTkxLjAiIGZpbGw9IiMzNDU1ODYiLz48dGV4dCB4PSIxMjUuMTYyNSIgeT0iNDguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzI8L3RleHQ+PHRleHQgeD0iMTI1LjE2MjUiIHk9IjI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiI+Um9hZCBlZGdlPC90ZXh0PjxyZWN0IHg9IjIxMi41IiB5PSIyMDguMTg3NSIgd2lkdGg9IjgwLjMyNSIgaGVpZ2h0PSIzNS44MTI1IiBmaWxsPSIjMzQ1NTg2Ii8+PHRleHQgeD0iMjUyLjY2MjUiIHk9IjIwMy4xODc1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42PC90ZXh0Pjx0ZXh0IHg9IjI1Mi42NjI1IiB5PSIyNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiPkludGVyaW9yPC90ZXh0PjxyZWN0IHg9IjM0MC4wIiB5PSIxMzYuNTYyNSIgd2lkdGg9IjgwLjMyNSIgaGVpZ2h0PSIxMDcuNDM3NSIgZmlsbD0iIzM0NTU4NiIvPjx0ZXh0IHg9IjM4MC4xNjI1IiB5PSIxMzEuNTYyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTg8L3RleHQ+PHRleHQgeD0iMzgwLjE2MjUiIHk9IjI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiI+Uml2ZXIgZWRnZTwvdGV4dD48cmVjdCB4PSI0NjcuNSIgeT0iMjIwLjEyNSIgd2lkdGg9IjgwLjMyNSIgaGVpZ2h0PSIyMy44NzUiIGZpbGw9IiMzNDU1ODYiLz48dGV4dCB4PSI1MDcuNjYyNSIgeT0iMjE1LjEyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NDwvdGV4dD48dGV4dCB4PSI1MDcuNjYyNSIgeT0iMjYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIj5SZXNlcnZlPC90ZXh0PjwvZz48L3N2Zz4=",
+  "forest-pair": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgNjQwIDMwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+Q2hhbmdpbmcgZm9yZXN0IGNvdmVyIGluIGEgZmljdGlvbmFsIHJlZ2lvbjwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDIiIGZvbnQtc2l6ZT0iMTEiPk9yaWdpbmFsIHNjaGVtYXRpYywgbm9ydGggdXA7IGVxdWFsLWFyZWEgY2VsbHMsIG5vdCB0byBzY2FsZTwvdGV4dD48dGV4dCB4PSIyMiIgeT0iNjQiIGZvbnQtd2VpZ2h0PSJib2xkIj4yMDAwPC90ZXh0PjxyZWN0IHg9IjIyIiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDMiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNjUiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI4NiIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIxMDgiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIxMjkiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMTUxIiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTcyIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjE5NCIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjIxNSIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSIyMzciIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyNTgiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMjIiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDMiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNjUiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iODYiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMTA4IiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjEyOSIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIxNTEiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTcyIiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjE5NCIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyMTUiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMjM3IiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjI1OCIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSIyMiIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MyIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSI2NSIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI4NiIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIxMDgiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTI5IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjE1MSIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIxNzIiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMTk0IiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjIxNSIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSIyMzciIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMjU4IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjIyIiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQzIiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjY1IiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9Ijg2IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjEwOCIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIxMjkiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMTUxIiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjE3MiIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIxOTQiIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMjE1IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjIzNyIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyNTgiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHRleHQgeD0iMzMyIiB5PSI2NCIgZm9udC13ZWlnaHQ9ImJvbGQiPjIwMjU8L3RleHQ+PHJlY3QgeD0iMzMyIiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMzUzIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjM3NSIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM5NiIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSI0MTgiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MzkiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNDYxIiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDgyIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjUwNCIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjUyNSIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1NDciIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI1NjgiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMzMyIiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM1MyIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIzNzUiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMzk2IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MzkiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iNDYxIiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQ4MiIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1MDQiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTI1IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjU0NyIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI1NjgiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMzMyIiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM1MyIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIzNzUiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMzk2IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MzkiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNDYxIiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQ4MiIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1MDQiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTI1IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjU0NyIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI1NjgiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMzMyIiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM1MyIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIzNzUiIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMzk2IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MzkiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iNDYxIiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQ4MiIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1MDQiIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTI1IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjU0NyIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI1NjgiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI2OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE4IiBmaWxsPSIjNGI4MDVlIi8+PHRleHQgeD0iNDUiIHk9IjI4MiIgZm9udC1zaXplPSIxMSI+MSBGb3Jlc3Q8L3RleHQ+PHJlY3QgeD0iMTYwIiB5PSIyNjgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxOCIgZmlsbD0iI2VhZDZhNiIvPjx0ZXh0IHg9IjE4NSIgeT0iMjgyIiBmb250LXNpemU9IjExIj4yIENsZWFyZWQgbGFuZDwvdGV4dD48L2c+PC9zdmc+",
+  "forest-response": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIHRyb3BpY2FsIGZvcmVzdCBwcm9ncmFtbWU8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQxIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IG9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBwcmFjdGljZSBkYXRhIChub3Qgb2JzZXJ2YXRpb25zKTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iNTIiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNkY2U3ZjYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5ab25lPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NCIgZm9udC1zaXplPSIxMiI+TG9zcyBiZWZvcmUgKGttwrIveXIpPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSI3NCIgZm9udC1zaXplPSIxMiI+TG9zcyBhZnRlciAoa23Csi95cik8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5Ib3VzZWhvbGQgaW5jb21lPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5FbmZvcmNlZCByZXNlcnZlPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjQyPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjE4PC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPuKIkjglPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+TmVhcmJ5IGRpc3RyaWN0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjIwPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjMxPC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPis0JTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTU0IiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjJmNWY5IiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPkNvbXBhcmlzb24gem9uZTwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj4yNTwvdGV4dD48dGV4dCB4PSIzMjcuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj4yMzwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj4rMSU8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "growth-policy": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjE4IiB2aWV3Qm94PSIwIDAgNjQwIDIxOCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIHBvcHVsYXRpb24gc3RyYXRlZ3kgY29tcGFyaXNvbjwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPlNvdXJjZTogb3JpZ2luYWwgaWxsdXN0cmF0aXZlIHByYWN0aWNlIGRhdGEgKG5vdCBvYnNlcnZhdGlvbnMpPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI1MiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2RjZTdmNiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkluZGljYXRvcjwvdGV4dD48dGV4dCB4PSIyMjUuMzMzMzMzMzMzMzMzMzQiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5Qcm9ncmFtbWUgQTwvdGV4dD48dGV4dCB4PSI0MjguNjY2NjY2NjY2NjY2NyIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPlByb2dyYW1tZSBCPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5Gb2N1czwvdGV4dD48dGV4dCB4PSIyMjUuMzMzMzMzMzMzMzMzMzQiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+Vm9sdW50YXJ5IGhlYWx0aDwvdGV4dD48dGV4dCB4PSI0MjguNjY2NjY2NjY2NjY2NyIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5TY2hvb2wgZXhwYW5zaW9uPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+VGFyZ2V0IGdyb3VwIHJlYWNoZWQ8L3RleHQ+PHRleHQgeD0iMjI1LjMzMzMzMzMzMzMzMzM0IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjcyJTwvdGV4dD48dGV4dCB4PSI0MjguNjY2NjY2NjY2NjY2NyIgeT0iMTQyIiBmb250LXNpemU9IjEyIj44MSU8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjE1NCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj5SdXJhbCB0YXJnZXQgcmVhY2hlZDwvdGV4dD48dGV4dCB4PSIyMjUuMzMzMzMzMzMzMzMzMzQiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+NDYlPC90ZXh0Pjx0ZXh0IHg9IjQyOC42NjY2NjY2NjY2NjY3IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjc1JTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTg4IiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIyMTAiIGZvbnQtc2l6ZT0iMTIiPkNvc3QgcGVyIGJlbmVmaWNpYXJ5PC90ZXh0Pjx0ZXh0IHg9IjIyNS4zMzMzMzMzMzMzMzMzNCIgeT0iMjEwIiBmb250LXNpemU9IjEyIj4kMjQ8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjIxMCIgZm9udC1zaXplPSIxMiI+JDExMDwvdGV4dD48L2c+PC9zdmc+",
+  "growth-regional": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGNvdW50cnkgd2l0aCBncm93aW5nIHBvcHVsYXRpb248L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQxIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IG9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBwcmFjdGljZSBkYXRhIChub3Qgb2JzZXJ2YXRpb25zKTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iNTIiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNkY2U3ZjYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5SZWdpb248L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5Qb3B1bGF0aW9uIChtKTwvdGV4dD48dGV4dCB4PSIzMjcuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPkdyb3d0aC95cjwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPlVyYmFuIHNoYXJlPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj5DYXBpdGFsIHJlZ2lvbjwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTA4IiBmb250LXNpemU9IjEyIj44PC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjQuMiU8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+ODglPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSIxMjAiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+Uml2ZXIgcmVnaW9uPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjY8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+Mi4xJTwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTQyIiBmb250LXNpemU9IjEyIj40MiU8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjE1NCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj5Ecnkgbm9ydGg8L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+MzwvdGV4dD48dGV4dCB4PSIzMjcuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj4xLjQlPC90ZXh0Pjx0ZXh0IHg9IjQ3OS41IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjE5JTwvdGV4dD48L2c+PC9zdmc+",
+  "ice-adapt": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIGdsYWNpZXItZmVkIGNhdGNobWVudDwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPlNvdXJjZTogb3JpZ2luYWwgaWxsdXN0cmF0aXZlIHByYWN0aWNlIGRhdGEgKG5vdCBvYnNlcnZhdGlvbnMpPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI1MiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2RjZTdmNiIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPk1lYXN1cmU8L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5CZWZvcmU8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5BZnRlcjwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iNzQiIGZvbnQtc2l6ZT0iMTIiPlRhcmdldDwvdGV4dD48cmVjdCB4PSIxNSIgeT0iODYiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNmMmY1ZjkiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+SG9tZXMgaW4gZmxvb2Qgem9uZTwvdGV4dD48dGV4dCB4PSIxNzQuNSIgeT0iMTA4IiBmb250LXNpemU9IjEyIj4xMjA8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+NDA8L3RleHQ+PHRleHQgeD0iNDc5LjUiIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+MDwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTIwIiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPkRyeS1zZWFzb24gc3VwcGx5IChNTCk8L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+NDUwPC90ZXh0Pjx0ZXh0IHg9IjMyNy4wIiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjUxMDwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTQyIiBmb250LXNpemU9IjEyIj42MDA8L3RleHQ+PHJlY3QgeD0iMTUiIHk9IjE1NCIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTc2IiBmb250LXNpemU9IjEyIj5Bbm51YWwgY29zdCAoJG0pPC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjA8L3RleHQ+PHRleHQgeD0iMzI3LjAiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+NjwvdGV4dD48dGV4dCB4PSI0NzkuNSIgeT0iMTc2IiBmb250LXNpemU9IjEyIj41PC90ZXh0PjwvZz48L3N2Zz4=",
+  "ice-change": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMjc1IiB2aWV3Qm94PSIwIDAgNjQwIDI3NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTYiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+R2xhY2llciBhcmVhIGxvc3QsIDIwMDDigJMyMDI1PC90ZXh0Pjx0ZXh0IHg9IjE2IiB5PSI0MSIgZm9udC1zaXplPSIxMSI+U291cmNlOiBvcmlnaW5hbCBpbGx1c3RyYXRpdmUgcHJhY3RpY2UgZGF0YTwvdGV4dD48dGV4dCB4PSI4IiB5PSI0OSI+a23CsjwvdGV4dD48cGF0aCBkPSJNNjUgNTMgVjI0NCBINjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxYzI5NDciLz48cGF0aCBkPSJNNjUgMjQ0LjAgSDYxMCIgc3Ryb2tlPSIjZDRkZGU5Ii8+PHRleHQgeD0iNTkiIHk9IjI0OC4wIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjxwYXRoIGQ9Ik02NSAxOTYuMjUgSDYxMCIgc3Ryb2tlPSIjZDRkZGU5Ii8+PHRleHQgeD0iNTkiIHk9IjIwMC4yNSIgdGV4dC1hbmNob3I9ImVuZCI+NjwvdGV4dD48cGF0aCBkPSJNNjUgMTQ4LjUgSDYxMCIgc3Ryb2tlPSIjZDRkZGU5Ii8+PHRleHQgeD0iNTkiIHk9IjE1Mi41IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMjwvdGV4dD48cGF0aCBkPSJNNjUgMTAwLjc1IEg2MTAiIHN0cm9rZT0iI2Q0ZGRlOSIvPjx0ZXh0IHg9IjU5IiB5PSIxMDQuNzUiIHRleHQtYW5jaG9yPSJlbmQiPjE4PC90ZXh0PjxwYXRoIGQ9Ik02NSA1My4wIEg2MTAiIHN0cm9rZT0iI2Q0ZGRlOSIvPjx0ZXh0IHg9IjU5IiB5PSI1Ny4wIiB0ZXh0LWFuY2hvcj0iZW5kIj4yNDwvdGV4dD48cmVjdCB4PSI4NS4wIiB5PSI1My4wIiB3aWR0aD0iODAuMzI1IiBoZWlnaHQ9IjE5MS4wIiBmaWxsPSIjMzQ1NTg2Ii8+PHRleHQgeD0iMTI1LjE2MjUiIHk9IjQ4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI0PC90ZXh0Pjx0ZXh0IHg9IjEyNS4xNjI1IiB5PSIyNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiPkxvdyB2YWxsZXk8L3RleHQ+PHJlY3QgeD0iMjEyLjUiIHk9IjE0MC41NDE2NjY2NjY2NjY2OSIgd2lkdGg9IjgwLjMyNSIgaGVpZ2h0PSIxMDMuNDU4MzMzMzMzMzMzMzMiIGZpbGw9IiMzNDU1ODYiLz48dGV4dCB4PSIyNTIuNjYyNSIgeT0iMTM1LjU0MTY2NjY2NjY2NjY5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMzwvdGV4dD48dGV4dCB4PSIyNTIuNjYyNSIgeT0iMjYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIj5NaWQgdmFsbGV5PC90ZXh0PjxyZWN0IHg9IjM0MC4wIiB5PSIyMDQuMjA4MzMzMzMzMzMzMzQiIHdpZHRoPSI4MC4zMjUiIGhlaWdodD0iMzkuNzkxNjY2NjY2NjY2NjY0IiBmaWxsPSIjMzQ1NTg2Ii8+PHRleHQgeD0iMzgwLjE2MjUiIHk9IjE5OS4yMDgzMzMzMzMzMzMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NTwvdGV4dD48dGV4dCB4PSIzODAuMTYyNSIgeT0iMjYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIj5IaWdoIGJhc2luPC90ZXh0PjxyZWN0IHg9IjQ2Ny41IiB5PSIxODAuMzMzMzMzMzMzMzMzMzQiIHdpZHRoPSI4MC4zMjUiIGhlaWdodD0iNjMuNjY2NjY2NjY2NjY2NjY0IiBmaWxsPSIjMzQ1NTg2Ii8+PHRleHQgeD0iNTA3LjY2MjUiIHk9IjE3NS4zMzMzMzMzMzMzMzMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD48dGV4dCB4PSI1MDcuNjYyNSIgeT0iMjYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIj5Ob3J0aCBzbG9wZTwvdGV4dD48L2c+PC9zdmc+",
+  "ice-trend": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAyIiB2aWV3Qm94PSIwIDAgNjQwIDMwMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+SWxsdXN0cmF0aXZlIGdsYWNpZXIgYXJlYSB0aHJvdWdoIHRpbWU8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQxIiBmb250LXNpemU9IjExIj5PcmlnaW5hbCBpbGx1c3RyYXRpdmUgbW9kZWwvZGF0YSwgbm90IGEgZm9yZWNhc3Q8L3RleHQ+PHRleHQgeD0iNyIgeT0iNTUiIGZvbnQtc2l6ZT0iMTEiPmttwrI8L3RleHQ+PHBhdGggZD0iTTY0IDIzMi4wIEg2MDIiIHN0cm9rZT0iI2NiZDVlMSIvPjx0ZXh0IHg9IjU3IiB5PSIyMzYuMCIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48cGF0aCBkPSJNNjQgMTg4LjUgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjE5Mi41IiB0ZXh0LWFuY2hvcj0iZW5kIj4yMDwvdGV4dD48cGF0aCBkPSJNNjQgMTQ1LjAgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjE0OS4wIiB0ZXh0LWFuY2hvcj0iZW5kIj40MDwvdGV4dD48cGF0aCBkPSJNNjQgMTAxLjUgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjEwNS41IiB0ZXh0LWFuY2hvcj0iZW5kIj42MDwvdGV4dD48cGF0aCBkPSJNNjQgNTguMCBINjAyIiBzdHJva2U9IiNjYmQ1ZTEiLz48dGV4dCB4PSI1NyIgeT0iNjIuMCIgdGV4dC1hbmNob3I9ImVuZCI+ODA8L3RleHQ+PHRleHQgeD0iNjQuMCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj4yMDAwPC90ZXh0Pjx0ZXh0IHg9IjE3MS42IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjIwMDU8L3RleHQ+PHRleHQgeD0iMjc5LjIiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MjAxMDwvdGV4dD48dGV4dCB4PSIzODYuOCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj4yMDE1PC90ZXh0Pjx0ZXh0IHg9IjQ5NC40IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjIwMjA8L3RleHQ+PHRleHQgeD0iNjAyLjAiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MjAyNTwvdGV4dD48cGF0aCBkPSJNNjQgNTggVjIzMiBINjAyIiBzdHJva2U9IiMxYzI5NDciIGZpbGw9Im5vbmUiLz48cG9seWxpbmUgcG9pbnRzPSI2NC4wLDU4LjAgMTcxLjYsNjIuMzQ5OTk5OTk5OTk5OTk0IDI3OS4yLDc5Ljc1IDM4Ni44LDk3LjE1IDQ5NC40LDExOC45IDYwMi4wLDE0NS4wIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjY0LjAiIGN5PSI1OC4wIiByPSIzLjUiIGZpbGw9IiMzNDU1ODYiLz48Y2lyY2xlIGN4PSIxNzEuNiIgY3k9IjYyLjM0OTk5OTk5OTk5OTk5NCIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iMjc5LjIiIGN5PSI3OS43NSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iMzg2LjgiIGN5PSI5Ny4xNSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iNDk0LjQiIGN5PSIxMTguOSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iNjAyLjAiIGN5PSIxNDUuMCIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTY0IDI3NyBoMjIiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iOTEiIHk9IjI4MSIgZm9udC1zaXplPSIxMSI+R2xhY2llciBYPC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjY0LjAsMTAxLjUgMTcxLjYsMTAxLjUgMjc5LjIsMTA1Ljg1IDM4Ni44LDExMi4zNzUgNDk0LjQsMTE0LjU1IDYwMi4wLDEyMS4wNzUiIHN0cm9rZT0iI2IyNzIyNiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iNjQuMCIgY3k9IjEwMS41IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48Y2lyY2xlIGN4PSIxNzEuNiIgY3k9IjEwMS41IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48Y2lyY2xlIGN4PSIyNzkuMiIgY3k9IjEwNS44NSIgcj0iMy41IiBmaWxsPSIjYjI3MjI2Ii8+PGNpcmNsZSBjeD0iMzg2LjgiIGN5PSIxMTIuMzc1IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48Y2lyY2xlIGN4PSI0OTQuNCIgY3k9IjExNC41NSIgcj0iMy41IiBmaWxsPSIjYjI3MjI2Ii8+PGNpcmNsZSBjeD0iNjAyLjAiIGN5PSIxMjEuMDc1IiByPSIzLjUiIGZpbGw9IiNiMjcyMjYiLz48cGF0aCBkPSJNMjM5IDI3NyBoMjIiIHN0cm9rZT0iI2IyNzIyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMjY2IiB5PSIyODEiIGZvbnQtc2l6ZT0iMTEiPkdsYWNpZXIgWTwvdGV4dD48L2c+PC9zdmc+",
+  "migration-ages": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTg0IiB2aWV3Qm94PSIwIDAgNjQwIDE4NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIG1pZ3JhdGlvbiBieSBhZ2UgZ3JvdXA8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQxIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IG9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBwcmFjdGljZSBkYXRhIChub3Qgb2JzZXJ2YXRpb25zKTwvdGV4dD48cmVjdCB4PSIxNSIgeT0iNTIiIHdpZHRoPSI2MTAiIGhlaWdodD0iMzQiIGZpbGw9IiNkY2U3ZjYiIHN0cm9rZT0iI2M1ZDBkZiIvPjx0ZXh0IHg9IjIyLjAiIHk9Ijc0IiBmb250LXNpemU9IjEyIj5BZ2U8L3RleHQ+PHRleHQgeD0iMjI1LjMzMzMzMzMzMzMzMzM0IiB5PSI3NCIgZm9udC1zaXplPSIxMiI+QXJyaXZhbHM8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9Ijc0IiBmb250LXNpemU9IjEyIj5EZXBhcnR1cmVzPC90ZXh0PjxyZWN0IHg9IjE1IiB5PSI4NiIgd2lkdGg9IjYxMCIgaGVpZ2h0PSIzNCIgZmlsbD0iI2YyZjVmOSIgc3Ryb2tlPSIjYzVkMGRmIi8+PHRleHQgeD0iMjIuMCIgeT0iMTA4IiBmb250LXNpemU9IjEyIj4w4oCTMTQ8L3RleHQ+PHRleHQgeD0iMjI1LjMzMzMzMzMzMzMzMzM0IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiPjE4MDA8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjEwOCIgZm9udC1zaXplPSIxMiI+MTEwMDwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTIwIiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjE14oCTNjQ8L3RleHQ+PHRleHQgeD0iMjI1LjMzMzMzMzMzMzMzMzM0IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTIiPjkyMDA8L3RleHQ+PHRleHQgeD0iNDI4LjY2NjY2NjY2NjY2NjciIHk9IjE0MiIgZm9udC1zaXplPSIxMiI+NDAwMDwvdGV4dD48cmVjdCB4PSIxNSIgeT0iMTU0IiB3aWR0aD0iNjEwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjZjJmNWY5IiBzdHJva2U9IiNjNWQwZGYiLz48dGV4dCB4PSIyMi4wIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjY1KzwvdGV4dD48dGV4dCB4PSIyMjUuMzMzMzMzMzMzMzMzMzQiIHk9IjE3NiIgZm9udC1zaXplPSIxMiI+NjAwPC90ZXh0Pjx0ZXh0IHg9IjQyOC42NjY2NjY2NjY2NjY3IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTIiPjkwMDwvdGV4dD48L2c+PC9zdmc+",
+  "redevelop-pair": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgNjQwIDMwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIHByZWNpbmN0IGxhbmQgdXNlIGJlZm9yZSBhbmQgYWZ0ZXI8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQyIiBmb250LXNpemU9IjExIj5PcmlnaW5hbCBzY2hlbWF0aWMsIG5vcnRoIHVwOyBlcXVhbC1hcmVhIGNlbGxzLCBub3QgdG8gc2NhbGU8L3RleHQ+PHRleHQgeD0iMjIiIHk9IjY0IiBmb250LXdlaWdodD0iYm9sZCI+MjAxMDwvdGV4dD48cmVjdCB4PSIyMiIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQzIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjY1IiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iODYiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMTA4IiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTI5IiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjE1MSIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjE3MiIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSIxOTQiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyMTUiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMjM3IiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMjU4IiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjIyIiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQzIiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjY1IiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9Ijg2IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjEwOCIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNiYTgwNjYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIxMjkiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHJlY3QgeD0iMTUxIiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2JhODA2NiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjE3MiIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD48cmVjdCB4PSIxOTQiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMjE1IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjIzNyIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyNTgiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iMjIiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDMiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNjUiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjYmE4MDY2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iODYiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHJlY3QgeD0iMTA4IiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2JhODA2NiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjEyOSIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD48cmVjdCB4PSIxNTEiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjYmE4MDY2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTcyIiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0PjxyZWN0IHg9IjE5NCIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM3MzllYzgiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIyMTUiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjM8L3RleHQ+PHJlY3QgeD0iMjM3IiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzczOWVjOCIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjI1OCIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48cmVjdCB4PSIyMiIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0MyIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSI2NSIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNiYTgwNjYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI4NiIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD48cmVjdCB4PSIxMDgiIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjYmE4MDY2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMTI5IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0PjxyZWN0IHg9IjE1MSIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNiYTgwNjYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIxNzIiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHJlY3QgeD0iMTk0IiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzczOWVjOCIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjIxNSIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48cmVjdCB4PSIyMzciIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNzM5ZWM4IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iMjU4IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0Pjx0ZXh0IHg9IjMzMiIgeT0iNjQiIGZvbnQtd2VpZ2h0PSJib2xkIj4yMDI1PC90ZXh0PjxyZWN0IHg9IjMzMiIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM1MyIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSIzNzUiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIzOTYiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iNDE4IiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDM5IiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjQ2MSIgeT0iNzkiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjQ4MiIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1MDQiIHk9Ijc5IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI1MjUiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iNTQ3IiB5PSI3OSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTY4IiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjMzMiIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIzNTMiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMzc1IiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM5NiIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDM5IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjQ2MSIgeT0iMTIyIiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNlYWQ2YTYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0ODIiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHJlY3QgeD0iNTA0IiB5PSIxMjIiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjUyNSIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI1NDciIHk9IjEyMiIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTY4IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjMzMiIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIzNTMiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMzc1IiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iI2VhZDZhNiIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM5NiIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjZWFkNmE2IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDM5IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxyZWN0IHg9IjQ2MSIgeT0iMTY1IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNiYTgwNjYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0ODIiIHk9IjE5MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHJlY3QgeD0iNTA0IiB5PSIxNjUiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzczOWVjOCIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjUyNSIgeT0iMTkxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48cmVjdCB4PSI1NDciIHk9IjE2NSIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNzM5ZWM4IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTY4IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxyZWN0IHg9IjMzMiIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiM0YjgwNWUiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSIzNTMiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHJlY3QgeD0iMzc1IiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzRiODA1ZSIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjM5NiIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNGI4MDVlIiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNDM5IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxyZWN0IHg9IjQ2MSIgeT0iMjA4IiB3aWR0aD0iNDMiIGhlaWdodD0iNDMiIGZpbGw9IiNiYTgwNjYiIHN0cm9rZT0id2hpdGUiLz48dGV4dCB4PSI0ODIiIHk9IjIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHJlY3QgeD0iNTA0IiB5PSIyMDgiIHdpZHRoPSI0MyIgaGVpZ2h0PSI0MyIgZmlsbD0iIzczOWVjOCIgc3Ryb2tlPSJ3aGl0ZSIvPjx0ZXh0IHg9IjUyNSIgeT0iMjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48cmVjdCB4PSI1NDciIHk9IjIwOCIgd2lkdGg9IjQzIiBoZWlnaHQ9IjQzIiBmaWxsPSIjNzM5ZWM4IiBzdHJva2U9IndoaXRlIi8+PHRleHQgeD0iNTY4IiB5PSIyMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIyNjgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxOCIgZmlsbD0iIzRiODA1ZSIvPjx0ZXh0IHg9IjQ1IiB5PSIyODIiIGZvbnQtc2l6ZT0iMTEiPjEgUGFyazwvdGV4dD48cmVjdCB4PSIxNjAiIHk9IjI2OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE4IiBmaWxsPSIjZWFkNmE2Ii8+PHRleHQgeD0iMTg1IiB5PSIyODIiIGZvbnQtc2l6ZT0iMTEiPjIgSG91c2luZzwvdGV4dD48cmVjdCB4PSIzMDAiIHk9IjI2OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE4IiBmaWxsPSIjNzM5ZWM4Ii8+PHRleHQgeD0iMzI1IiB5PSIyODIiIGZvbnQtc2l6ZT0iMTEiPjMgUml2ZXI8L3RleHQ+PHJlY3QgeD0iNDQwIiB5PSIyNjgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxOCIgZmlsbD0iI2JhODA2NiIvPjx0ZXh0IHg9IjQ2NSIgeT0iMjgyIiBmb250LXNpemU9IjExIj40IEluZHVzdHJ5PC90ZXh0PjwvZz48L3N2Zz4=",
+  "world-growth": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAyIiB2aWV3Qm94PSIwIDAgNjQwIDMwMiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+SWxsdXN0cmF0aXZlIGdsb2JhbCBwb3B1bGF0aW9uLCAxODAw4oCTMjA1MDwvdGV4dD48dGV4dCB4PSIxNSIgeT0iNDEiIGZvbnQtc2l6ZT0iMTEiPk9yaWdpbmFsIGlsbHVzdHJhdGl2ZSBtb2RlbC9kYXRhLCBub3QgYSBmb3JlY2FzdDwvdGV4dD48dGV4dCB4PSI3IiB5PSI1NSIgZm9udC1zaXplPSIxMSI+YmlsbGlvbjwvdGV4dD48cGF0aCBkPSJNNjQgMjMyLjAgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjIzNi4wIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjxwYXRoIGQ9Ik02NCAxODguNSBINjAyIiBzdHJva2U9IiNjYmQ1ZTEiLz48dGV4dCB4PSI1NyIgeT0iMTkyLjUiIHRleHQtYW5jaG9yPSJlbmQiPjIuNTwvdGV4dD48cGF0aCBkPSJNNjQgMTQ1LjAgSDYwMiIgc3Ryb2tlPSIjY2JkNWUxIi8+PHRleHQgeD0iNTciIHk9IjE0OS4wIiB0ZXh0LWFuY2hvcj0iZW5kIj41PC90ZXh0PjxwYXRoIGQ9Ik02NCAxMDEuNSBINjAyIiBzdHJva2U9IiNjYmQ1ZTEiLz48dGV4dCB4PSI1NyIgeT0iMTA1LjUiIHRleHQtYW5jaG9yPSJlbmQiPjcuNTwvdGV4dD48cGF0aCBkPSJNNjQgNTguMCBINjAyIiBzdHJva2U9IiNjYmQ1ZTEiLz48dGV4dCB4PSI1NyIgeT0iNjIuMCIgdGV4dC1hbmNob3I9ImVuZCI+MTA8L3RleHQ+PHRleHQgeD0iNjQuMCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj4xODAwPC90ZXh0Pjx0ZXh0IHg9IjE3MS42IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjE4NTA8L3RleHQ+PHRleHQgeD0iMjc5LjIiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MTkwMDwvdGV4dD48dGV4dCB4PSIzODYuOCIgeT0iMjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj4xOTUwPC90ZXh0Pjx0ZXh0IHg9IjQ5NC40IiB5PSIyNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjIwMDA8L3RleHQ+PHRleHQgeD0iNjAyLjAiIHk9IjI1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MjA1MCo8L3RleHQ+PHBhdGggZD0iTTY0IDU4IFYyMzIgSDYwMiIgc3Ryb2tlPSIjMWMyOTQ3IiBmaWxsPSJub25lIi8+PHBvbHlsaW5lIHBvaW50cz0iNjQuMCwyMTQuNiAxNzEuNiwyMTEuMTIgMjc5LjIsMjAyLjQyIDM4Ni44LDE4OC41IDQ5NC40LDEyNS44NjAwMDAwMDAwMDAwMSA2MDIuMCw2My4yMiIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSI2NC4wIiBjeT0iMjE0LjYiIHI9IjMuNSIgZmlsbD0iIzM0NTU4NiIvPjxjaXJjbGUgY3g9IjE3MS42IiBjeT0iMjExLjEyIiByPSIzLjUiIGZpbGw9IiMzNDU1ODYiLz48Y2lyY2xlIGN4PSIyNzkuMiIgY3k9IjIwMi40MiIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iMzg2LjgiIGN5PSIxODguNSIgcj0iMy41IiBmaWxsPSIjMzQ1NTg2Ii8+PGNpcmNsZSBjeD0iNDk0LjQiIGN5PSIxMjUuODYwMDAwMDAwMDAwMDEiIHI9IjMuNSIgZmlsbD0iIzM0NTU4NiIvPjxjaXJjbGUgY3g9IjYwMi4wIiBjeT0iNjMuMjIiIHI9IjMuNSIgZmlsbD0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik02NCAyNzcgaDIyIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjkxIiB5PSIyODEiIGZvbnQtc2l6ZT0iMTEiPlBvcHVsYXRpb24gKGJpbGxpb25zKTwvdGV4dD48L2c+PC9zdmc+",
+  "youth-pyramid": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgNjQwIDMwMCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0id2hpdGUiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFjMjk0NyI+PHRleHQgeD0iMTUiIHk9IjIyIiBmb250LXdlaWdodD0iYm9sZCI+RmljdGlvbmFsIENvdW50cnkgUiwgYWdlIGFuZCBzZXg8L3RleHQ+PHRleHQgeD0iMTUiIHk9IjQwIiBmb250LXNpemU9IjExIj5Tb3VyY2U6IGZpY3Rpb25hbCBjZW5zdXM7IHNoYXJlIG9mIHRvdGFsIHBvcHVsYXRpb24gKCUpPC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iNTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1hbGU8L3RleHQ+PHRleHQgeD0iNDYwIiB5PSI1OSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmVtYWxlPC90ZXh0PjxyZWN0IHg9IjI2Ni4xMTc2NDcwNTg4MjM1NCIgeT0iNzAiIHdpZHRoPSIyNS44ODIzNTI5NDExNzY0NyIgaGVpZ2h0PSIyMyIgZmlsbD0iIzM0NTU4NiIvPjxyZWN0IHg9IjM0OCIgeT0iNzAiIHdpZHRoPSI1MS43NjQ3MDU4ODIzNTI5NCIgaGVpZ2h0PSIyMyIgZmlsbD0iI2MwOGMzNSIvPjx0ZXh0IHg9IjI2Mi4xMTc2NDcwNTg4MjM1NCIgeT0iODYiIHRleHQtYW5jaG9yPSJlbmQiPjI8L3RleHQ+PHRleHQgeD0iNDAzLjc2NDcwNTg4MjM1MjkiIHk9Ijg2Ij40PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjc1KzwvdGV4dD48cmVjdCB4PSIyNDAuMjM1Mjk0MTE3NjQ3MDciIHk9Ijk5IiB3aWR0aD0iNTEuNzY0NzA1ODgyMzUyOTQiIGhlaWdodD0iMjMiIGZpbGw9IiMzNDU1ODYiLz48cmVjdCB4PSIzNDgiIHk9Ijk5IiB3aWR0aD0iNTEuNzY0NzA1ODgyMzUyOTQiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSIyMzYuMjM1Mjk0MTE3NjQ3MDciIHk9IjExNSIgdGV4dC1hbmNob3I9ImVuZCI+NDwvdGV4dD48dGV4dCB4PSI0MDMuNzY0NzA1ODgyMzUyOSIgeT0iMTE1Ij40PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMTE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj42MOKAkzc0PC90ZXh0PjxyZWN0IHg9IjIxNC4zNTI5NDExNzY0NzA2IiB5PSIxMjgiIHdpZHRoPSI3Ny42NDcwNTg4MjM1Mjk0IiBoZWlnaHQ9IjIzIiBmaWxsPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMzQ4IiB5PSIxMjgiIHdpZHRoPSI3Ny42NDcwNTg4MjM1Mjk0IiBoZWlnaHQ9IjIzIiBmaWxsPSIjYzA4YzM1Ii8+PHRleHQgeD0iMjEwLjM1Mjk0MTE3NjQ3MDYiIHk9IjE0NCIgdGV4dC1hbmNob3I9ImVuZCI+NjwvdGV4dD48dGV4dCB4PSI0MjkuNjQ3MDU4ODIzNTI5NCIgeT0iMTQ0Ij42PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIj40NeKAkzU5PC90ZXh0PjxyZWN0IHg9IjE4OC40NzA1ODgyMzUyOTQxMiIgeT0iMTU3IiB3aWR0aD0iMTAzLjUyOTQxMTc2NDcwNTg4IiBoZWlnaHQ9IjIzIiBmaWxsPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMzQ4IiB5PSIxNTciIHdpZHRoPSIxMDMuNTI5NDExNzY0NzA1ODgiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSIxODQuNDcwNTg4MjM1Mjk0MTIiIHk9IjE3MyIgdGV4dC1hbmNob3I9ImVuZCI+ODwvdGV4dD48dGV4dCB4PSI0NTUuNTI5NDExNzY0NzA1ODYiIHk9IjE3MyI+ODwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjE3MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSI+MzDigJM0NDwvdGV4dD48cmVjdCB4PSIxMjMuNzY0NzA1ODgyMzUyOTMiIHk9IjE4NiIgd2lkdGg9IjE2OC4yMzUyOTQxMTc2NDcwNyIgaGVpZ2h0PSIyMyIgZmlsbD0iIzM0NTU4NiIvPjxyZWN0IHg9IjM0OCIgeT0iMTg2IiB3aWR0aD0iMTU1LjI5NDExNzY0NzA1ODgiIGhlaWdodD0iMjMiIGZpbGw9IiNjMDhjMzUiLz48dGV4dCB4PSIxMTkuNzY0NzA1ODgyMzUyOTMiIHk9IjIwMiIgdGV4dC1hbmNob3I9ImVuZCI+MTM8L3RleHQ+PHRleHQgeD0iNTA3LjI5NDExNzY0NzA1ODgiIHk9IjIwMiI+MTI8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjE14oCTMjk8L3RleHQ+PHJlY3QgeD0iNzIuMCIgeT0iMjE1IiB3aWR0aD0iMjIwLjAiIGhlaWdodD0iMjMiIGZpbGw9IiMzNDU1ODYiLz48cmVjdCB4PSIzNDgiIHk9IjIxNSIgd2lkdGg9IjIwNy4wNTg4MjM1Mjk0MTE3NyIgaGVpZ2h0PSIyMyIgZmlsbD0iI2MwOGMzNSIvPjx0ZXh0IHg9IjY4LjAiIHk9IjIzMSIgdGV4dC1hbmNob3I9ImVuZCI+MTc8L3RleHQ+PHRleHQgeD0iNTU5LjA1ODgyMzUyOTQxMTciIHk9IjIzMSI+MTY8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMzEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiPjDigJMxNDwvdGV4dD48dGV4dCB4PSIyOTIuMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj4wPC90ZXh0Pjx0ZXh0IHg9IjM0OC4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjA8L3RleHQ+PHRleHQgeD0iMjM3LjAiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCI+NC4yNTwvdGV4dD48dGV4dCB4PSI0MDMuMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj40LjI1PC90ZXh0Pjx0ZXh0IHg9IjE4Mi4wIiB5PSIyNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiPjguNTwvdGV4dD48dGV4dCB4PSI0NTguMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj44LjU8L3RleHQ+PHRleHQgeD0iMTI3LjAiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCI+MTIuNzU8L3RleHQ+PHRleHQgeD0iNTEzLjAiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCI+MTIuNzU8L3RleHQ+PHRleHQgeD0iNzIuMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj4xNzwvdGV4dD48dGV4dCB4PSI1NjguMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIj4xNzwvdGV4dD48cGF0aCBkPSJNNzIgMjQ2IEgyOTIgTTM0OCAyNDYgSDU2OCIgc3Ryb2tlPSIjMWMyOTQ3Ii8+PHRleHQgeD0iMzIwIiB5PSIyODciIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBlcmNlbnQgb2YgdG90YWwgcG9wdWxhdGlvbjwvdGV4dD48L2c+PC9zdmc+"
+ }
+}</script><script id="embedded-brand" type="application/json">{"school":"","colour":"#345586","logo":""}</script>
+</head><body><header><div class="wrap head"><img id="headLogo" class="brandlogo" alt="School logo" hidden><div><div class="kicker">VCE revision collection · v3.1</div><h1>Geography — VCE Exam Simulator</h1><div class="sub">2027 cohort · Units 3 &amp; 4 · 80 marks · <span id="schoolLabel"></span>Independent practice</div></div></div></header><nav aria-label="Main navigation"><button data-page="new" class="active">New Exam</button><button data-page="resume">Resume Exam</button><button data-page="history">Previous Results</button><button data-page="teacher">Teacher Tools</button><a class="button" href="https://combatrobotlive.github.io/vce-revision-apps/">Main Hub</a></nav><main id="main" aria-live="off"></main><footer><span id="storageStatus">Local browser storage</span> · Created by Daniel Kerrison, Engineering Teacher, Southport State High School, with AI-assisted development. Independent resource; not endorsed by VCAA or the school. No accounts. Offline copies do not track. <a href="https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/geography" target="_blank" rel="noopener noreferrer">Official VCAA exam materials</a>.</footer><div id="printArea" aria-hidden="true"></div><dialog id="figureDialog" class="dialog"><div class="row between"><h3 id="zoomTitle">Figure</h3><button id="closeFigure">Close</button></div><img id="zoomImage" alt="Enlarged Data Book figure"></dialog>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id),main=$('main'),B=JSON.parse($('exam-bank').textContent),V=B.version,KEY='vce-revision-apps.geography.exam.v1',BRAND=KEY+'.brand',ALL=B.pools.flat(),MAP=new Map(ALL.map(q=>[q.id,q]));
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),sum=a=>a.reduce((x,y)=>x+y,0),total=q=>sum(q.parts.map(p=>p.marks)),safeImg=s=>typeof s==='string'&&/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(s),now=()=>Date.now();
+let memory={},persistent=true;function get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){persistent=false;return memory[k]??d}}function put(k,v){memory[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){persistent=false}storageLabel()}function storageLabel(){ $('storageStatus').textContent=persistent?'Responses saved to this browser':'Memory only — use Export backup before closing'}
+const defaultBrand={school:'',colour:'#345586',logo:''};let brand={...defaultBrand,...JSON.parse($('embedded-brand').textContent),...get(BRAND,{})},state=get(KEY,{active:null,history:[]});if(!state||typeof state!=='object'||!Array.isArray(state.history))state={active:null,history:[]};
+function save(){put(KEY,state)}function applyBrand(){if(!/^#[0-9a-f]{6}$/i.test(brand.colour))brand.colour=defaultBrand.colour;document.documentElement.style.setProperty('--blue',brand.colour);$('schoolLabel').textContent=brand.school?brand.school+' · ':'';const l=$('headLogo');l.hidden=!safeImg(brand.logo);if(!l.hidden)l.src=brand.logo;else l.removeAttribute('src')};applyBrand();
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h||1}function rng(seed){let a=hash(seed);return()=>{a=(a+0x6d2b79f5)|0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+function makeCode(input){let s=String(input??'').trim().toUpperCase();if(!s)throw Error('Enter a seed or set code.');if(s.includes(':')){if(!s.startsWith(V+':'))throw Error('This code uses a different generator version.');s=s.slice(V.length+1)}if(!/^[A-Z0-9_-]{1,40}$/.test(s))throw Error('Use 1–40 letters, digits, hyphens or underscores.');return V+':'+s}
+function randomCode(){let a=new Uint32Array(2);if(globalThis.crypto?.getRandomValues)crypto.getRandomValues(a);else{a[0]=now()>>>0;a[1]=Math.random()*4294967296}return V+':'+Array.from(a,x=>x.toString(36).toUpperCase()).join('-')}
+function generate(code){code=makeCode(code);const rand=rng(code),pick=a=>a[Math.floor(rand()*a.length)];let qs=B.pools.map(p=>pick(p)); // Choose at least three distinct data-book figures, preserving the same blueprint.
+ const count=()=>new Set(qs.filter(q=>q.figure).map(q=>q.figure)).size;
+ if(count()<3){let ixs=[2,3,4,5,6,8,9].filter(i=>!qs[i].figure&&B.pools[i].some(q=>q.figure));while(count()<3&&ixs.length){const i=ixs.splice(Math.floor(rand()*ixs.length),1)[0];qs[i]=pick(B.pools[i].filter(q=>q.figure))}}
+ return {code,ids:qs.map(q=>q.id)} }
+function resolve(rec){if(!rec||rec.version!==V||!Array.isArray(rec.ids)||rec.ids.length!==10)throw Error('Paper version is incompatible.');const qs=rec.ids.map((id,i)=>B.pools[i].find(q=>q.id===id));if(qs.some(x=>!x))throw Error('Paper contains unknown question IDs.');if(rec.code&&JSON.stringify(generate(rec.code).ids)!==JSON.stringify(rec.ids))throw Error('Saved paper does not match its set code.');return qs}
+function figures(qs){let out=[];for(const q of qs)if(q.figure&&!out.includes(q.figure))out.push(q.figure);return out}
+const figureNum=(qs,q)=>figures(qs).indexOf(q.figure)+1;
+function fresh(code,timed=true){let paper=generate(code),t=now();return {...paper,version:V,runId:randomCode()+'-'+t,started:t,readingEnd:timed?t+15*60000:t,writingEnd:timed?t+135*60000:null,timed,answers:{},drawings:{},marks:{},index:0,submitted:null}}
+function phase(rec,t=now()){if(rec.submitted)return 'submitted';if(rec.timed&&t>=rec.writingEnd)return 'expired';if(rec.timed&&t<rec.readingEnd)return 'reading';return 'writing'}
+function fmt(ms){let n=Math.max(0,Math.ceil(ms/1000));return [Math.floor(n/3600),Math.floor(n/60)%60,n%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function answered(rec,q,i){const k=q.id+':'+i;return !!(String(rec.answers[k]??'').trim()||rec.drawings[k]?.length)}
+function countParts(qs){return sum(qs.map(q=>q.parts.length))}function countAnswered(rec,qs){return sum(qs.map(q=>q.parts.filter((p,i)=>answered(rec,q,i)).length))}function totalScore(rec,qs){let mark=0,graded=0;for(const q of qs)q.parts.forEach((p,i)=>{const k=q.id+':'+i;if(Object.hasOwn(rec.marks,k)&&Number.isInteger(rec.marks[k])&&rec.marks[k]>=0&&rec.marks[k]<=p.marks){mark+=rec.marks[k];graded+=p.marks}});return {mark,graded}}
+let page='new',reviewId=null,teacherCode='',teacherPaper=null;function nav(p){page=p;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));render();window.scrollTo({top:0,behavior:'auto'})}
+function msg(t){let el=$('message');if(el){el.hidden=false;el.textContent=t}else window.alert(t)}
+function setMain(s){main.innerHTML=s;storageLabel()}
+function intro(){setMain(`<section class="panel"><div class="row between"><h2>Prepare for your VCE Geography examination</h2><span class="status">2027 practice</span></div><div class="grid"><div class="metric"><b>80</b><span>Total marks</span></div><div class="metric"><b>15 min</b><span>Reading time</span></div><div class="metric"><b>120 min</b><span>Writing time</span></div><div class="metric"><b>10</b><span>Compulsory question groups</span></div></div><p>Original short, multi-part and extended written tasks covering changing land cover and land use, population dynamics, and population issues. Each paper includes an independent illustrated Data Book and questions about your own studied locations and fieldwork.</p><div class="notice"><strong>2027 provisional format.</strong> VCAA lists the Geography Study Design as accredited from 2022. The published March 2025 specifications document is listed but its DOCX could not be retrieved; the 2025 examination directly confirms the timing, 80-mark total, compulsory written tasks and Data Book. Ten groups is this simulator's fixed practice blueprint, not a guaranteed official count. No calculator or multiple-choice section. Check your school's 2027 instructions. The data book contains fictional practice data and schematic maps, not official or real-world observations.</div><div class="field"><label for="seed">Teacher set code or seed (optional)</label><input id="seed" placeholder="Leave blank for a new random set" autocomplete="off" maxlength="60"></div><div class="row"><button class="primary" id="start">Start timed exam</button><button id="untimed">Untimed practice</button>${state.active?'<button id="continue">Resume saved exam</button>':''}</div><p id="message" class="notice" hidden role="status"></p></section><section class="panel"><h3>Before you start</h3><p>Bring your own case knowledge: one deforestation location, one glacier/ice-sheet location, your land-use fieldwork site, one growing and one ageing country. Use evidence and appropriate geographic concepts. Practise without a calculator; draw on the built-in sketch pad where requested (or on paper and self-assess).</p><p>During timed reading, responses are locked. The timer continues if you leave or close the page. Answers and sketches are saved locally. Marking guides become available only after submission. Written and diagram answers require your judgement, not automated VCAA grades.</p><p><a href="https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/geography/geography" target="_blank" rel="noopener noreferrer">VCAA Study Design</a> · <a href="https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/geography" target="_blank" rel="noopener noreferrer">Examination specifications and past papers</a> · <a href="https://www.vcaa.vic.edu.au/sites/default/files/2025-12/2025-Geography.pdf" target="_blank" rel="noopener noreferrer">2025 paper used for format reference</a></p></section>`);$('start').onclick=()=>start(true);$('untimed').onclick=()=>start(false);if($('continue'))$('continue').onclick=()=>nav('resume')}
+function start(timed){try{const code=$('seed').value.trim()?makeCode($('seed').value):randomCode();if(state.active&&!confirm('Replace your current unfinished exam? Export a backup first if you want to keep it.'))return;$('printArea').innerHTML='';state.active=fresh(code,timed);save();nav('resume')}catch(e){msg(e.message)}}
+function figHTML(id,n,zoom=true){return `<figure class="fig"><figcaption><strong>Figure ${n}</strong> · Original illustrative practice material</figcaption><img src="${B.figures[id]}" alt="Data Book Figure ${n}: ${esc(id.replaceAll('-',' '))}. Values and labels appear in the image." loading="${zoom?'lazy':'eager'}">${zoom?`<button type="button" data-zoom="${esc(id)}" data-fig="${n}">Enlarge figure ${n}</button>`:''}</figure>`}
+function zoomEvents(){main.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>{$('zoomTitle').textContent='Data Book Figure '+b.dataset.fig;$('zoomImage').src=B.figures[b.dataset.zoom];$('figureDialog').showModal()})}$('closeFigure').onclick=()=>$('figureDialog').close();
+function bookHTML(qs,focus){const fs=figures(qs);return `<aside class="panel databook" id="dataBook"><h3>Data Book</h3><p class="small">All values, maps and graphs are original illustrative data. Figure labels correspond to this set.</p>${focus?`<p class="small"><strong>Current question:</strong> Figure ${fs.indexOf(focus)+1}</p>`:'<p class="small">No figure required for this question.</p>'}${fs.map((id,i)=>`<div id="data-${i+1}">${figHTML(id,i+1)}</div>`).join('')}</aside>`}
+function attachSketch(canvas,rec,key,locked){const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;let strokes=rec.drawings[key]||[],active=null;const paint=()=>{ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);ctx.strokeStyle='#253c5c';ctx.lineWidth=2.5;ctx.lineCap='round';ctx.lineJoin='round';for(const s of strokes){if(!s.length)continue;ctx.beginPath();ctx.moveTo(s[0][0]*w,s[0][1]*h);for(let i=1;i<s.length;i++)ctx.lineTo(s[i][0]*w,s[i][1]*h);if(s.length===1)ctx.lineTo(s[0][0]*w+.5,s[0][1]*h+.5);ctx.stroke()}};paint();if(locked)return;function point(e){const r=canvas.getBoundingClientRect();return [Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))].map(x=>Math.round(x*10000)/10000)}canvas.onpointerdown=e=>{if(phase(rec)!=='writing')return;e.preventDefault();if(strokes.length>=250)return;canvas.setPointerCapture(e.pointerId);active=[point(e)];strokes.push(active);paint()};canvas.onpointermove=e=>{if(!active||active.length>=1200||phase(rec)!=='writing')return;active.push(point(e));paint()};const end=()=>{if(!active)return;active=null;rec.drawings[key]=strokes;save();updateProgress()};canvas.onpointerup=end;canvas.onpointercancel=end;canvas.onlostpointercapture=end;canvas._clear=()=>{if(phase(rec)!=='writing')return;strokes=[];rec.drawings[key]=[];paint();save();updateProgress()};canvas._undo=()=>{if(phase(rec)!=='writing')return;strokes.pop();rec.drawings[key]=strokes;paint();save();updateProgress()}}
+function sketchHTML(key,locked=false){return `<div class="field"><canvas class="sketch" width="800" height="400" id="sketch-${key}" aria-label="Sketch response ${esc(key)}"></canvas>${locked?'':`<div class="row"><button type="button" data-undo="${key}">Undo stroke</button><button type="button" data-clear="${key}">Clear sketch</button><span class="small">Draw with a mouse, stylus or touch. Add labels in the text response if needed.</span></div>`}</div>`}
+function finish(reason='Submitted'){const rec=state.active;if(!rec)return;rec.submitted=now();rec.reason=reason;rec.marks=rec.marks||{};state.history.unshift(rec);state.active=null;save();reviewId=rec.runId;nav('review')}
+function resume(){const r=state.active;if(!r){setMain('<section class="panel"><h2>No unfinished examination</h2><p>Start a new exam or review your previous results.</p><button class="primary" id="newExam">New Exam</button></section>');$('newExam').onclick=()=>nav('new');return}let qs;try{qs=resolve(r)}catch(e){setMain(`<section class="panel"><h2>Unable to resume</h2><p>${esc(e.message)}</p><button id="discard">Discard incompatible exam</button></section>`);$('discard').onclick=()=>{if(confirm('Discard this exam?')){state.active=null;save();nav('new')}};return}if(phase(r)==='expired'){finish('Writing time expired');return}const locked=phase(r)==='reading';r.index=Math.max(0,Math.min(9,Number.isInteger(r.index)?r.index:0));const q=qs[r.index],parts=q.parts,fs=figures(qs);setMain(`<section class="panel"><div class="row between"><div><div class="small">${esc(r.code)} · ${r.timed?'Timed exam':'Untimed practice'}</div><div class="row"><span class="status ${locked?'warn':'good'}" id="phaseLabel">${locked?'Reading time — responses locked':'Writing time'}</span><span id="timer" class="timer" aria-label="Time remaining">${r.timed?fmt((locked?r.readingEnd:r.writingEnd)-now()):'Untimed'}</span></div></div><div class="row"><button id="submit" class="danger" ${locked?'disabled':''}>Submit exam</button></div></div><div class="progress"><i id="progressBar"></i></div><p class="small" id="answered"></p><div class="qnav" aria-label="Question navigation">${qs.map((x,i)=>`<button data-q="${i}" aria-label="Question ${i+1}" class="${r.index===i?'selected':''}">${i+1}</button>`).join('')}</div>${locked?'<div class="notice">You may read questions and the Data Book but cannot enter answers until writing time starts. <button id="skipRead">Skip reading time (practice only)</button></div>':''}<div class="row"><button id="back" ${r.index===0?'disabled':''}>Previous</button><button id="next" ${r.index===9?'disabled':''}>Next question</button>${q.figure?`<button id="goFig">View Figure ${figureNum(qs,q)}</button>`:''}<span class="small">All questions compulsory.</span></div></section><div class="examgrid"><article class="panel"><div class="row between"><h2>Question ${r.index+1}</h2><span class="marks">${total(q)} marks</span></div>${q.figure?`<p class="notice">Use Figure ${figureNum(qs,q)} in the Data Book for this question, where relevant.</p>`:''}${q.context?`<p>${esc(q.context)}</p>`:''}${parts.map((p,i)=>{const k=q.id+':'+i;return `<div class="part"><div class="row between"><strong>(${String.fromCharCode(97+i)})</strong><span class="marks">${p.marks} marks</span></div><p class="stem">${esc(p.stem)}</p>${p.draw?sketchHTML(k,locked):''}<label for="resp-${k}" class="small">${p.draw?'Annotations / written notes':'Your response'}</label><textarea id="resp-${k}" data-answer="${k}" rows="${Math.min(10,2+p.marks)}" ${locked?'disabled':''} placeholder="${locked?'Reading time — locked':'Type your answer here'}">${esc(r.answers[k]||'')}</textarea></div>`}).join('')}<div class="row"><button id="bottomPrev" ${r.index===0?'disabled':''}>Previous</button><button id="bottomNext" ${r.index===9?'disabled':''}>Next question</button></div></article>${bookHTML(qs,q.figure)}</div>`);main.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>move(Number(b.dataset.q)));const mv=d=>()=>move(r.index+d);$('back').onclick=$('bottomPrev').onclick=mv(-1);$('next').onclick=$('bottomNext').onclick=mv(1);$('submit').onclick=()=>{if(phase(r)==='writing'&&confirm(`Submit this exam? ${countAnswered(r,qs)} of ${countParts(qs)} response parts are attempted. Marking guides will be unlocked.`))finish()};if($('skipRead'))$('skipRead').onclick=()=>{if(confirm('Skip the remaining reading time and start a full 120-minute writing period now? This is a practice modification.')){r.readingEnd=now();r.writingEnd=r.readingEnd+120*60000;r.skippedReading=true;save();resume()}};if($('goFig'))$('goFig').onclick=()=>document.getElementById('data-'+figureNum(qs,q)).scrollIntoView({behavior:'smooth',block:'center'});main.querySelectorAll('[data-answer]').forEach(t=>t.oninput=()=>{if(phase(r)!=='writing')return;r.answers[t.dataset.answer]=t.value;save();updateProgress()});for(let i=0;i<parts.length;i++){const k=q.id+':'+i;if(parts[i].draw){const c=$('sketch-'+k);attachSketch(c,r,k,locked);if(!locked){main.querySelector(`[data-clear="${k}"]`).onclick=c._clear;main.querySelector(`[data-undo="${k}"]`).onclick=c._undo}}}zoomEvents();updateProgress();function move(i){if(i<0||i>9)return;r.index=i;save();resume();window.scrollTo({top:0,behavior:'auto'})}}
+function updateProgress(){const r=state.active;if(!r||page!=='resume'||!$('answered'))return;const qs=resolve(r),a=countAnswered(r,qs),n=countParts(qs);$('answered').textContent=`${a} of ${n} response parts attempted · ${r.timed?'timer continues when you leave':'untimed practice'} · ${persistent?'saved locally':'session only'}`;$('progressBar').style.width=(100*a/n)+'%';main.querySelectorAll('[data-q]').forEach(b=>{let q=qs[Number(b.dataset.q)];b.classList.toggle('done',q.parts.every((p,i)=>answered(r,q,i)))})}
+function history(){if(state.active){setMain('<section class="panel"><h2>Previous Results locked while an exam is unfinished</h2><p>Submit the active examination before accessing past marking guides.</p><button id="resume">Resume exam</button></section>');$('resume').onclick=()=>nav('resume');return}setMain(`<section class="panel"><div class="row between"><h2>Previous Results</h2><button id="newExam">New Exam</button></div><p class="small">Results are raw practice marks. They do not represent a VCE study score or scaled grade.</p>${state.history.length?`<div style="overflow:auto"><table class="table"><thead><tr><th>Completed</th><th>Set code</th><th>Result</th><th>Review</th></tr></thead><tbody>${state.history.map(r=>{let t;try{t=totalScore(r,resolve(r))}catch(e){return ''}return `<tr><td>${esc(new Date(r.submitted).toLocaleString())}<br><span class="small">${esc(r.reason)}</span></td><td class="code">${esc(r.code)}</td><td>${t.graded===80?`${t.mark}/80`:t.graded?`${t.mark}/${t.graded} assessed`:'Not marked'}</td><td><button data-review="${esc(r.runId)}">Review</button></td></tr>`}).join('')}</tbody></table></div>`:'<p>No completed exams yet.</p>'}</section>`);$('newExam').onclick=()=>nav('new');main.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{reviewId=b.dataset.review;nav('review')})}
+function review(){const r=state.history.find(x=>x.runId===reviewId);if(!r){nav('history');return}const qs=resolve(r);setMain(`<section class="panel"><div class="row between"><h2>Mark and review your exam</h2><button id="allResults">Previous Results</button></div><p class="code">${esc(r.code)} · ${esc(r.reason)}${r.skippedReading?' · reading shortened':''}</p><div class="grid"><div class="metric"><b id="scoreTotal">—</b><span>Marks awarded (out of 80)</span></div><div class="metric"><b id="gradedTotal">—</b><span>Marks available on assessed parts</span></div><div class="metric"><b>${countAnswered(r,qs)}/${countParts(qs)}</b><span>Response parts attempted</span></div></div><p class="notice">Self-assess all written and sketch responses using the task-specific marking points. For extended answers, consider geographic knowledge, skills, relevant concepts and data interpretation. Credit other valid evidence from your own case studies. Enter a mark only after reviewing the response; blank means unmarked.</p><div class="row"><button id="zeroBlank">Award zero to unanswered parts</button><button id="reviewPrint">Print marking guide</button></div><div id="coverage"></div></section>${qs.map((q,j)=>`<article class="panel"><div class="row between"><h3>Question ${j+1} · ${esc(q.title)}</h3><span class="marks">${total(q)} marks · ${esc(q.topic)}</span></div>${q.figure?figHTML(q.figure,figureNum(qs,q),false):''}${q.parts.map((p,i)=>{const k=q.id+':'+i;return `<div class="part"><p class="stem">(${String.fromCharCode(97+i)}) ${esc(p.stem)} <span class="marks">(${p.marks} marks)</span></p><strong class="small">Your answer</strong>${p.draw?sketchHTML(k,true):''}<div class="answer">${esc(r.answers[k]||'(No written response)')}</div><div class="guide"><strong>Suggested marking points</strong>\n${esc(p.guide)}</div><label for="mark-${k}">Awarded mark</label> <input type="number" id="mark-${k}" data-mark="${k}" min="0" max="${p.marks}" step="1" value="${Object.hasOwn(r.marks,k)?r.marks[k]:''}" aria-label="Mark for question ${j+1} part ${String.fromCharCode(97+i)}"> / ${p.marks}</div>`}).join('')}</article>`).join('')}<section class="panel"><button class="primary" id="done">Save marks and return to results</button></section>`);$('allResults').onclick=$('done').onclick=()=>{save();nav('history')};$('reviewPrint').onclick=()=>printPaper(r,true);$('zeroBlank').onclick=()=>{qs.forEach(q=>q.parts.forEach((p,i)=>{const k=q.id+':'+i;if(!answered(r,q,i)&&!Object.hasOwn(r.marks,k)){r.marks[k]=0;$('mark-'+k).value='0'}}));save();scoreUpdate(r,qs)};main.querySelectorAll('[data-mark]').forEach(el=>el.oninput=()=>{const k=el.dataset.mark,v=el.value,n=Number(v);if(v==='')delete r.marks[k];else if(Number.isInteger(n)&&n>=0&&n<=Number(el.max)){r.marks[k]=n;el.setCustomValidity('')}else{el.setCustomValidity('Enter a whole number within the mark range.');return}el.setCustomValidity('');save();scoreUpdate(r,qs)});qs.forEach(q=>q.parts.forEach((p,i)=>{if(p.draw)attachSketch($('sketch-'+q.id+':'+i),r,q.id+':'+i,true)}));scoreUpdate(r,qs)}
+function scoreUpdate(r,qs){const t=totalScore(r,qs);$('scoreTotal').textContent=t.graded===80?t.mark+'/80':t.mark+' (partial)';$('gradedTotal').textContent=t.graded+'/80';$('coverage').innerHTML='<h3 style="margin-top:18px">Topic-by-topic review</h3>'+coverageTable(qs,r)}
+function coverageTable(qs,r=null){return `<table class="table"><thead><tr><th>Area of Study</th><th>Available</th>${r?'<th>Marked</th><th>Awarded</th>':''}</tr></thead><tbody>${B.topics.map(t=>{const x=qs.filter(q=>q.topic===t),tot=sum(x.map(total)),score=r?totalScore(r,x):null;return `<tr><td>${esc(t)}</td><td>${tot}</td>${r?`<td>${score.graded}</td><td>${score.mark}</td>`:''}</tr>`}).join('')}</tbody></table>`}
+function printPaper(rec,answers){const qs=resolve({...rec,version:V}),fs=figures(qs);$('printArea').innerHTML=`<div class="paperheading">${safeImg(brand.logo)?`<img class="print-brand" src="${brand.logo}" alt="School logo">`:''}<h1>VCE Geography — ${answers?'Teacher marking guide':'Practice examination'}</h1><p>${esc(brand.school||'Independent practice resource')} · 2027 · Units 3 &amp; 4</p><p>80 marks · 15 min reading · 120 min writing · All questions compulsory</p><p class="code">Set code: ${esc(rec.code)}</p><p>Unofficial original assessment. Data Book figures are illustrative. ${answers?'Marking points are suggestions; credit valid alternatives.':'Use normal stationery, coloured pencils or water-based markers. Do not use a calculator.'}</p>${answers?'':'<p>Student name: ________________________________________</p>'}</div>${qs.map((q,j)=>`<section class="print-q"><h3>Question ${j+1} (${total(q)} marks)</h3>${q.figure?`<p>Refer to Data Book Figure ${figureNum(qs,q)}.</p>`:''}${q.parts.map((p,i)=>`<p><b>(${String.fromCharCode(97+i)})</b> ${esc(p.stem)} <b>(${p.marks} marks)</b></p>${answers?`<p class="print-guide">${esc(p.guide)}</p>`:`${p.draw?'<div class="print-sketch"></div>':''}${Array.from({length:Math.min(12,Math.max(2,p.marks*2))},()=>'<div class="printline"></div>').join('')}`}`).join('')}</section>`).join('')}<section class="page-break"><h1>Data Book</h1><p>Set code: ${esc(rec.code)} · Original illustrative figures</p>${fs.map((id,i)=>`<figure class="print-figure"><figcaption><strong>Figure ${i+1}</strong></figcaption><img src="${B.figures[id]}" alt="Figure ${i+1}"></figure>`).join('')}</section>${answers?`<section class="page-break"><h2>Study Design coverage</h2>${coverageTable(qs)}</section>`:''}`;window.print()}
+function teacher(){if(state.active){setMain(`<section class="panel"><h2>Teacher Tools locked while an exam is unfinished</h2><p>Resume and submit the active exam before accessing marking guides. You can export your progress without viewing solutions.</p><div class="row"><button id="resume">Resume exam</button><button id="backup">Export backup</button></div></section>`);$('resume').onclick=()=>nav('resume');$('backup').onclick=backup;return}if(!teacherCode)teacherCode=randomCode();if(!teacherPaper)teacherPaper={...generate(teacherCode),version:V};const qs=resolve(teacherPaper);setMain(`<section class="panel"><h2>Teacher Tools</h2><p>Reproduce the complete 80-mark paper and its Data Book with a versioned set code. Share only the code with students. The student app will reproduce the same questions, figures and marks.</p><div class="field"><label for="teacherCode">Set code or seed</label><input id="teacherCode" value="${esc(teacherPaper.code)}"></div><div class="row"><button class="primary" id="generate">Generate set</button><button id="randomSet">Random new set</button><button id="copyCode">Copy set code</button></div><p id="message" class="notice" hidden role="status"></p><div class="row" style="margin-top:12px"><button id="studentPrint">Print student paper + Data Book</button><button id="teacherPrint">Print teacher marking guide</button></div><h3 style="margin-top:18px">Paper blueprint</h3><table class="table"><thead><tr><th>Question</th><th>Task</th><th>Marks</th></tr></thead><tbody>${qs.map((q,i)=>`<tr><td>${i+1}</td><td>${esc(q.title)}${q.figure?' · Figure '+figureNum(qs,q):''}</td><td>${total(q)}</td></tr>`).join('')}<tr><th colspan="2">Total</th><th>80</th></tr></tbody></table><h3 style="margin-top:18px">Coverage check</h3>${coverageTable(qs)}<p class="small">Blueprint uses 40 marks from each unit with all four Areas of Study and compulsory case-study/fieldwork tasks. This balance and 10-group pattern are practice decisions, not a guarantee of future official paper structure.</p></section><section class="panel"><h3>School branding</h3><div class="field"><label for="school">School name</label><input id="school" maxlength="100" value="${esc(brand.school)}"></div><div class="row"><label for="colour">Accent colour</label><input type="color" id="colour" value="${esc(brand.colour)}"><label for="logo">Logo (PNG, JPEG, WebP; ≤ 350 KB)</label><input type="file" id="logo" accept="image/png,image/jpeg,image/webp"></div><div class="row"><button id="saveBrand">Save branding</button><button id="removeLogo">Remove logo</button><button id="resetBrand">Reset branding</button></div></section><section class="panel"><h3>Standalone app and data</h3><p>Download an offline HTML with your branding but without progress or analytics. Export or import your separate local exam backup as needed.</p><div class="row"><button id="download">Download App</button><button id="backup">Export backup</button><label class="button" for="import">Import backup</label><input id="import" type="file" accept="application/json,.json" class="sr-only"></div><div class="row" style="margin-top:12px"><button id="diagnostics">Run diagnostics</button></div><pre id="diag" class="log" hidden></pre></section>`);$('generate').onclick=()=>{try{teacherCode=makeCode($('teacherCode').value);teacherPaper={...generate(teacherCode),version:V};teacher()}catch(e){msg(e.message)}};$('randomSet').onclick=()=>{teacherCode=randomCode();teacherPaper={...generate(teacherCode),version:V};teacher()};$('copyCode').onclick=async()=>{try{await navigator.clipboard.writeText(teacherPaper.code);msg('Set code copied.')}catch(e){$('teacherCode').select();msg('Copy the selected set code manually.')}};$('studentPrint').onclick=()=>printPaper(teacherPaper,false);$('teacherPrint').onclick=()=>printPaper(teacherPaper,true);$('saveBrand').onclick=()=>{brand.school=$('school').value.trim().slice(0,100);brand.colour=$('colour').value;put(BRAND,brand);applyBrand();msg('Branding saved.')};$('logo').onchange=()=>{const f=$('logo').files[0];if(!f)return;if(f.size>350000||!['image/png','image/jpeg','image/webp'].includes(f.type)){msg('Choose a PNG, JPEG or WebP logo up to 350 KB.');return}const fr=new FileReader();fr.onload=()=>{if(safeImg(fr.result)){brand.logo=fr.result;put(BRAND,brand);applyBrand();msg('Logo saved.')}};fr.readAsDataURL(f)};$('removeLogo').onclick=()=>{brand.logo='';put(BRAND,brand);applyBrand()};$('resetBrand').onclick=()=>{brand={...defaultBrand};put(BRAND,brand);applyBrand();teacher()};$('download').onclick=downloadApp;$('backup').onclick=backup;$('import').onchange=importBackup;$('diagnostics').onclick=()=>{const r=diagnostics();$('diag').hidden=false;$('diag').textContent=JSON.stringify(r,null,2)}}
+function download(name,txt,type){const url=URL.createObjectURL(new Blob([txt],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+function downloadApp(){const clone=document.documentElement.cloneNode(true);clone.querySelector('#vce-hosted-analytics')?.remove();clone.querySelectorAll('script[src]').forEach(s=>s.remove());clone.querySelector('#main').innerHTML='';clone.querySelector('#printArea').innerHTML='';clone.querySelector('#embedded-brand').textContent=JSON.stringify(brand).replace(/</g,'\\u003c');clone.querySelector('#headLogo').removeAttribute('src');clone.querySelector('#headLogo').hidden=true;clone.querySelector('#schoolLabel').textContent='';clone.querySelector('#zoomImage').removeAttribute('src');clone.querySelector('#figureDialog').removeAttribute('open');download('vce-geography-exam-offline.html','<!doctype html>\n'+clone.outerHTML,'text/html;charset=utf-8')}
+function backup(){download('vce-geography-exam-backup.json',JSON.stringify({schema:1,version:V,state},null,2),'application/json')}
+function validRec(r,completed){const qs=resolve(r);if(typeof r.runId!=='string'||r.runId.length>150||typeof r.timed!=='boolean'||!Number.isFinite(r.started)||!Number.isFinite(r.readingEnd)||(r.timed&&!Number.isFinite(r.writingEnd))||!Number.isInteger(r.index)||r.index<0||r.index>9||!r.answers||!r.drawings||!r.marks||!!r.submitted!==completed)throw Error('Invalid exam record.');const pm=new Map(qs.flatMap(q=>q.parts.map((p,i)=>[q.id+':'+i,p])));for(const [k,v] of Object.entries(r.answers))if(!pm.has(k)||typeof v!=='string'||v.length>100000)throw Error('Invalid saved response.');for(const [k,v] of Object.entries(r.marks))if(!pm.has(k)||!Number.isInteger(v)||v<0||v>pm.get(k).marks)throw Error('Invalid saved mark.');for(const [k,v] of Object.entries(r.drawings)){if(!pm.get(k)?.draw||!Array.isArray(v)||v.length>250||v.some(s=>!Array.isArray(s)||s.length>1200||s.some(pt=>!Array.isArray(pt)||pt.length!==2||pt.some(n=>!Number.isFinite(n)||n<0||n>1))))throw Error('Invalid drawing.')}return true}
+async function importBackup(e){try{const f=e.target.files[0];if(!f)return;if(f.size>10000000)throw Error('Backup is too large.');const b=JSON.parse(await f.text());if(b.schema!==1||b.version!==V||!Array.isArray(b.state?.history))throw Error('Incompatible backup.');if(b.state.active)validRec(b.state.active,false);b.state.history.forEach(r=>validRec(r,true));if(!confirm('Merge results from this backup? Existing completed exams will not be overwritten. Import an unfinished exam only if there is none saved.'))return;const ids=new Set(state.history.map(r=>r.runId));state.history.push(...b.state.history.filter(r=>!ids.has(r.runId)));state.history.sort((a,b)=>b.submitted-a.submitted);if(!state.active&&b.state.active)state.active=b.state.active;save();nav(state.active?'resume':'history')}catch(e){msg(e.message)}}
+function diagnostics(n=100){let errs=[],sig=new Set(),seen=new Set(),counts=[],sigsBySlot=B.pools.map(()=>new Set());for(let i=0;i<n;i++){const a=generate('CHECK-'+i),b=generate('CHECK-'+i),q=resolve({...a,version:V});if(JSON.stringify(a)!==JSON.stringify(b)||q.length!==10||sum(q.map(total))!==80||sum(q.slice(0,5).map(total))!==40||figures(q).length<3||new Set(q.map(z=>z.topic)).size!==4||q.some((z,j)=>total(z)!==B.slots[j]))errs.push('Seed '+i);sig.add(JSON.stringify(q.map(z=>z.parts.map(p=>[p.stem,p.guide,p.marks]))));q.forEach((z,j)=>{seen.add(z.id);sigsBySlot[j].add(z.id)});counts.push(figures(q).length)}for(const q of ALL){if(!q.parts.length||q.parts.some(p=>!p.stem||!p.guide||!Number.isInteger(p.marks)||p.marks<=0)||(q.figure&&!B.figures[q.figure]))errs.push(q.id)}return {status:errs.length?'FAIL':'PASS',seedTests:n,distinctPapers:sig.size,questionGroupsSeen:seen.size,totalGroups:ALL.length,bySlot:sigsBySlot.map(s=>s.size),figuresPerPaper:[Math.min(...counts),Math.max(...counts)],totalMarks:80,errors:errs}}
+function render(){if(page==='new')intro();else if(page==='resume')resume();else if(page==='history')history();else if(page==='teacher')teacher();else if(page==='review')review()}
+let prevPhase=null;function tick(){const r=state.active;if(!r)return;const ph=phase(r);if(ph==='expired'){finish('Writing time expired');prevPhase=null;return}if(page==='resume'){const old=$('phaseLabel')?.textContent;if(old&&ph==='writing'&&old.startsWith('Reading'))resume();if($('timer'))$('timer').textContent=r.timed?fmt((ph==='reading'?r.readingEnd:r.writingEnd)-now()):'Untimed'}prevPhase=ph}
+document.querySelectorAll('nav [data-page]').forEach(b=>b.onclick=()=>nav(b.dataset.page));window.addEventListener('storage',e=>{if(e.key===KEY){$('storageStatus').textContent='Progress changed in another tab — reload to synchronise before continuing';}});if(state.active){try{resolve(state.active);if(phase(state.active)==='expired')finish('Writing time expired');else nav('resume')}catch(e){nav('new')}}else nav('new');setInterval(tick,250);
+// Non-sensitive deterministic diagnostics, not a grading API.
+window.GeoExam={generate,diagnostics,phase,makeCode,resolve,version:V};
+})();
+
+</script></body></html>
