@@ -1,0 +1,1489 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1c2947"><meta name="author" content="Daniel Kerrison, Engineering Teacher, Southport State High School"><title>VCE Classical Studies — Exam Simulator 2027</title>
+<style>
+:root{--navy:#1c2947;--accent:#345586;--gold:#e5b250;--bg:#f5f6f9;--ink:#243247;--muted:#5c6a7b;--line:#d9e0eb;--good:#18734b;--warn:#875800}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:#345586}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d8a43c;outline-offset:2px}button{border:1px solid #bdc9da;border-radius:9px;background:#fff;color:var(--navy);padding:10px 15px;cursor:pointer;font-weight:650}button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}button.danger{color:#9b2c38}button:disabled{opacity:.45;cursor:not-allowed}header{background:var(--navy);color:white;border-bottom:4px solid var(--gold)}.head{max-width:1320px;margin:auto;padding:18px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px;flex:1;min-width:245px}.mark{background:#e8edf7;color:var(--navy);font-weight:800;border-radius:11px;padding:13px}.brand h1{font-size:1.2rem;line-height:1.3;margin:0}.brand small{color:#d3dceb}.head a{color:white;font-weight:650;text-decoration:none}.nav{background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 12px;position:sticky;top:0;z-index:5}.nav button{border:0;background:transparent;padding:10px 14px}.nav button.active{background:#e8edf7;color:var(--navy);box-shadow:inset 0 -3px var(--accent)}main{max-width:1160px;margin:24px auto;padding:0 18px 42px}.hero{background:var(--navy);color:white;border-radius:14px;padding:25px;margin-bottom:18px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}.hero p{color:#dce4f1;margin:.5em 0}.hero h2{margin:0;font-size:1.6rem}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.stat strong{font-size:1.5rem;display:block;color:var(--navy)}.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;margin:14px 0;box-shadow:0 3px 12px #1c294709}.panel h2,.panel h3{margin:0 0 12px;color:var(--navy)}h2{font-size:1.35rem}h3{font-size:1.08rem}.note{background:#fff7e4;border-left:4px solid #d4a34b;border-radius:5px;padding:12px 14px;margin:12px 0;color:#5e481d}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.field{display:flex;flex-direction:column;gap:6px;margin:8px 0;min-width:0}label{font-weight:650;color:var(--navy)}input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;min-width:0;padding:10px 12px;border:1px solid #bdc9da;border-radius:8px;background:#fff;color:var(--ink)}textarea{resize:vertical;min-height:105px;line-height:1.55}textarea:disabled{background:#f0f2f6;color:#596271}input[type=radio]{accent-color:var(--accent);width:18px;height:18px;flex:none}.pair{border:1px solid var(--line);padding:12px;border-radius:8px;min-width:0}.pill{display:inline-block;background:#e8edf7;color:var(--navy);padding:3px 8px;border-radius:20px;font-size:.84rem;font-weight:700}.sectionhead{border-bottom:2px solid var(--gold);padding-bottom:10px}.choice{border:1px solid var(--line);padding:12px;border-radius:9px;margin:10px 0}.choice.selected{border:2px solid var(--accent);background:#f7f9fc}.choice label{display:flex;gap:9px;align-items:center}.stim{background:#f1f4f8;border:1px solid #dbe2ee;border-radius:8px;padding:14px;margin:10px 0}.stim img{display:block;width:100%;max-width:660px;height:auto;margin:12px auto}.question{border-top:1px solid var(--line);padding:13px 0}.question p{margin:0 0 9px}.response{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7fa;border:1px solid var(--line);padding:12px;border-radius:8px;min-height:42px}.guide{background:#edf7ef;border-left:4px solid #438354;padding:12px;border-radius:5px;white-space:pre-wrap;overflow-wrap:anywhere;margin:9px 0}.score{width:110px!important}.timer{font-variant-numeric:tabular-nums;font-size:1.4rem;font-weight:800;color:var(--navy)}.exam-top{position:sticky;top:64px;z-index:4;box-shadow:0 5px 14px #1c29471a}.progress{height:8px;background:#e4e8ef;border-radius:10px;overflow:hidden;margin:8px 0}.progress div{height:100%;background:var(--accent)}.hidden{display:none!important}.print-only{display:none}.essaytext{min-height:310px}.status{min-height:1.5em;color:var(--muted);font-size:.9rem}.err{color:#a3303a}.banner{font-size:.89rem;background:#e8edf7;color:#273a5d;padding:9px 12px;border-radius:7px;margin-bottom:12px}footer{text-align:center;font-size:.82rem;color:var(--muted);padding:12px 15px 28px}.logo{max-height:54px;max-width:130px;object-fit:contain}details summary{cursor:pointer;font-weight:650;color:var(--navy)}table{border-collapse:collapse;width:100%;font-size:.94rem}td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}.right{text-align:right}.printdoc{color:#111}.lines{height:var(--h,70px);background:repeating-linear-gradient(white 0,white 23px,#ccd0d6 23px,#ccd0d6 24px);margin-top:10px}.exam-nav button{padding:7px 12px}.work{font-size:.92rem;color:#52647a}.wrap{overflow-wrap:anywhere}.printdoc .panel{break-inside:avoid}.fine{font-size:.87rem}.scroll-anchor{scroll-margin-top:170px}
+@media(max-width:680px){.head{padding:14px}.brand h1{font-size:1.02rem}.mark{padding:9px}.nav{position:static;justify-content:flex-start}.nav button{font-size:.9rem;padding:8px 9px}main{padding:0 12px 28px;margin:14px auto}.grid{grid-template-columns:1fr}.stats{gap:6px}.stat{padding:9px;font-size:.8rem}.stat strong{font-size:1.2rem}.hero,.panel{padding:15px}.exam-top{top:0}.timer{font-size:1.15rem}.hero h2{font-size:1.35rem}.essaytext{min-height:240px}.row button{max-width:100%}}
+@media print{body{background:white;color:black;font-size:11pt}header,.nav,footer,main,#print-actions{display:none!important}#print-area{display:block!important;margin:0 0 0;padding:0}.printdoc{max-width:none}.printdoc .panel{box-shadow:none;border:0;padding:0;margin:10px 0}.printdoc h2{border-bottom:1px solid #777}.printdoc .question{break-inside:avoid}.printdoc img{max-width:13cm}.printdoc .choice{break-inside:avoid}.printdoc .stim{background:white}.printdoc .guide{background:white;border:1px solid #bbb;color:black}.printdoc .pagebreak{break-before:page}@page{margin:15mm}}
+</style>
+<script id="vce-hosted-analytics">(function(){'use strict';var l=window.location;if(l.protocol!=='https:'||l.hostname!=='combatrobotlive.github.io'||!l.pathname.startsWith('/vce-revision-apps/')||!/\.html$/i.test(l.pathname))return;window.goatcounter={path:function(){return l.pathname},title:function(){return 'VCE Classical Studies — Exam Simulator'},no_events:true};var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://vce-revision-apps.goatcounter.com/count');document.head.appendChild(s)})();</script>
+</head><body><header><div class="head"><div class="brand"><div class="mark">VCE</div><div><h1>Classical Studies — Exam Simulator</h1><small>2027 cohort · Units 3 &amp; 4 · Master v3.1</small></div></div><a href="https://combatrobotlive.github.io/vce-revision-apps/">← Main Hub</a></div></header><nav class="nav" aria-label="Main navigation"><button data-nav="new" id="nav-new">New Exam</button><button data-nav="exam" id="nav-exam">Resume Exam</button><button data-nav="results" id="nav-results">Previous Results</button><button data-nav="teacher" id="nav-teacher">Teacher Tools</button><a href="https://combatrobotlive.github.io/vce-revision-apps/" style="padding:10px 14px;font-weight:650;text-decoration:none">Main Hub</a></nav><main id="app"></main><div id="print-area" class="print-only"></div><footer>Created by Daniel Kerrison · Engineering Teacher, Southport State High School · AI-assisted development<br>Independent revision resource; not endorsed by VCAA or the school. No accounts. Responses and results stay in this browser.</footer>
+<script id="bank" type="application/json">{
+ "A": [
+  {
+   "id": "C3401A",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "1",
+   "title": "Heroic values and conflict",
+   "stimulus": "Iliad, Book 1 (original paraphrase): Achilles withdraws after Agamemnon takes his prize; he appeals to his mother Thetis.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Name the two leaders whose dispute is described and identify the cause of the quarrel.",
+     "g": "Achilles and Agamemnon; Agamemnon seizes Achilles' prize. Award for identifying the protagonists and the cause."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the loss of the prize affects Achilles' heroic standing.",
+     "g": "Prize is a public sign of honour; its seizure humiliates Achilles; withdrawal asserts his status at collective cost. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the quarrel introduces a tension between individual honour and communal welfare.",
+     "g": "Identify status and prize (2); analyse confrontation, speeches or withdrawal (2); link the cost to the army and heroic norms (2)."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of this dispute for the representation of leadership in the epic.",
+     "g": "Discuss Agamemnon's exercise of status and Achilles' counterclaim to honour; connect withdrawal to communal suffering, the poem's opening focus on anger, and another relevant episode. Weigh competing claims rather than treating either leader as simply right. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3401B",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "2",
+   "title": "Heroic values and conflict",
+   "stimulus": "Aeneid, Book 2 (original paraphrase): Aeneas leaves burning Troy carrying Anchises, while his son follows and Creusa is lost.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two members of Aeneas' family represented in the escape.",
+     "g": "Anchises, Ascanius (Iulus) or Creusa; any two."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the arrangement of the family expresses duty.",
+     "g": "Carrying father represents filial duty; guiding son protects future lineage; departure privileges survival and obligations over dying at Troy. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how contrasting family members and the ruined city establish Aeneas' heroic identity.",
+     "g": "2: father/son and responsibility; 2: imagery and contrast with ruined Troy; 2: loss of Creusa complicates the cost of duty and future mission."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the importance of loss and continuity in this episode for the hero's larger mission.",
+     "g": "Connect Anchises and Ascanius to past and future generations, loss of Creusa to the cost of exile, and Aeneas' duties to the later founding mission. Relate the family image to Roman pietas and the poem's retrospective Roman audience. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3401C",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "6",
+   "title": "Heroic values and conflict",
+   "stimulus": "Iliad, Book 6 (original paraphrase): Hector speaks with Andromache; their child fears his helmet until Hector removes it.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify Hector's family members in the scene.",
+     "g": "Andromache and their child Astyanax."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the helmet functions as a significant object in the scene.",
+     "g": "Warrior equipment signifies public role; child reacts with fear; removal allows tenderness and highlights private cost. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the domestic episode adds complexity to the heroic ideal.",
+     "g": "2: public duty and family obligation; 2: juxtaposition and helmet gesture/pathos; 2: context of honour/shame and effect on audience's understanding of loss."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the importance of the scene in shaping an audience's understanding of Troy's possible fate.",
+     "g": "Analyse Hector as defender and father, Andromache's vulnerability, and the helmet gesture. Connect domestic stakes to a later loss or earlier prophecy and the poem's treatment of mortal limits. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3402A",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "4",
+   "title": "Divine agency and epic technique",
+   "stimulus": "Aeneid, Book 4 (original paraphrase): Mercury reminds Aeneas of his mission; Aeneas prepares to depart Carthage despite Dido's distress.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the divine messenger and the city from which Aeneas is to leave.",
+     "g": "Mercury; Carthage."
+    },
+    {
+     "mark": 4,
+     "q": "Explain the role of divine intervention in this decision.",
+     "g": "Mercury recalls the destined future; Aeneas responds by preparing departure; Dido's distress exposes competing obligations. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how divine commands and human emotion complicate the poem's presentation of pietas.",
+     "g": "2: mission/duty and personal attachment; 2: intervention and narrative contrast; 2: evaluate human suffering alongside public destiny, relating to Augustan context without assuming uncritical praise."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate whether the episode presents duty as an uncomplicated virtue.",
+     "g": "Discuss the divine mandate, Aeneas' emotional conflict, Dido's perspective and consequences. Analyse the juxtaposition of private loss and public mission and relate to Roman ideals of duty. Allow a qualified reading. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3402B",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "22",
+   "title": "Divine agency and epic technique",
+   "stimulus": "Iliad, Book 22 (original paraphrase): Athena appears to Hector in the likeness of his brother Deiphobus. Hector eventually recognises that he has been deceived.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the goddess and the mortal whose appearance she assumes.",
+     "g": "Athena; Deiphobus."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the audience's knowledge can differ from Hector's.",
+     "g": "Audience sees the deception; Hector believes he has support; recognition intensifies pathos and the limits of human knowledge. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the relationship between divine agency, fate and Hector's characterisation.",
+     "g": "2: disguise and unequal knowledge; 2: irony and recognition; 2: distinguish heroic resolve from divine constraints and evaluate tragic impact."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how Hector's recognition of the deception contributes to his portrayal in the prescribed episode.",
+     "g": "Explain divine manipulation and Hector's recognition of abandonment, his decision to meet death honourably, the contrast between divine knowledge and mortal agency, and tragic or heroic implications. Connect to another relevant moment from the prescribed section. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3402C",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "6",
+   "title": "Divine agency and epic technique",
+   "stimulus": "Aeneid, Book 6 (original paraphrase): Anchises shows Aeneas figures associated with the future of Rome in the underworld.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the speaker who reveals the future and the setting.",
+     "g": "Anchises; the underworld."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the future figures give significance to Aeneas' journey.",
+     "g": "They link present hardship to descendants and Rome; prophetic structure makes mission collective; vision can affirm Roman ideals and purpose. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the underworld episode connects epic form to Augustan socio-historical context.",
+     "g": "2: future Roman figures/mission; 2: prophecy and structured revelation; 2: relationship to Roman origins, imperial identity and the cost or complexity of destiny."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the revelation shapes an audience's interpretation of the hero's obligations.",
+     "g": "Discuss succession, Roman destiny, the retrospective historical audience, prophecy and the hero's trials. Consider the difference between divine legitimation and the costs of founding a future community. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3403A",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "18",
+   "title": "Epic form and structural significance",
+   "stimulus": "Iliad, Book 18 (original paraphrase): The shield of Achilles depicts contrasting scenes of social life, including peaceful activity and conflict.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the object and name its owner.",
+     "g": "Shield; Achilles."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why scenes of ordinary life matter on a warrior's shield.",
+     "g": "Verbal description of artwork; peace and conflict coexist; reminds audience of the society threatened by war. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the significance of the shield episode in relation to the poem's larger concerns.",
+     "g": "2: ekphrasis/contrasts; 2: detail showing human community; 2: evaluate the relationship between heroic combat and wider mortal life."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the extent to which the shield's imagery challenges a narrow understanding of heroic excellence.",
+     "g": "Use contrasting scenes of peace and conflict, ekphrasis, the object as armour, and relationships to the war narrative. Explain the social stakes and the coexistence of mortal activity with violence; consider alternative readings. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3403B",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "1",
+   "title": "Epic form and structural significance",
+   "stimulus": "Aeneid, Book 1 (original paraphrase): The poet invokes the Muse and asks why a goddess subjected a man marked by duty to so many hardships.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the epic convention and the deity invoked as a source of inspiration.",
+     "g": "Invocation; Muse."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the opening establishes a problem for the audience.",
+     "g": "Invocation asks divine explanation; identifies hero's duty and suffering; tension structures subsequent narrative. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the opening frames the relationship between fate, divine hostility and the hero.",
+     "g": "2: epic invocation and central question; 2: characterisation through duty/suffering; 2: link to later obstacles and Roman destiny with qualified interpretation."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the introduction prepares readers for the poem's combination of public destiny and suffering.",
+     "g": "Analyse opening focus on duty, wandering, Juno's anger, the question to the Muse, and anticipation of later conflict. Connect to Roman foundation narrative and the audience's expectations. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3403C",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "24",
+   "title": "Epic form and structural significance",
+   "stimulus": "Iliad, Book 24 (original paraphrase): Priam supplicates Achilles, invoking the memory of Achilles' own father; the two grieve.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the supplicant and the warrior whom he approaches.",
+     "g": "Priam; Achilles."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how Priam's appeal changes the emotional dynamic.",
+     "g": "Supplication invokes father; shifts attention from enemies to shared grief; Achilles responds with compassion. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the episode functions as a conclusion to Achilles' anger.",
+     "g": "2: earlier anger/vengeance; 2: parallel fatherhood and pathos; 2: evaluate reconciliation's limited but powerful significance in heroic society."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of this encounter for the development of the epic's treatment of anger.",
+     "g": "Connect Priam's appeal to the death of Hector and Achilles' grief; analyse supplication, parallel fatherhood, recognition of shared mortality and temporary return of funeral rites. Explain the limited nature of reconciliation. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3404A",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "8",
+   "title": "Audience, character and contextual interpretation",
+   "stimulus": "Aeneid, Book 8 (original paraphrase): Aeneas receives a shield depicting future Roman events, including the victory at Actium.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the object and the historical battle featured on it.",
+     "g": "Aeneas' shield; Actium."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the audience's recognition of Actium matters.",
+     "g": "Audience knows historical victory; Aeneas does not know future detail; the shield places his mission within Roman history and Augustan claims. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the shield as both epic technique and political representation.",
+     "g": "2: ekphrasis and historical content; 2: asymmetry of knowledge and temporal design; 2: connection to Augustan power while recognising a crafted representation, not a neutral chronicle."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the shield relates the poem's mythical world to its Roman audience.",
+     "g": "Discuss ekphrasis, historical hindsight, Aeneas' limited understanding, Actium and Augustan imagery. Explain how the object places the hero's suffering within a collective trajectory; distinguish political representation from documentary evidence. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3404B",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "9",
+   "title": "Audience, character and contextual interpretation",
+   "stimulus": "Iliad, Book 9 (original paraphrase): An embassy offers gifts to persuade Achilles to return; Achilles weighs the value of honour against survival.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the purpose of the embassy and the warrior it approaches.",
+     "g": "Persuade Achilles to return to battle; Achilles."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the speech makes the heroic ideal debatable.",
+     "g": "Offered compensation addresses honour; Achilles considers mortality; direct speech exposes competing valuations of glory and life. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the embassy episode complicates the audience's view of heroic excellence.",
+     "g": "2: gifts/honour and alternatives; 2: speech and contrast between speakers; 2: relate to aristocratic heroic values and the costs of pursuit of renown."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of the embassy's failure for the poem's presentation of heroic choice.",
+     "g": "Discuss competing views of glory, life, gifts and honour; analyse direct speeches and contrast, consequences for the Greeks, and audience expectations of aristocratic values. Reach a defensible qualified judgement. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3404C",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "12",
+   "title": "Audience, character and contextual interpretation",
+   "stimulus": "Aeneid, Book 12 (original paraphrase): Turnus asks for mercy; Aeneas hesitates, sees Pallas' belt and kills him.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the suppliant and the object that changes Aeneas' decision.",
+     "g": "Turnus; Pallas' belt (baldric)."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the belt changes the moment of decision.",
+     "g": "Belt recalls Pallas and Turnus' earlier action; triggers anger; hesitation makes the final act morally complex. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the abrupt conclusion complicates the poem's public mission.",
+     "g": "2: mercy/revenge and Pallas; 2: object motif, contrast and abrupt closure; 2: evaluate tension between Roman ideals and violence required for foundation."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the ending shapes the audience's understanding of the poem's foundation mission.",
+     "g": "Consider Turnus' supplication, Aeneas' hesitation and recognition of Pallas' belt, the shift to anger, abrupt closure and duty to Pallas. Relate to Roman values of mercy, vengeance and responsibility, with a qualified judgement. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3405A",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Architecture, construction and form",
+   "stimulus": "Parthenon: a marble temple with a post-and-lintel structure, columns, slight curvature and subtle variations in column profiles. Original schematic A.",
+   "figure": "A",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two visible features of the temple's column-and-beam system.",
+     "g": "Columns and horizontal entablature/lintel; or supported pediment where explained."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how two architectural features contribute to the visual effect.",
+     "g": "Columns and horizontal entablature give rhythm; curvature/profile refinements modify perceived geometry; marble craftsmanship supports precision. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the relationship between structural form and the representation of Athenian achievement.",
+     "g": "2: precise features; 2: effects of ordered rhythm and craftsmanship; 2: link to fifth-century Athens, resources and civic/religious ambition, not a universal view."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how architectural form expresses the religious and civic importance of the building.",
+     "g": "Analyse material, proportion, subtle refinements, elevated setting and relation to Athena and fifth-century Athenian public identity. Link form to audience experience and consider the investment of resources; do not assert a single proven intention. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3405B",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Architecture, construction and form",
+   "stimulus": "Colosseum: repeated arches on the exterior, vaulted passageways inside, and a large elliptical arena. Original schematic B.",
+   "figure": "B",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the shape of the arena and one structural feature visible in the exterior.",
+     "g": "Ellipse/oval; repeated arch or arcade."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the design serves the audience.",
+     "g": "Arches and vaults transfer loads and create passages; repeated bays organise entry; arena and seating focus attention on spectacle. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the interplay of engineering technique and public purpose.",
+     "g": "2: identify arches/vaults and layout; 2: explain crowd access and sightlines; 2: link scale and public spectacle to Flavian patronage and social order."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the relationship between the building's engineering and the Flavian political programme.",
+     "g": "Discuss repeated arches, vaulted circulation, scale, durable construction, public entertainments and the imperial gift. Connect reuse of the area to public access and legitimacy while acknowledging hierarchy. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3405C",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Architecture, construction and form",
+   "stimulus": "Parthenon: exterior Doric columns and an Ionic frieze around the upper wall of the cella.",
+   "figure": "J",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two architectural orders represented.",
+     "g": "Doric and Ionic."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how combining forms affects the monument's expression.",
+     "g": "Doric exterior conveys monumental rhythm; continuous Ionic frieze permits extended narrative; combined forms allow varied representation. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how different architectural and sculptural forms contribute to the whole work.",
+     "g": "2: identify forms and placement; 2: compare visual/ narrative effects; 2: interpret their integration in the religious and civic context."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the combination of architectural and sculptural forms contributes to the temple's significance.",
+     "g": "Discuss Doric exterior order, continuous Ionic frieze, placement and viewing, religious and civic themes and the fifth-century building programme. Explain effects rather than listing features. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3406A",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Images, placement and social order",
+   "stimulus": "Colosseum: entrances and passageways lead to tiers of seating; status affected where spectators sat. Original schematic C.",
+   "figure": "C",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two architectural features that organise spectators' movement or placement.",
+     "g": "Entrances, corridors, radial passages, stairways or seating tiers: any two."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the arrangement communicates hierarchy.",
+     "g": "Different tiers separate status groups; proximity to arena differentiates prestige; shared spectacle does not imply social equality. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the relationship between audience organisation and Roman social values.",
+     "g": "2: seating/entrance features; 2: spatial hierarchy and shared viewing; 2: relate to imperial patronage and Roman social distinctions, acknowledging participation and exclusion."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the amphitheatre simultaneously expressed collective identity and social hierarchy.",
+     "g": "Discuss public spectacle and common venue, ranked seating, controlled movement and privileged positions, Flavian benefaction and Roman status. Assess the tension rather than assuming equality. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3406B",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Images, placement and social order",
+   "stimulus": "Parthenon: sculpted metopes depict conflicts involving gods, heroes and mythic opponents. Original schematic D.",
+   "figure": "D",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the sculptural format and one kind of subject represented.",
+     "g": "Metopes; mythic conflicts such as gods versus giants, Lapiths versus centaurs or Greeks versus Amazons."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how mythic combat can communicate ideas beyond narrative.",
+     "g": "Opposing figures establish conflict; composition and physical action depict struggle; myth may evoke collective ideals of order and excellence. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the metopes contribute to the monument's overall programme.",
+     "g": "2: subject and composition; 2: interpretation of conflict and order; 2: connect to Athenian context and compare role with other sculptural elements, avoiding simplistic one-to-one allegory."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the role of mythic conflict imagery in the building's expression of Athenian values.",
+     "g": "Use metope placement, repeated framed scenes, bodies in conflict and possible order/chaos readings. Link Athena, civic identity and fifth-century context; recognise that myth is not a literal historical report. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3406C",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Images, placement and social order",
+   "stimulus": "Colosseum: the building stands in the former area associated with Nero's artificial lake; the Flavians developed the amphitheatre there.",
+   "figure": "K",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the earlier emperor associated with the site and the dynasty that constructed the amphitheatre.",
+     "g": "Nero; Flavian dynasty."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the site matters for interpreting patronage.",
+     "g": "The earlier imperial estate was associated with Nero; public spectacle occupies the site; Flavian patronage communicates accessibility and legitimacy. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Evaluate how location and architectural scale contribute to political messaging.",
+     "g": "2: site and historical transition; 2: public function and monumental scale; 2: qualified judgement about political legitimacy and continuing imperial control."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the extent to which the site and its new use communicated a political message.",
+     "g": "Discuss former imperial private space, public spectacles, monumental investment, patronage and the claim to benefaction after civil war. Distinguish interpretation from certainty; note managed access and hierarchy. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3407A",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Patronage, identity and audience",
+   "stimulus": "Parthenon: the continuous frieze shows a procession, with human participants and seated divine figures. Its interpretation is debated. Original schematic E.",
+   "figure": "E",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the sculptural format and the general subject of the scene.",
+     "g": "Continuous frieze; procession (interpretation debated)."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how a processional composition may communicate communal identity.",
+     "g": "Repeated movement and grouped participants create unity; divine figures connect civic action and religion; uncertainties of interpretation should be acknowledged. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how procession imagery can express the relationship between the polis and the gods.",
+     "g": "2: visual features and subject; 2: movement, grouping, relative placement; 2: relate civic religion to collective identity and qualify the interpretation."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the frieze contributes to the building's religious and civic meanings.",
+     "g": "Discuss continuous narrative, relief, procession, divine and human figures, placement and ritual associations. Explain how a collective civic image could be communicated while acknowledging interpretive debate. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3407B",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Patronage, identity and audience",
+   "stimulus": "Colosseum: monumental repeated exterior bays present a highly ordered facade. A visitor moves from exterior into a carefully planned internal circulation system.",
+   "figure": "L",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two features that create repetition or movement in the building.",
+     "g": "Repeated arches/bays, stacked orders, passageways or stairways; any two."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how a visitor's experience can inform interpretation.",
+     "g": "Repeated openings and rhythm establish scale; corridors guide movement; order contributes to a controlled collective experience. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the building's external and internal design communicate ideas to different audiences.",
+     "g": "2: exterior detail and circulation; 2: explain visual and functional effects; 2: relate to public benefaction, spectacle and status."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the exterior and interior combine to communicate Roman imperial power.",
+     "g": "Analyse ordered monumental facade, engineering/circulation, enormous public venue, hierarchy of access and patronage. Relate to Flavian legitimacy and the organisation of urban audiences. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3407C",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Patronage, identity and audience",
+   "stimulus": "Parthenon: the temple was created during the fifth-century Athenian building programme; Athena was central to the polis' religious identity.",
+   "figure": "M",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the goddess associated with the temple and the century of its construction.",
+     "g": "Athena; fifth century BCE."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why historical context matters alongside close visual analysis.",
+     "g": "Dedication to Athena links worship and polis; building programme demonstrates resources; features and placement provide evidence rather than context alone. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the relationship between patronage, religious function and monumental design.",
+     "g": "2: deity and civic context; 2: link precise material/architectural features to meaning; 2: evaluate civic power and religious expression without assuming every citizen's view."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the relationship between the building's religious role and its wider political context.",
+     "g": "Connect Athena, sanctuary and offerings or treasury, Acropolis programme, resources, civic identity and Athenian power. Evaluate religious and political readings without treating them as mutually exclusive. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3408A",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Part-to-whole analysis and limitations",
+   "stimulus": "Colosseum: underground chambers and lifts enabled people and animals to appear in the arena; the substructure was developed after the original opening.",
+   "figure": "N",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two elements of the arena's underground service system.",
+     "g": "Underground chambers and lifts; passages or machinery may also be accepted."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the underground spaces are significant to the whole work.",
+     "g": "They organise backstage movement and surprise; arena experience depends on hidden infrastructure; later modifications show changing use. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how a functional part of the monument contributes to its cultural significance.",
+     "g": "2: identify substructure and function; 2: explain effects on spectacle; 2: connect to imperial resources, public entertainment and development over time."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the later development of the substructure altered the audience's experience of spectacle.",
+     "g": "Explain concealment, controlled appearances, theatrical surprise, engineering and spectacle as patronal display. Distinguish later alterations from the initial structure and consider the social meaning of the events. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3408B",
+   "option": "Parthenon",
+   "topic": "3.2",
+   "book": "",
+   "title": "Part-to-whole analysis and limitations",
+   "stimulus": "Parthenon: pedimental sculptures depict myths associated with Athena, within triangular architectural spaces. Original schematic F.",
+   "figure": "F",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the location of the sculptures and the goddess represented in their myths.",
+     "g": "Pediments above the entablature; Athena."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the architectural setting affects sculptural arrangement.",
+     "g": "Height decreases toward corners; reclining or smaller figures fit edges; central emphasis supports narrative focus. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the contribution of the pediments to the monument as a whole.",
+     "g": "2: triangular setting and composition; 2: relate mythic subject and visual hierarchy; 2: evaluate Athena's prominence within a larger civic/religious programme."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of sculptural design in expressing the temple's relation to the city.",
+     "g": "Discuss triangular arrangement, varying figure poses and scale, Athena's birth/contest with Poseidon as relevant, placement and civic-religious identity. Note fragmentary survival and interpretation. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "C3408C",
+   "option": "Colosseum",
+   "topic": "3.2",
+   "book": "",
+   "title": "Part-to-whole analysis and limitations",
+   "stimulus": "Colosseum: surviving stone and brickwork reveal construction, but original decorations, surface finishes and parts of the seating are lost or altered.",
+   "figure": "O",
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify two types of evidence or missing features relevant to reconstructing the building.",
+     "g": "Surviving stone/brickwork; lost decoration, surface finishes or altered seating. Any two accurately identified."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how preservation affects analysis.",
+     "g": "Surviving forms reveal structure; missing finishes limit claims about experience; reconstruction and ancient sources can supplement but require caution. Award up to 3 for developed points and 1 for precise supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Evaluate how material evidence and contextual knowledge can support a convincing interpretation despite loss.",
+     "g": "2: identify reliable surviving features; 2: distinguish gaps and possible reconstructions; 2: qualified judgement linking function and Roman context to evidence."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the value and limitations of the surviving monument for explaining its original social function.",
+     "g": "Discuss circulation and structural remains as evidence; lost fittings, later changes and evidence from other sources; relate ranked seating and spectacles to Roman society. Distinguish observation from inference. Suggested marking: 2 for an evaluative claim; 3 for relevant analysis and evidence; 2 for context or wider significance; 1 for a qualified judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX01",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "22",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 22 — original scene paraphrase: Priam and Hecuba plead from the city walls for Hector to withdraw; Hector remains outside, contemplating what has happened to the Trojans.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two relatives who plead with Hector.",
+     "g": "Priam and Hecuba."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the pleas create a conflict for Hector.",
+     "g": "Family fear and danger to the city pull against his sense of responsibility and shame; the public setting sharpens the conflict. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the contrast between the parents’ appeals and Hector’s resolve.",
+     "g": "2 for contrast of family and public values; 2 for speeches/setting; 2 for effect on pathos."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how this encounter complicates the audience’s understanding of heroic duty.",
+     "g": "Use the parents’ distress, Hector’s earlier decisions, honour/shame and the vulnerability of Troy. Compare heroic obligation with familial survival; support a qualified judgement. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX02",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "22",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 22 — original scene paraphrase: As Achilles approaches, Hector runs; Homer compares the pursuit to a hawk chasing a dove, and the two circle the city.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two animals used in the comparison.",
+     "g": "Hawk and dove."
+    },
+    {
+     "mark": 4,
+     "q": "Explain the effect of the simile on the representation of the two warriors.",
+     "g": "Predator/prey contrast conveys unequal threat, speed and vulnerability; Hector is not presented as an equal opponent in this moment. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how movement and imagery heighten the tension of the pursuit.",
+     "g": "2 for simile and power contrast; 2 for repeated movement and delay; 2 for audience anticipation and vulnerability."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the pursuit shapes the representation of Hector’s heroism in the wider book.",
+     "g": "Connect fear, later resolve, divine manipulation and the heroic code; distinguish courage from absence of fear; use evidence and qualify. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX03",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "22",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 22 — original scene paraphrase: Before the confrontation reaches its end, Zeus weighs the fates of the two warriors; Hector’s fate descends and Apollo leaves him.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the god who weighs the fates and the god who withdraws.",
+     "g": "Zeus and Apollo."
+    },
+    {
+     "mark": 4,
+     "q": "Explain the significance of the weighing scene.",
+     "g": "It makes mortal limits visible, signals the outcome to the audience and marks loss of divine protection. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how Homer connects divine imagery to the tension of the mortal confrontation.",
+     "g": "2 for symbolic weighing; 2 for divine withdrawal and audience knowledge; 2 for relationship to suspense and mortal choice."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate whether divine agency removes Hector’s capacity for heroic action.",
+     "g": "Discuss fate and gods alongside Hector’s deliberation, recognition and resolve; distinguish predetermined outcome from moral character; evaluate using the work. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX04",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "22",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 22 — original scene paraphrase: After the combat, the narrative shifts from the warriors to Andromache, who has been preparing for Hector’s return. She hears lamentation and learns of his death.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the woman and the event she discovers.",
+     "g": "Andromache; Hector’s death."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the domestic preparation increases the pathos of the scene.",
+     "g": "Expectation of return contrasts with irreversible loss; unequal knowledge and domestic detail make the human cost personal. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse the effect of the shift in narrative focus from warrior to family.",
+     "g": "2 for narrative transition; 2 for irony/contrast and lament; 2 for impact on understanding collective suffering."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of the lament for the treatment of glory in the book.",
+     "g": "Discuss the contrast between victory and grief, the fate of family and city, gendered roles in heroic society and mortal cost; weigh celebratory and tragic readings. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX05",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "12",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 12 — original scene paraphrase: Turnus and Aeneas agree to settle the conflict by single combat; ritual preparations establish terms, but the agreement breaks down when fighting resumes.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two leaders who agree to the contest.",
+     "g": "Turnus and Aeneas."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why the agreement matters to the competing communities.",
+     "g": "It proposes ending wider conflict through a limited contest; ritual gives it public and sacred significance; breakdown prolongs suffering. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how contrast between solemn agreement and renewed conflict develops an idea about war.",
+     "g": "2 for terms and ritual; 2 for structural contrast; 2 for the fragility of order and cost of conflict."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the extent to which the episode represents peace as dependent on more than heroic leadership.",
+     "g": "Consider ritual, collective action, divine interference, competing loyalties and eventual resolution; relate to Roman order and the poem’s complexity. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX06",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "12",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 12 — original scene paraphrase: Juturna, Turnus’ divine sister, intervenes to prolong his survival; she must eventually recognise that she cannot avert his fate.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the divine figure and her relationship to Turnus.",
+     "g": "Juturna; his sister."
+    },
+    {
+     "mark": 4,
+     "q": "Explain the tension between affection and destiny in her intervention.",
+     "g": "Her protective actions express kinship and grief; fate and divine settlement place limits on her agency; delay magnifies pathos. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how Juturna’s role shapes the audience’s perception of Turnus.",
+     "g": "2 for familial bond; 2 for intervention and eventual recognition; 2 for sympathy and unequal divine/mortal power."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the episode complicates the poem’s vision of a destined Roman future.",
+     "g": "Discuss affection, divine power, inevitability and loss, connecting to the treaty/ending; recognise that destiny can be affirmed while its human cost is exposed. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX07",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "12",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 12 — original scene paraphrase: Jupiter and Juno reach an agreement: the Latins will retain their name and customs, while the Trojans become part of the emerging people.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two gods in the agreement.",
+     "g": "Jupiter and Juno."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the settlement represents collective identity.",
+     "g": "It privileges Latin name and customs while integrating Trojan ancestry; foundation is negotiated rather than simple replacement. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how divine dialogue connects mythic conflict to future Roman identity.",
+     "g": "2 for terms; 2 for dialogue and prophetic perspective; 2 for integration and audience significance."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the importance of compromise to the book’s representation of victory.",
+     "g": "Compare the divine settlement with mortal conflict, explain negotiated identity and Roman retrospective perspective; qualify whether the ending fulfils that ideal. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX08",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "12",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 12 — original scene paraphrase: During the final combat Turnus tries to lift and throw a massive stone. His strength fails, and the poet likens his experience to a dream in which the body cannot act as desired.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the object and the comparison used.",
+     "g": "A large stone; a dream of frustrated movement."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how the comparison affects the representation of Turnus.",
+     "g": "It makes helplessness recognisable, contrasts heroic strength with failing agency and generates sympathy. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the simile and failing movement shape the climax.",
+     "g": "2 for simile; 2 for contrast between intention and action; 2 for tension and pathos."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate how the depiction of Turnus’ weakness affects the moral force of Aeneas’ victory.",
+     "g": "Use the simile, divine constraints and the later supplication; consider the tension between heroic success, vulnerability and the cost of destiny. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX09",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "1",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 1 — original scene paraphrase: Chryses approaches the Achaean camp to ransom his daughter, but Agamemnon dismisses him; Apollo sends a plague.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the priest and the god who responds.",
+     "g": "Chryses and Apollo."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how Agamemnon’s response connects leadership and religious obligation.",
+     "g": "His rejection of the priest disregards supplication and the god’s status; the plague affects the whole army. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the opening episode establishes a relationship between individual action and collective suffering.",
+     "g": "2 for rejection; 2 for divine response and narrative cause; 2 for collective consequences."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of the episode for the wider book’s representation of authority.",
+     "g": "Connect disrespect to the dispute over prizes, public honour and the army’s welfare. Discuss religious expectations and competing responsibilities; qualify. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX10",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "2",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 2 — original scene paraphrase: Aeneas recounts the death of Priam and the destruction of the royal household; the narration is framed by his own recollection of Troy.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the king and the narrator of the account.",
+     "g": "Priam; Aeneas."
+    },
+    {
+     "mark": 4,
+     "q": "Explain the effect of the retrospective narrative framing.",
+     "g": "Aeneas recalls a loss he witnessed; the first-person recollection connects memory, personal trauma and the audience’s knowledge of the future. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the downfall of Priam represents the destruction of a political and familial order.",
+     "g": "2 for king/household; 2 for narrative focus and contrast; 2 for meaning of loss."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the significance of Troy’s destruction for Aeneas’ transformation as a hero.",
+     "g": "Discuss limits of defence, memory, survival and new obligations; relate to Roman origin story and the difference between heroic resistance and future responsibility. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX11",
+   "option": "Iliad",
+   "topic": "3.1",
+   "book": "24",
+   "title": "Close reading and wider significance",
+   "stimulus": "Iliad, Book 24 — original scene paraphrase: The gods arrange the return of Hector’s body; Hermes guides Priam safely through the Greek camp to Achilles’ dwelling.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the guide and the person he assists.",
+     "g": "Hermes and Priam."
+    },
+    {
+     "mark": 4,
+     "q": "Explain why divine assistance is significant in this journey.",
+     "g": "It enables a vulnerable mortal to approach an enemy; it frames the restitution as more than a private choice. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how the journey prepares the audience for the supplication scene.",
+     "g": "2 for divine guidance; 2 for movement across hostile space and suspense; 2 for expectation of reconciliation."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate the role of divine and human action in the resolution of the epic’s conflict.",
+     "g": "Distinguish divine direction from Achilles’ emotional response, Priam’s courage and the temporary restoration of burial; explain the limits of resolution. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  },
+  {
+   "id": "EX12",
+   "option": "Aeneid",
+   "topic": "3.1",
+   "book": "4",
+   "title": "Close reading and wider significance",
+   "stimulus": "Aeneid, Book 4 — original scene paraphrase: Dido confronts Aeneas after learning of his departure; the narrative gives attention to her anger, grief and accusations as well as his justification.",
+   "figure": null,
+   "parts": [
+    {
+     "mark": 2,
+     "q": "Identify the two speakers.",
+     "g": "Dido and Aeneas."
+    },
+    {
+     "mark": 4,
+     "q": "Explain how their competing perspectives shape the idea of obligation.",
+     "g": "Dido stresses personal loyalty and consequences; Aeneas invokes mission and divine command; both positions are given narrative weight. Award up to four for accurate explanation and specific supporting detail."
+    },
+    {
+     "mark": 6,
+     "q": "Analyse how dialogue and contrast complicate the audience’s judgement.",
+     "g": "2 for perspectives; 2 for direct speech and contrast; 2 for audience sympathy and duty."
+    },
+    {
+     "mark": 8,
+     "q": "Evaluate whether the episode presents the Roman mission as morally unambiguous.",
+     "g": "Use the speakers’ claims and consequences, the Augustan-era context and literary framing; balance public destiny against private cost without equating character claims with authorial judgement. Suggested marking: 2 claim, 3 analysis/evidence, 2 context or wider significance, 1 judgement."
+    }
+   ]
+  }
+ ],
+ "B": [
+  {
+   "id": "B01",
+   "concern": "Classical identities",
+   "q": "A community defines itself as much by those it excludes as by those it honours.",
+   "g": "Compare inclusion/exclusion, whose perspective is authorised, and how genre or narrative framing constructs belonging."
+  },
+  {
+   "id": "B02",
+   "concern": "Classical identities",
+   "q": "Public reputation is more fragile than inherited status.",
+   "g": "Compare status, social judgement and reversals; analyse the techniques that make reputation unstable."
+  },
+  {
+   "id": "B03",
+   "concern": "Classical identities",
+   "q": "The past is used to justify present claims to belonging.",
+   "g": "Compare ancestral narratives, memory or exempla and how each work legitimises or challenges identity."
+  },
+  {
+   "id": "B04",
+   "concern": "Classical identities",
+   "q": "Characters gain authority by resisting the roles assigned to them.",
+   "g": "Compare conformity, resistance, social expectations and consequences; consider whose view the work endorses."
+  },
+  {
+   "id": "B05",
+   "concern": "Classical identities",
+   "q": "Family loyalty and civic loyalty cannot always be reconciled.",
+   "g": "Compare tensions between household and community, competing obligations and the consequences represented."
+  },
+  {
+   "id": "B06",
+   "concern": "Classical identities",
+   "q": "Classical works present virtue as something demonstrated rather than inherited.",
+   "g": "Compare tests of character, actions and judgement; consider rank, gender or civic status where relevant."
+  },
+  {
+   "id": "B07",
+   "concern": "Classical identities",
+   "q": "Shared suffering reveals the limits of divisions between groups.",
+   "g": "Compare sympathy, common mortality or hardship and techniques that cross social distinctions."
+  },
+  {
+   "id": "B08",
+   "concern": "Classical identities",
+   "q": "The way people are named or described shapes the audience's judgement of their place in society.",
+   "g": "Compare labels, epithets, rhetorical categories or characterisation; connect to social context."
+  },
+  {
+   "id": "B09",
+   "concern": "Classical identities",
+   "q": "Belonging requires sacrifice rather than merely agreement with communal values.",
+   "g": "Compare obligations, losses and rewards, and evaluate alternative paths to belonging."
+  },
+  {
+   "id": "B10",
+   "concern": "Classical identities",
+   "q": "A work's representation of outsiders tells us more about its own society than about those outsiders.",
+   "g": "Compare stereotyping, focalisation and counter-evidence; avoid assuming the texts are objective records."
+  },
+  {
+   "id": "B11",
+   "concern": "Classical identities",
+   "q": "The most persuasive models of identity are also the most difficult to live up to.",
+   "g": "Compare ideals, failures and tensions, using precise evidence and context."
+  },
+  {
+   "id": "B12",
+   "concern": "Classical identities",
+   "q": "Individual identity is shaped by conflict between different kinds of loyalty.",
+   "g": "Compare conflicting obligations and techniques that dramatise them; distinguish their outcomes."
+  },
+  {
+   "id": "B13",
+   "concern": "Power and authority",
+   "q": "Legitimate authority depends on more than the ability to command obedience.",
+   "g": "Compare legitimacy, consent, law, custom or divine sanction; analyse contrasts between claimed and actual authority."
+  },
+  {
+   "id": "B14",
+   "concern": "Power and authority",
+   "q": "The misuse of power damages the community that sustains it.",
+   "g": "Compare consequences of overreach, public/private costs and the techniques that expose them."
+  },
+  {
+   "id": "B15",
+   "concern": "Power and authority",
+   "q": "Those who question authority can reveal its weaknesses without overthrowing it.",
+   "g": "Compare challenge, speech, silence or resistance and the responses of those in power."
+  },
+  {
+   "id": "B16",
+   "concern": "Power and authority",
+   "q": "A promise of justice can conceal a desire for control.",
+   "g": "Compare justifications, actions and contradictions; distinguish characters' claims from authorial framing."
+  },
+  {
+   "id": "B17",
+   "concern": "Power and authority",
+   "q": "Divine or inherited authority does not remove the need for human judgement.",
+   "g": "Compare divine sanction, fate, tradition and choice; evaluate how each work treats responsibility."
+  },
+  {
+   "id": "B18",
+   "concern": "Power and authority",
+   "q": "Power is most vulnerable when its holders cannot recognise their own limitations.",
+   "g": "Compare blindness, irony, reversals or ignored advice; connect to cultural expectations of leadership."
+  },
+  {
+   "id": "B19",
+   "concern": "Power and authority",
+   "q": "Public order depends on negotiation as well as force.",
+   "g": "Compare compromise, persuasion, ritual or coercion, and explain the circumstances of each work."
+  },
+  {
+   "id": "B20",
+   "concern": "Power and authority",
+   "q": "The portrayal of a leader's opponents is essential to the work's judgement of that leader.",
+   "g": "Compare alternative voices, contrasts and framing; evaluate how opposition shapes legitimacy."
+  },
+  {
+   "id": "B21",
+   "concern": "Power and authority",
+   "q": "Authority is sustained by stories about the past.",
+   "g": "Compare appeals to precedent, myth, ancestry or history; examine how form shapes claims."
+  },
+  {
+   "id": "B22",
+   "concern": "Power and authority",
+   "q": "Obedience may be presented as both a virtue and a danger.",
+   "g": "Compare contexts and consequences of obedience; assess competing moral claims."
+  },
+  {
+   "id": "B23",
+   "concern": "Power and authority",
+   "q": "The ability to persuade is not the same as the right to rule.",
+   "g": "Compare rhetorical techniques and outcomes, and distinguish effectiveness from legitimacy."
+  },
+  {
+   "id": "B24",
+   "concern": "Power and authority",
+   "q": "The consequences of an action matter more than the status of the person who performs it.",
+   "g": "Compare responsibility, hierarchy and consequences; test the proposition against counter-evidence."
+  },
+  {
+   "id": "B25",
+   "concern": "War and warfare",
+   "q": "Victory can reveal the inadequacy of the values that made it possible.",
+   "g": "Compare celebration, loss and moral tension; analyse how each work frames the aftermath of conflict."
+  },
+  {
+   "id": "B26",
+   "concern": "War and warfare",
+   "q": "War makes private loyalties a public problem.",
+   "g": "Compare family, civic or military duty; analyse narrative or rhetorical techniques that represent conflict."
+  },
+  {
+   "id": "B27",
+   "concern": "War and warfare",
+   "q": "The voices of those who do not fight are essential to understanding the meaning of war.",
+   "g": "Compare non-combatant perspectives, lament, speeches or absence; evaluate the significance of these voices."
+  },
+  {
+   "id": "B28",
+   "concern": "War and warfare",
+   "q": "The desire to avoid shame can be as destructive as the desire for victory.",
+   "g": "Compare motives and social expectations, and weigh the consequences for individuals and communities."
+  },
+  {
+   "id": "B29",
+   "concern": "War and warfare",
+   "q": "The representation of an enemy tests a community's understanding of itself.",
+   "g": "Compare depictions of opponents and similarities across divisions; relate to context and genre."
+  },
+  {
+   "id": "B30",
+   "concern": "War and warfare",
+   "q": "Peace is presented as a difficult achievement rather than a natural consequence of victory.",
+   "g": "Compare settlements, persuasion, reconciliation and continuing tensions; evaluate limits of resolution."
+  },
+  {
+   "id": "B31",
+   "concern": "War and warfare",
+   "q": "The pursuit of honour can conflict with the responsibility to protect others.",
+   "g": "Compare heroic ideals, communal costs and judgement; analyse the techniques that bring these into tension."
+  },
+  {
+   "id": "B32",
+   "concern": "War and warfare",
+   "q": "War is represented as a struggle over meaning as well as over territory or power.",
+   "g": "Compare competing explanations, rhetorical framing and narrative perspective; relate to historical context."
+  },
+  {
+   "id": "B33",
+   "concern": "War and warfare",
+   "q": "Loss changes how the audience interprets heroic success.",
+   "g": "Compare grief, memory, reversal and contrasting perspectives; evaluate whether success is qualified."
+  },
+  {
+   "id": "B34",
+   "concern": "War and warfare",
+   "q": "The greatest threat in a conflict may come from within a community.",
+   "g": "Compare division, rivalry, faulty judgement or betrayal, and the techniques used to represent internal tension."
+  },
+  {
+   "id": "B35",
+   "concern": "War and warfare",
+   "q": "The works suggest that courage and restraint need not be opposites.",
+   "g": "Compare different models of bravery and limits on violence; test with counterexamples."
+  },
+  {
+   "id": "B36",
+   "concern": "War and warfare",
+   "q": "The costs of conflict are not shared equally.",
+   "g": "Compare the experiences of differently positioned individuals, social groups and communities; analyse form and context."
+  },
+  {
+   "id": "B37",
+   "concern": "General",
+   "q": "The most important ideas in classical works emerge through contradictions rather than declarations.",
+   "g": "Compare tensions between claims and action, irony, contrast or structure; qualify the significance of contradictions."
+  },
+  {
+   "id": "B38",
+   "concern": "General",
+   "q": "The form of a classical work is inseparable from the ideas it expresses.",
+   "g": "Compare genres, structural choices and artistic techniques; explain their effects rather than listing devices."
+  },
+  {
+   "id": "B39",
+   "concern": "General",
+   "q": "Classical works challenge their audience to judge competing obligations.",
+   "g": "Compare moral dilemmas, perspective and consequences; explain the differing socio-historical contexts."
+  },
+  {
+   "id": "B40",
+   "concern": "General",
+   "q": "The ending of a work may complicate rather than resolve the ideas developed earlier.",
+   "g": "Compare structural closure, unresolved tensions and the effect on audience judgement."
+  },
+  {
+   "id": "B41",
+   "concern": "General",
+   "q": "The audience's knowledge is used to question the certainty of characters or speakers.",
+   "g": "Compare dramatic irony, narrative perspective or rhetorical framing; identify effects and context."
+  },
+  {
+   "id": "B42",
+   "concern": "General",
+   "q": "The choices of apparently powerful figures reveal the limits of human agency.",
+   "g": "Compare constraints, choices and outcomes, considering fate, institutions or cultural expectations."
+  },
+  {
+   "id": "B43",
+   "concern": "General",
+   "q": "Classical works can affirm a cultural ideal while exposing its costs.",
+   "g": "Compare ideal and counter-evidence; examine framing and technique and qualify your judgement."
+  },
+  {
+   "id": "B44",
+   "concern": "General",
+   "q": "Different genres can express similar ideas through very different techniques.",
+   "g": "Compare how form produces meaning, with specific moments in both works and contextual explanation."
+  },
+  {
+   "id": "B45",
+   "concern": "General",
+   "q": "The representation of suffering is central to the works' moral arguments.",
+   "g": "Compare who suffers, how suffering is framed and what it reveals; avoid plot summary."
+  },
+  {
+   "id": "B46",
+   "concern": "General",
+   "q": "The significance of an individual action can only be understood in relation to the wider community.",
+   "g": "Compare social obligations, consequences and audience expectations; qualify with counter-evidence."
+  },
+  {
+   "id": "B47",
+   "concern": "General",
+   "q": "Neither work offers a single uncomplicated perspective on its central ideas.",
+   "g": "Compare voices, ambiguities and structure; build a sustained argument rather than treating all speakers as authorial."
+  },
+  {
+   "id": "B48",
+   "concern": "General",
+   "q": "The works' historical contexts help explain their differences but do not determine all their meanings.",
+   "g": "Compare relevant contexts and artistic choices, evaluate the explanatory limits of contextual evidence."
+  }
+ ],
+ "figures": {
+  "A": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5BIHwgVGVtcGxlIGVsZXZhdGlvbiDigJQgc2NoZW1hdGljLCBub3QgdG8gc2NhbGU8L3RleHQ+PHBhdGggZD0iTTc1IDg4IEwyNjAgNDQgTDQ0NSA4OCBaIiBmaWxsPSIjZThjZjk2IiBzdHJva2U9IiMzNDU1ODYiLz48cmVjdCB4PSI3MCIgeT0iODgiIHdpZHRoPSIzODAiIGhlaWdodD0iMjYiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9Ijg1IiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMTQ4IiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMjExIiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMjc0IiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iMzM3IiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iNDAwIiB5PSIxMTQiIHdpZHRoPSIyMyIgaGVpZ2h0PSI3OCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTYyIDE5NCBRMjYwIDE4MyA0NTcgMTk0IEw0NTcgMjA4IEw2MiAyMDggWiIgZmlsbD0iI2Q2ZTJlZiIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHRleHQgeD0iNDcwIiB5PSIxMDUiPkVudGFibGF0dXJlPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMTQyIj5Db2x1bW5zPC90ZXh0Pjx0ZXh0IHg9IjQ3MCIgeT0iMjAwIj5DdXJ2ZWQgYmFzZTwvdGV4dD48L2c+PC9zdmc+",
+  "B": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5CIHwgQW1waGl0aGVhdHJlIGV4dGVyaW9yIOKAlCBzY2hlbWF0aWMsIG5vdCB0byBzY2FsZTwvdGV4dD48cGF0aCBkPSJNNDAgOTcgVjcyIEEyMiAyMiAwIDAgMSA4NCA3MiBWOTcgWiIgZmlsbD0iI2Q3ZTJmMCIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTAwIDk3IFY3MiBBMjIgMjIgMCAwIDEgMTQ0IDcyIFY5NyBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNjAgOTcgVjcyIEEyMiAyMiAwIDAgMSAyMDQgNzIgVjk3IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTIyMCA5NyBWNzIgQTIyIDIyIDAgMCAxIDI2NCA3MiBWOTcgWiIgZmlsbD0iI2Q3ZTJmMCIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjgwIDk3IFY3MiBBMjIgMjIgMCAwIDEgMzI0IDcyIFY5NyBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zNDAgOTcgVjcyIEEyMiAyMiAwIDAgMSAzODQgNzIgVjk3IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTQwMCA5NyBWNzIgQTIyIDIyIDAgMCAxIDQ0NCA3MiBWOTcgWiIgZmlsbD0iI2Q3ZTJmMCIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNDAgMTQ5IFYxMjQgQTIyIDIyIDAgMCAxIDg0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTEwMCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgMTQ0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE2MCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgMjA0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTIyMCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgMjY0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTI4MCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgMzI0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTM0MCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgMzg0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTQwMCAxNDkgVjEyNCBBMjIgMjIgMCAwIDEgNDQ0IDEyNCBWMTQ5IFoiIGZpbGw9IiNkN2UyZjAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTQwIDIwMSBWMTc2IEEyMiAyMiAwIDAgMSA4NCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMDAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDE0NCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNjAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDIwNCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0yMjAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDI2NCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0yODAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDMyNCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zNDAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDM4NCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik00MDAgMjAxIFYxNzYgQTIyIDIyIDAgMCAxIDQ0NCAxNzYgVjIwMSBaIiBmaWxsPSIjZDdlMmYwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQ4MCIgeT0iODUiPlJlcGVhdGVkIGFyY2hlczwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjEzNSI+U3RhY2tlZCBsZXZlbHM8L3RleHQ+PHRleHQgeD0iNDgwIiB5PSIxODciPk9wZW4gcGFzc2FnZXM8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "C": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5DIHwgQW1waGl0aGVhdHJlIHNlYXRpbmcg4oCUIHNjaGVtYXRpYywgbm90IHRvIHNjYWxlPC90ZXh0PjxlbGxpcHNlIGN4PSIyNDUiIGN5PSIxMzYiIHJ4PSIyMTAiIHJ5PSI5MiIgZmlsbD0iI2UyZThmMiIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PGVsbGlwc2UgY3g9IjI0NSIgY3k9IjEzNiIgcng9IjE3NCIgcnk9Ijc2IiBmaWxsPSIjZDViNDc3IiBzdHJva2U9IiMzNDU1ODYiLz48ZWxsaXBzZSBjeD0iMjQ1IiBjeT0iMTM2IiByeD0iMTMzIiByeT0iNTciIGZpbGw9IiNkZGQwYjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxlbGxpcHNlIGN4PSIyNDUiIGN5PSIxMzYiIHJ4PSI5MyIgcnk9IjM4IiBmaWxsPSIjZmFmNWU4IiBzdHJva2U9IiMzNDU1ODYiLz48dGV4dCB4PSIyMDUiIHk9IjE0MCI+QXJlbmE8L3RleHQ+PHRleHQgeD0iNDY1IiB5PSI4MCI+T3V0ZXIgdGllcnM8L3RleHQ+PHRleHQgeD0iNDY1IiB5PSIxMjUiPk1pZGRsZSB0aWVyczwvdGV4dD48dGV4dCB4PSI0NjUiIHk9IjE3MCI+TmVhciBhcmVuYTwvdGV4dD48L2c+PC9zdmc+",
+  "D": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5EIHwgTWV0b3BlIGNvbXBvc2l0aW9uIOKAlCBzY2hlbWF0aWMsIG5vdCB0byBzY2FsZTwvdGV4dD48cmVjdCB4PSI2NSIgeT0iNDUiIHdpZHRoPSIzNzAiIGhlaWdodD0iMTU1IiBmaWxsPSIjZTZkYmM5IiBzdHJva2U9IiMzNDU1ODYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTUsMTM1KSBzY2FsZSgxLjUpIiBzdHJva2U9IiMzNDU1ODYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCI+PGNpcmNsZSBjeT0iLTM0IiByPSI5IiBmaWxsPSIjZDliYTc3Ii8+PHBhdGggZD0iTTAgLTI0IEwwIDQgTTAgLTE2IEwtMTYgLTEgTTAgLTE2IEwxNiAtMyBNMCA0IEwtMTIgMjUgTTAgNCBMMTIgMjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzI1LDEzNSkgc2NhbGUoMS41KSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0zNCIgcj0iOSIgZmlsbD0iI2Q5YmE3NyIvPjxwYXRoIGQ9Ik0wIC0yNCBMMCA0IE0wIC0xNiBMLTE2IC0xIE0wIC0xNiBMMTYgLTMgTTAgNCBMLTEyIDI1IE0wIDQgTDEyIDI1Ii8+PC9nPjxwYXRoIGQ9Ik0xOTAgMTAwIEwyODYgMTQwIE0yODUgMTAwIEwxOTAgMTQwIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iNSIvPjx0ZXh0IHg9IjQ2NSIgeT0iMTEwIj5PcHBvc2luZyBmaWd1cmVzPC90ZXh0Pjx0ZXh0IHg9IjQ2NSIgeT0iMTQwIj5Db21wYWN0IHBhbmVsPC90ZXh0PjwvZz48L3N2Zz4=",
+  "E": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5FIHwgUHJvY2Vzc2lvbmFsIGZyaWV6ZSDigJQgc2NoZW1hdGljLCBub3QgdG8gc2NhbGU8L3RleHQ+PHJlY3QgeD0iMzUiIHk9IjcwIiB3aWR0aD0iNTk1IiBoZWlnaHQ9IjEyMCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzUsMTI2KSBzY2FsZSgwLjg1KSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0zNCIgcj0iOSIgZmlsbD0iI2Q5YmE3NyIvPjxwYXRoIGQ9Ik0wIC0yNCBMMCA0IE0wIC0xNiBMLTE2IC0xIE0wIC0xNiBMMTYgLTMgTTAgNCBMLTEyIDI1IE0wIDQgTDEyIDI1Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyOCwxMjYpIHNjYWxlKDAuODUpIiBzdHJva2U9IiMzNDU1ODYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCI+PGNpcmNsZSBjeT0iLTM0IiByPSI5IiBmaWxsPSIjZDliYTc3Ii8+PHBhdGggZD0iTTAgLTI0IEwwIDQgTTAgLTE2IEwtMTYgLTEgTTAgLTE2IEwxNiAtMyBNMCA0IEwtMTIgMjUgTTAgNCBMMTIgMjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTgxLDEyNikgc2NhbGUoMC44NSkiIHN0cm9rZT0iIzM0NTU4NiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ij48Y2lyY2xlIGN5PSItMzQiIHI9IjkiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtMjQgTDAgNCBNMCAtMTYgTC0xNiAtMSBNMCAtMTYgTDE2IC0zIE0wIDQgTC0xMiAyNSBNMCA0IEwxMiAyNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMzQsMTI2KSBzY2FsZSgwLjg1KSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0zNCIgcj0iOSIgZmlsbD0iI2Q5YmE3NyIvPjxwYXRoIGQ9Ik0wIC0yNCBMMCA0IE0wIC0xNiBMLTE2IC0xIE0wIC0xNiBMMTYgLTMgTTAgNCBMLTEyIDI1IE0wIDQgTDEyIDI1Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4NywxMjYpIHNjYWxlKDAuODUpIiBzdHJva2U9IiMzNDU1ODYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCI+PGNpcmNsZSBjeT0iLTM0IiByPSI5IiBmaWxsPSIjZDliYTc3Ii8+PHBhdGggZD0iTTAgLTI0IEwwIDQgTTAgLTE2IEwtMTYgLTEgTTAgLTE2IEwxNiAtMyBNMCA0IEwtMTIgMjUgTTAgNCBMMTIgMjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzQwLDEyNikgc2NhbGUoMC44NSkiIHN0cm9rZT0iIzM0NTU4NiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ij48Y2lyY2xlIGN5PSItMzQiIHI9IjkiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtMjQgTDAgNCBNMCAtMTYgTC0xNiAtMSBNMCAtMTYgTDE2IC0zIE0wIDQgTC0xMiAyNSBNMCA0IEwxMiAyNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NDAsMTEzKSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0xNyIgcj0iMTAiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtNyBWMjMgSDI1IFY0NCBNMCAyMyBILTEyIFY0NCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MTAsMTEzKSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0xNyIgcj0iMTAiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtNyBWMjMgSDI1IFY0NCBNMCAyMyBILTEyIFY0NCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1ODAsMTEzKSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0xNyIgcj0iMTAiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtNyBWMjMgSDI1IFY0NCBNMCAyMyBILTEyIFY0NCIvPjwvZz48dGV4dCB4PSI3NSIgeT0iMjExIj5Nb3ZpbmcgZmlndXJlczwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjIxMSI+U2VhdGVkIGZpZ3VyZXM8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "F": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjQwIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWMyOTQ3Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5GIHwgVHJpYW5ndWxhciBwZWRpbWVudCDigJQgc2NoZW1hdGljLCBub3QgdG8gc2NhbGU8L3RleHQ+PHBhdGggZD0iTTUwIDE4NyBMMzMwIDQzIEw2MTAgMTg3IFoiIGZpbGw9IiNlOWRmYzkiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwLDEzMSkgc2NhbGUoMS41NSkiIHN0cm9rZT0iIzM0NTU4NiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0Ij48Y2lyY2xlIGN5PSItMzQiIHI9IjkiIGZpbGw9IiNkOWJhNzciLz48cGF0aCBkPSJNMCAtMjQgTDAgNCBNMCAtMTYgTC0xNiAtMSBNMCAtMTYgTDE2IC0zIE0wIDQgTC0xMiAyNSBNMCA0IEwxMiAyNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMzUsMTQ4KSBzY2FsZSgwLjk1KSIgc3Ryb2tlPSIjMzQ1NTg2IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3k9Ii0zNCIgcj0iOSIgZmlsbD0iI2Q5YmE3NyIvPjxwYXRoIGQ9Ik0wIC0yNCBMMCA0IE0wIC0xNiBMLTE2IC0xIE0wIC0xNiBMMTYgLTMgTTAgNCBMLTEyIDI1IE0wIDQgTDEyIDI1Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQyNSwxNDgpIHNjYWxlKDAuOTUpIiBzdHJva2U9IiMzNDU1ODYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCI+PGNpcmNsZSBjeT0iLTM0IiByPSI5IiBmaWxsPSIjZDliYTc3Ii8+PHBhdGggZD0iTTAgLTI0IEwwIDQgTTAgLTE2IEwtMTYgLTEgTTAgLTE2IEwxNiAtMyBNMCA0IEwtMTIgMjUgTTAgNCBMMTIgMjUiLz48L2c+PHBhdGggZD0iTTkwIDE3NCBMMTU3IDE2NCBMMTkyIDE3NyBNNDY4IDE3NyBMNTAzIDE2NCBMNTcwIDE3NCIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiLz48dGV4dCB4PSI1MCIgeT0iMjE3Ij5Mb3cgY29ybmVyczwvdGV4dD48dGV4dCB4PSIyNzQiIHk9IjIxNyI+Q2VudHJhbCBlbXBoYXNpczwvdGV4dD48dGV4dCB4PSI1MDUiIHk9IjIxNyI+TG93IGNvcm5lcnM8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "J": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5UZW1wbGUg4oCUIHR3byBhcmNoaXRlY3R1cmFsIHpvbmVzPC90ZXh0PjxwYXRoIGQ9Ik03MCA3OEwyMDAgNDMgMzMwIDc4WiIgZmlsbD0iI2Q5ZTFlZSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHJlY3QgeD0iNjAiIHk9IjgwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZTRkOGM0IiBzdHJva2U9IiMzNDU1ODYiLz48cmVjdCB4PSI3NSIgeT0iMTAxIiB3aWR0aD0iMjQiIGhlaWdodD0iODAiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjE1MCIgeT0iMTAxIiB3aWR0aD0iMjQiIGhlaWdodD0iODAiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjIyNSIgeT0iMTAxIiB3aWR0aD0iMjQiIGhlaWdodD0iODAiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjMwMCIgeT0iMTAxIiB3aWR0aD0iMjQiIGhlaWdodD0iODAiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjYwIiB5PSIxODQiIHdpZHRoPSIyODAiIGhlaWdodD0iMTIiIGZpbGw9IiNkOWUxZWUiLz48cmVjdCB4PSIzODAiIHk9Ijc4IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjZTRkOGM0IiBzdHJva2U9IiMzNDU1ODYiLz48cmVjdCB4PSIzOTUiIHk9IjEwMyIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI5MCIgZmlsbD0iI2Q5ZTFlZSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTM4NSA4OEg2MTAiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0Ii8+PHRleHQgeD0iNzAiIHk9IjIyMSI+RXh0ZXJpb3IgY29sdW1uIHpvbmU8L3RleHQ+PHRleHQgeD0iMzkzIiB5PSIyMjEiPlVwcGVyIHdhbGwgb2YgY2VsbGE8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "K": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5TY2hlbWF0aWMgb2YgdGhlIHNpdGUgYmVmb3JlIGFuZCBhZnRlciBjb25zdHJ1Y3Rpb248L3RleHQ+PHJlY3QgeD0iMzAiIHk9IjQ1IiB3aWR0aD0iMjc1IiBoZWlnaHQ9IjE1MyIgZmlsbD0iI2VjZTJkNSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PGVsbGlwc2UgY3g9IjE2NyIgY3k9IjExNSIgcng9Ijk1IiByeT0iNDkiIGZpbGw9IiNiM2Q1ZTYiIHN0cm9rZT0iIzM0NTU4NiIvPjx0ZXh0IHg9IjkxIiB5PSIxMjAiPkZvcm1lciBhcnRpZmljaWFsIGxha2U8L3RleHQ+PHBhdGggZD0iTTMxNSAxMjFIMzQ0IiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zMzkgMTE1TDM0NiAxMjEgMzM5IDEyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIzNTUiIHk9IjQ1IiB3aWR0aD0iMjc1IiBoZWlnaHQ9IjE1MyIgZmlsbD0iI2VjZTJkNSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PGVsbGlwc2UgY3g9IjQ5MiIgY3k9IjExNSIgcng9IjEwNCIgcnk9IjYzIiBmaWxsPSIjZTRkOGM0IiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSI0OTIiIGN5PSIxMTUiIHJ4PSI2MCIgcnk9IjMyIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48dGV4dCB4PSI0NDciIHk9IjExOSI+QXJlbmE8L3RleHQ+PHRleHQgeD0iNjUiIHk9IjIyMCI+RWFybGllciBzaXRlIHVzZTwvdGV4dD48dGV4dCB4PSIzOTYiIHk9IjIyMCI+TGF0ZXIgYW1waGl0aGVhdHJlPC90ZXh0PjwvZz48L3N2Zz4=",
+  "L": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5FeHRlcmlvciBlbGV2YXRpb24gYW5kIHJvdXRlIGludG8gaW50ZXJpb3I8L3RleHQ+PHJlY3QgeD0iMzQiIHk9IjU0IiB3aWR0aD0iMzE1IiBoZWlnaHQ9IjE0MyIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTQ4IDEwOFY4MlE2NiA1OSA4NCA4MlYxMDhaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNNDggMTU5VjEzM1E2NiAxMTAgODQgMTMzVjE1OVoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik00OCAyMTBWMTg0UTY2IDE2MSA4NCAxODRWMjEwWiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTExMCAxMDhWODJRMTI4IDU5IDE0NiA4MlYxMDhaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNMTEwIDE1OVYxMzNRMTI4IDExMCAxNDYgMTMzVjE1OVoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik0xMTAgMjEwVjE4NFExMjggMTYxIDE0NiAxODRWMjEwWiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTE3MiAxMDhWODJRMTkwIDU5IDIwOCA4MlYxMDhaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNMTcyIDE1OVYxMzNRMTkwIDExMCAyMDggMTMzVjE1OVoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik0xNzIgMjEwVjE4NFExOTAgMTYxIDIwOCAxODRWMjEwWiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTIzNCAxMDhWODJRMjUyIDU5IDI3MCA4MlYxMDhaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNMjM0IDE1OVYxMzNRMjUyIDExMCAyNzAgMTMzVjE1OVoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik0yMzQgMjEwVjE4NFEyNTIgMTYxIDI3MCAxODRWMjEwWiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTI5NiAxMDhWODJRMzE0IDU5IDMzMiA4MlYxMDhaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNMjk2IDE1OVYxMzNRMzE0IDExMCAzMzIgMTMzVjE1OVoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik0yOTYgMjEwVjE4NFEzMTQgMTYxIDMzMiAxODRWMjEwWiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTM2NiAxMjFINDE0TDQ0NyAxNTVINjA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNDU1ODYiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik01OTMgMTQ3TDYwNSAxNTUgNTkzIDE2MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIzNzUiIHk9Ijk5Ij5FbnRyeTwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE4MiI+SW50ZXJuYWwgcGFzc2FnZTwvdGV4dD48L2c+PC9zdmc+",
+  "M": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5UZW1wbGUgd2l0aGluIGFuIGVsZXZhdGVkIHNhbmN0dWFyeSDigJQgY29uY2VwdHVhbCBza2V0Y2g8L3RleHQ+PHBhdGggZD0iTTIyIDIwN0w3MCAxNzUgMTI3IDE1NiAxOTQgMTQ0IDI1NSAxMjVINDQwTDUyMCAxNTMgNjM3IDIwN1oiIGZpbGw9IiNkOGRlY2EiIHN0cm9rZT0iIzc4OGQ3MSIvPjxwYXRoIGQ9Ik0yMTAgOTRMMzI1IDQ5IDQ0MCA5NFoiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjIwNyIgeT0iOTUiIHdpZHRoPSIyMzciIGhlaWdodD0iMTUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjIxOSIgeT0iMTExIiB3aWR0aD0iMTciIGhlaWdodD0iNjUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjI2OCIgeT0iMTExIiB3aWR0aD0iMTciIGhlaWdodD0iNjUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjMxNyIgeT0iMTExIiB3aWR0aD0iMTciIGhlaWdodD0iNjUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjM2NiIgeT0iMTExIiB3aWR0aD0iMTciIGhlaWdodD0iNjUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjQxNSIgeT0iMTExIiB3aWR0aD0iMTciIGhlaWdodD0iNjUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjIwMCIgeT0iMTc4IiB3aWR0aD0iMjQ4IiBoZWlnaHQ9IjEyIiBmaWxsPSIjZTRkOGM0IiBzdHJva2U9IiMzNDU1ODYiLz48dGV4dCB4PSIzMiIgeT0iMjI2Ij5FbGV2YXRpb24gYW5kIHZpc2libGUgbW9udW1lbnRhbCBzZXR0aW5nIChub3QgYSBzaXRlIG1hcCk8L3RleHQ+PC9nPjwvc3ZnPg==",
+  "N": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5TaW1wbGlmaWVkIHNlY3Rpb24gYmVuZWF0aCBhbiBhbXBoaXRoZWF0cmUgYXJlbmE8L3RleHQ+PHBhdGggZD0iTTMwIDg4SDYzMCIgc3Ryb2tlPSIjMzQ1NTg2IiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIzNyIgeT0iNzUiPkFyZW5hIHN1cmZhY2U8L3RleHQ+PHJlY3QgeD0iNTAiIHk9IjEwMCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIxMDUiIGZpbGw9IiNlNGQ4YzQiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjY4IiB5PSIxMjAiIHdpZHRoPSIxMjUiIGhlaWdodD0iNjUiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxyZWN0IHg9IjI2MCIgeT0iMTIwIiB3aWR0aD0iMTI1IiBoZWlnaHQ9IjY1IiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cmVjdCB4PSI0NTIiIHk9IjEyMCIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI2NSIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTMyMyAxNzRWODRNMzEyIDk4TDMyMyA4NCAzMzQgOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM0NTU4NiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iODUiIHk9IjIyMiI+Q2hhbWJlcnMgYW5kIHZlcnRpY2FsIG1vdmVtZW50IChjb25jZXB0dWFsIG9ubHkpPC90ZXh0PjwvZz48L3N2Zz4=",
+  "O": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjM4IiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjIzOCI+PHJlY3Qgd2lkdGg9IjY2MCIgaGVpZ2h0PSIyMzgiIHJ4PSIxMCIgZmlsbD0iI2Y1ZjZmOSIvPjxnIGZpbGw9IiMxYzI5NDciIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0Ij48dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj5TdXJ2aXZpbmcgc3RydWN0dXJlIHZlcnN1cyBtaXNzaW5nIGVsZW1lbnRzIOKAlCBzY2hlbWF0aWM8L3RleHQ+PHJlY3QgeD0iNTIiIHk9IjkwIiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjEwNCIgZmlsbD0iI2U0ZDhjNCIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTY1IDE5NFYxNDJROTMgODggMTIxIDE0MlYxOTRaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNMTUwIDE5NFYxNDJRMTc4IDg4IDIwNiAxNDJWMTk0WiIgZmlsbD0iI2Y1ZjZmOSIgc3Ryb2tlPSIjMzQ1NTg2Ii8+PHBhdGggZD0iTTIzNSAxOTRWMTQyUTI2MyA4OCAyOTEgMTQyVjE5NFoiIGZpbGw9IiNmNWY2ZjkiIHN0cm9rZT0iIzM0NTU4NiIvPjxwYXRoIGQ9Ik0zMjAgMTk0VjE0MlEzNDggODggMzc2IDE0MlYxOTRaIiBmaWxsPSIjZjVmNmY5IiBzdHJva2U9IiMzNDU1ODYiLz48cGF0aCBkPSJNNDAyIDkwSDYxMFYxOTRINDAyIiBzdHJva2U9IiM2MTc1ODAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iOSA1IiBmaWxsPSJub25lIi8+PHRleHQgeD0iNzAiIHk9IjIyMCI+U29saWQgPSBzdXJ2aXZpbmcgc3RydWN0dXJlPC90ZXh0Pjx0ZXh0IHg9IjQxMiIgeT0iMjIwIj5EYXNoZWQgPSBpbmNvbXBsZXRlPC90ZXh0PjwvZz48L3N2Zz4="
+ }
+}</script>
+<script id="engine">
+(()=>{'use strict';const $=id=>document.getElementById(id), app=$('app'), BANK=JSON.parse($('bank').textContent), A=BANK.A,B=BANK.B,FIG=BANK.figures;
+const KEY='vce-revision-apps.classical-studies.exam.v3.1.schema1',VERSION='CS27E1',OPTIONS=['Iliad','Aeneid','Parthenon','Colosseum'],CONCERNS=['Classical identities','Power and authority','War and warfare','General'],LETTERS=['a','b','c','d'],MARKS=[2,4,6,8],LINKS={study:'https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/classical-studies/classical-studies',list:'https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/classical-studies/planning',exam:'https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/classical-studies'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); const clamp=(n,min,max)=>Math.min(max,Math.max(min,Math.round(Number(n)||0))); const nameOpt=(o)=>({Iliad:'Homer — The Iliad',Aeneid:'Virgil — The Aeneid',Parthenon:'The Parthenon',Colosseum:'The Colosseum'}[o]);const Amap=Object.fromEntries(A.map(q=>[q.id,q])),Bmap=Object.fromEntries(B.map(q=>[q.id,q]));
+const DEFAULT=()=>({books:{Iliad:'',Aeneid:''},pairs:[{title:'',concern:'General'},{title:'',concern:'Classical identities'},{title:'',concern:'Power and authority'},{title:'',concern:'War and warfare'}]});let data={active:null,results:[],setup:DEFAULT(),school:{name:'',color:'#345586',logo:''}}, storageOK=true, screen='new', currentResult=null, preview=null, previewConfig=null, printMode=false;
+try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);data={...data,...p};if(!Array.isArray(data.results))data.results=[];if(!data.setup?.pairs||data.setup.pairs.length!==4)data.setup=DEFAULT();}}catch(e){storageOK=false}function save(){try{localStorage.setItem(KEY,JSON.stringify(data));storageOK=true}catch(e){storageOK=false}const el=$('storage');if(el)el.textContent=storageOK?'Saved locally on this device.':'Storage unavailable or full. Keep this page open; export your results.';return storageOK}
+function rng(seed){let h=2166136261;for(const ch of String(seed)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h+=0x6D2B79F5;let t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(a,seed){a=[...a];const r=rng(seed);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function newSeed(){try{return Array.from(crypto.getRandomValues(new Uint32Array(2)),x=>x.toString(36)).join('-')}catch(e){return Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,9)}}
+function cleanConfig(c){const books={};for(const opt of OPTIONS.slice(0,2)){const b=String(c?.books?.[opt]||'');if(b&&!A.some(q=>q.option===opt&&q.book===b))throw Error('No bank stimulus for '+opt+' Book '+b);books[opt]=b}const pairs=Array.from({length:4},(_,i)=>({title:String(c?.pairs?.[i]?.title||'').trim().slice(0,240),concern:CONCERNS.includes(c?.pairs?.[i]?.concern)?c.pairs[i].concern:'General'}));return{books,pairs}}
+function eligibleA(opt,c){return A.filter(q=>q.option===opt&&(!c.books[opt]||q.book===c.books[opt]))}function eligibleB(concern){return B.filter(q=>q.concern===concern||q.concern==='General')}
+function makePaper(seed,c,overrides={}){c=cleanConfig(c);seed=String(seed).trim().slice(0,100);if(!seed)throw Error('Enter a seed');const aa=OPTIONS.map((opt,i)=>{const pool=eligibleA(opt,c),chosen=overrides?.a?.[i]?pool.find(q=>q.id===overrides.a[i]):shuffle(pool,VERSION+'|A|'+seed+'|'+opt)[0];if(!chosen)throw Error('Invalid Section A selection '+opt);return chosen.id});const used=new Set(),bb=[];for(let i=0;i<4;i++){const p=c.pairs[i];for(let j=0;j<2;j++){const pool=eligibleB(p.concern).filter(q=>!used.has(q.id)),id=overrides?.b?.[i*2+j],chosen=id?pool.find(q=>q.id===id):shuffle(pool,VERSION+'|B|'+seed+'|'+i+'|'+j)[0];if(!chosen)throw Error('Invalid or duplicated Section B selection');used.add(chosen.id);bb.push(chosen.id)}}return{version:VERSION,seed,config:c,a:aa,b:bb}}
+function enc(p){return VERSION+'.'+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(p)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}function dec(s){if(!s.startsWith(VERSION+'.'))throw Error('Not a '+VERSION+' set code');const z=s.slice(VERSION.length+1).replace(/-/g,'+').replace(/_/g,'/');if(z.length>18000)throw Error('Set code is too long');const p=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(z),x=>x.charCodeAt(0))));if(p.version!==VERSION||!Array.isArray(p.a)||p.a.length!==4||!Array.isArray(p.b)||p.b.length!==8)throw Error('Incomplete set code');return makePaper(p.seed,p.config,{a:p.a,b:p.b})}
+function fromInput(seed,c){const s=String(seed).trim();return s.startsWith(VERSION+'.')?dec(s):makePaper(s||newSeed(),c)}
+function pairLabel(p,i){return p.config.pairs[i].title||(i===0?'Your teacher-approved pair (enter titles in setup)':'Pair '+(i+1)+' — titles not entered')}
+function pairEligible(p,i){return i===0||!!p.config.pairs[i].title}function selectedKeys(s){let k=[];for(const slot of ['epic','material']){const i=s.choice[slot];if(Number.isInteger(i)&&i>=0&&i<4&&((slot==='epic')===(i<2))){for(let j=0;j<4;j++)k.push({key:'A'+i+LETTERS[j],max:MARKS[j],area:i<2?'Epic tradition':'Material culture',index:i,part:j})}}const i=s.choice.essay;if(Number.isInteger(i)&&i>=0&&i<8&&pairEligible(s.paper,Math.floor(i/2)))k.push({key:'B'+i,max:40,area:'Classical perspectives',index:i});return k}
+function chosenCount(s){return Number(s.choice.epic!==null)+Number(s.choice.material!==null)+Number(s.choice.essay!==null)}
+function stats(s){const keys=selectedKeys(s);let marks=0,graded=0,answered=0,sections={'Epic tradition':0,'Material culture':0,'Classical perspectives':0};for(const k of keys){const text=String(s.answers[k.key]||'').trim();if(text)answered++;const v=text?(s.marks[k.key]===undefined?null:clamp(s.marks[k.key],0,k.max)):0;if(v!==null){marks+=v;graded++;sections[k.area]+=v}}return{marks,graded,answered,needed:keys.length,complete:graded===keys.length,sections,selected:chosenCount(s)}}
+function optionsHTML(values,selected){return values.map(x=>{const v=Array.isArray(x)?x[0]:x,t=Array.isArray(x)?x[1]:x;return `<option value="${esc(v)}"${String(selected)===String(v)?' selected':''}>${esc(t)}</option>`}).join('')}
+function setupHTML(c,prefix){return `<div class="banner">2027 prescribed list: VCAA has published the list, but the DOCX contents were unavailable for independent verification. Confirm your prescribed books and pairs with your teacher. The bank uses original scene paraphrases and schematics, not official extracts or images.</div><div class="grid">${OPTIONS.slice(0,2).map(o=>{const books=[...new Set(A.filter(x=>x.option===o).map(x=>x.book))].sort((a,b)=>+a-+b);return `<div class="field"><label for="${prefix}-${o}">${esc(nameOpt(o))} — practice book</label><select id="${prefix}-${o}">${optionsHTML([['','All available books (broad practice)'],...books.map(b=>[b,'Book '+b+' ('+A.filter(q=>q.option===o&&q.book===b).length+' stimuli)'])],c.books[o])}</select></div>`}).join('')}</div><p class="fine muted">Select the exact prescribed book if covered. A single-stimulus filter has no further variation. If your prescribed book is not listed, use this only for broad skills practice.</p><h3>Section B — prescribed pairs</h3><p class="fine muted">Enter your studied pair in slot 1. Teachers can optionally enter the other three approved pairs from the 2027 list. Two prompts are generated for each slot. Only configured pairs (and your own slot 1) are selectable; unconfigured slots are not represented as official works.</p><div class="grid">${c.pairs.map((p,i)=>`<div class="pair"><div class="field"><label for="${prefix}-pair-${i}">Pair ${i+1}${i===0?' (your pair)':''}</label><input id="${prefix}-pair-${i}" value="${esc(p.title)}" maxlength="240" placeholder="Author, work / Author, work"></div><div class="field"><label for="${prefix}-concern-${i}">Classical concern</label><select id="${prefix}-concern-${i}">${optionsHTML(CONCERNS,p.concern)}</select></div></div>`).join('')}</div>`}
+function readSetup(prefix){return cleanConfig({books:{Iliad:$(prefix+'-Iliad').value,Aeneid:$(prefix+'-Aeneid').value},pairs:Array.from({length:4},(_,i)=>({title:$(prefix+'-pair-'+i).value,concern:$(prefix+'-concern-'+i).value}))})}
+function sources(){return `<details><summary>Curriculum and examination sources</summary><p>VCAA Classical Studies Study Design from 2025; March 2025 sample examination used provisionally for 2027. Section A is Unit 3 and Section B combines Unit 4 classical concerns with comparative analysis. Exact 2027 works and official expected-quality descriptors were not retrievable. All guides are indicative practice rubrics, not official scoring rules.</p><p><a href="${LINKS.study}" target="_blank" rel="noopener">Study Design</a> · <a href="${LINKS.list}" target="_blank" rel="noopener">2027 prescribed works list / planning</a> · <a href="${LINKS.exam}" target="_blank" rel="noopener">Examination specifications and samples</a></p></details>`}
+function status(){return `<div id="storage" class="status" role="status">${storageOK?'Saved locally on this device.':'Storage unavailable; keep this page open.'}</div>`}
+function go(which){if(data.active&&which!=='exam'&&which!=='new'){alert('Submit or discard your active exam before opening results or marking guides.');return}screen=which;render();window.scrollTo(0,0)}function render(){document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===screen));$('nav-exam').disabled=!data.active;if(screen==='new')renderNew();else if(screen==='exam')renderExam();else if(screen==='results')renderResults();else if(screen==='review')renderReview();else if(screen==='teacher')renderTeacher();updateClock()}
+function renderNew(){app.innerHTML=`<div class="hero"><div><span class="pill">2027 · provisional text alignment</span><h2>Practise the VCE Classical Studies examination</h2><p>Generate an original paper, complete it under timed conditions, then self-mark using evidence-based guides.</p></div><div class="row"><a style="color:white" href="${LINKS.exam}" target="_blank" rel="noopener">Official VCAA resources ↗</a></div></div><div class="stats"><div class="stat"><strong>80</strong>available marks</div><div class="stat"><strong>15 min</strong>reading</div><div class="stat"><strong>120 min</strong>writing</div></div>${data.active?`<div class="panel"><h2>Exam in progress</h2><p>Seed ${esc(data.active.paper.seed)} · ${chosenCount(data.active)}/3 choices selected</p><div class="row"><button class="primary" data-action="resume">Resume Exam</button><button class="danger" data-action="discard">Discard active exam</button></div>${status()}</div>`:''}<div class="panel"><h2>Paper structure</h2><table><thead><tr><th>Component</th><th>Selection</th><th class="right">Marks</th></tr></thead><tbody><tr><td>Section A — epic tradition</td><td>Q1 or Q2; all a–d</td><td class="right">20</td></tr><tr><td>Section A — material culture</td><td>Q3 or Q4; all a–d</td><td class="right">20</td></tr><tr><td>Section B — classical perspectives</td><td>One comparative essay from eight prompts</td><td class="right">40</td></tr></tbody></table><p class="fine muted">Writing in English. Official sample permits a printed English and/or bilingual dictionary. No unauthorised devices. This browser simulation is independent and uses original paraphrases/schematics rather than official stimulus pages. Mark splits are simulator-selected, not a confirmed 2027 allocation.</p></div><div class="panel"><h2>New exam setup</h2>${setupHTML(data.setup,'new')}<div class="field"><label for="seed">Seed or teacher set code (optional)</label><input id="seed" placeholder="Leave blank for a new paper"></div><div class="field"><label for="timing">Timing</label><select id="timing"><option value="official">15 min reading + 120 min writing (recommended)</option><option value="untimed">Untimed skills practice</option></select></div><div class="row"><button class="primary" data-action="start" ${data.active?'disabled':''}>Start new exam</button><button data-action="random-seed">Random seed</button><a href="https://combatrobotlive.github.io/vce-revision-apps/vce-classical-studies-u3-u4.html">Units 3 &amp; 4 Revision</a></div><p id="setup-error" role="alert" class="err"></p>${status()}</div><div class="panel">${sources()}</div>`}
+function start(){if(data.active)return;try{const conf=readSetup('new'),p=fromInput($('seed').value,conf),timed=$('timing').value==='official',now=Date.now();data.setup=p.config;data.active={id:newSeed(),paper:p,timed,created:now,phase:timed?'reading':'writing',readEnd:timed?now+15*60000:null,writeEnd:timed?now+135*60000:null,choice:{epic:null,material:null,essay:null},answers:{},marks:{}};save();go('exam')}catch(e){$('setup-error').textContent=e.message}}
+function stimulus(q){return `<div class="stim"><strong>Stimulus — original practice ${q.topic==='3.1'?'scene paraphrase':'description'}</strong><p>${esc(q.stimulus)}</p>${q.figure&&FIG[q.figure]?`<img src="${FIG[q.figure]}" alt="Original labelled schematic ${esc(q.figure)} for ${esc(q.option)}; not to scale"><small>Original schematic — not to scale.</small>`:''}</div>`}
+function part(q,j,i,s,mode){const p=q.parts[j],key='A'+i+LETTERS[j],value=s?.answers?.[key]||'',mark=s?.marks?.[key];let body=`<div class="question"><p><strong>${LETTERS[j]}. </strong>${esc(p.q)} <span class="pill">${p.mark} marks</span></p>`;if(mode==='exam')body+=`<label class="fine" for="ans-${key}">Your response</label><textarea id="ans-${key}" data-answer="${key}" ${s.phase==='reading'?'disabled':''} rows="${j+3}" placeholder="Write your response here…">${esc(value)}</textarea>`;else if(mode==='review')body+=reviewBody(key,value,mark,p.mark,p.g);else if(mode==='teacher')body+=`<div class="guide">${esc(p.g)}</div>`;else body+=`<div class="lines" style="--h:${(j+2)*24}px"></div>`;return body+'</div>'}
+function aCard(p,i,s,mode){const q=Amap[p.a[i]],selected=s&&(i<2?s.choice.epic===i:s.choice.material===i),group=i<2?'epic':'material';return `<article class="choice ${selected?'selected':''}"><div class="row between"><h3>Question ${i+1} — ${esc(nameOpt(q.option))}${q.book?' · Book '+esc(q.book):''}</h3><span class="pill">20 marks</span></div>${mode==='exam'?`<label><input type="radio" name="${group}" data-choice="${group}" value="${i}" ${selected?'checked':''}> Choose Question ${i+1}</label>`:''}${stimulus(q)}${mode==='exam'&&!selected?`<details><summary>Read all four subparts</summary>${q.parts.map((x,j)=>`<p><strong>${LETTERS[j]}.</strong> ${esc(x.q)} (${x.mark} marks)</p>`).join('')}</details>`:q.parts.map((_,j)=>part(q,j,i,s,mode)).join('')}</article>`}
+const RUBRIC=[['Knowledge and context','Accurate knowledge of both works, relevant socio-historical circumstances and the studied concern.'],['Analysis of ideas and techniques','Explains key ideas and the effects of form, features and techniques in both works.'],['Comparative argument','Sustained, topic-focused comparative judgement, with similarities, differences, qualifications and a reasoned conclusion.'],['Relevant evidence','Specific, accurate and well-integrated evidence from both prescribed works, with interpretation rather than retelling.']];
+function essayGuide(q,p,i){return `Indicative argument route: ${q.g}\nUse the teacher-approved pair (${pairLabel(p,Math.floor(i/2))}) and apply the relevant classical concern. No fixed model essay: different defensible readings may earn credit.\nPractice rubric (not official VCAA weighting): four dimensions, each 0–10. 0 = absent; 1–2 = limited; 3–4 = emerging; 5–6 = sound; 7–8 = strong; 9–10 = sophisticated, consistently substantiated.\n${RUBRIC.map(([t,d])=>t+': '+d).join('\n')}`}
+function bCard(p,i,s,mode){const q=Bmap[p.b[i]],selected=s?.choice.essay===i,key='B'+i,pi=Math.floor(i/2),eligible=pairEligible(p,pi);return `<article class="choice ${selected?'selected':''}"><div class="row between"><h3>Question ${i+1} — ${esc(pairLabel(p,pi))}</h3><span class="pill">40 marks</span></div><p class="work">Concern: ${esc(p.config.pairs[pi].concern==='General'?'Your approved classical concern':p.config.pairs[pi].concern)}</p>${mode==='exam'?`<label><input type="radio" name="essay" data-choice="essay" value="${i}" ${selected?'checked':''} ${eligible?'':'disabled'}> ${eligible?'Choose this essay':'Enter the approved pair before starting a new exam'}</label>`:''}<p><strong>“${esc(q.q)}”</strong></p><p>Evaluate this statement using evidence from both prescribed works and your knowledge of the classical concern studied.</p>${mode==='exam'&&selected?`<label class="fine" for="ans-${key}">Your comparative essay</label><textarea class="essaytext" id="ans-${key}" data-answer="${key}" ${s.phase==='reading'?'disabled':''} placeholder="Write your essay…">${esc(s.answers[key]||'')}</textarea><small id="essaywords">${wordCount(s.answers[key]||'')} words</small>`:mode==='review'?reviewBody(key,s.answers[key]||'',s.marks[key],40,essayGuide(q,p,i)):mode==='teacher'?`<div class="guide">${esc(essayGuide(q,p,i))}</div>`:''}</article>`}
+function wordCount(t){return t.trim()?t.trim().split(/\s+/).length:0}function timeFmt(n){n=Math.max(0,Math.ceil(n/1000));return [Math.floor(n/3600),Math.floor(n%3600/60),n%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function syncClock(){const s=data.active;if(!s||!s.timed)return false;const now=Date.now();if(now>=s.writeEnd){finish(true);return true}if(s.phase==='reading'&&now>=s.readEnd){s.phase='writing';save();if(screen==='exam')render();return true}return false}
+function updateClock(){if(syncClock())return;const s=data.active,el=$('timer');if(!s||!el)return;el.textContent=s.timed?timeFmt((s.phase==='reading'?s.readEnd:s.writeEnd)-Date.now()):'Untimed';const progress=$('time-progress');if(progress){const start=s.phase==='reading'?s.created:s.readEnd,end=s.phase==='reading'?s.readEnd:s.writeEnd;progress.style.width=(s.timed?Math.max(0,Math.min(100,(end-Date.now())/Math.max(1,end-start)*100)):100)+'%'}}
+function renderExam(){const s=data.active;if(!s){screen='new';renderNew();return}const p=s.paper;app.innerHTML=`<div class="panel exam-top"><div class="row between"><div><strong>${s.phase==='reading'?'Reading time — responses locked':'Writing time'}</strong><div id="timer" class="timer" aria-live="off"></div></div><div class="row"><span id="completion" class="pill">${chosenCount(s)}/3 choices · ${stats(s).answered}/9 responses</span>${s.phase==='reading'?'<button data-action="skip">End reading / start writing</button>':''}<button class="primary" data-action="submit">Submit exam</button></div></div><div class="progress"><div id="time-progress"></div></div><div class="row exam-nav"><button data-action="jump" data-target="epic">Epic</button><button data-action="jump" data-target="material">Material culture</button><button data-action="jump" data-target="essay">Essay</button><button data-action="pause-view">Return to start</button></div>${status()}</div><div class="note">Choose one epic question, one material question and one essay. Changing your choice retains the old draft, but only the final selected responses count. ${s.phase==='reading'?'You may read questions and choose options; writing is locked until reading ends.':'No solutions are shown until submission.'} Timer continues if you leave or reload the page.</div><section class="panel scroll-anchor" id="epic"><h2 class="sectionhead">Section A — Classical expressions: epic tradition <span class="pill">20 marks</span></h2><p>Choose Question 1 or Question 2 and answer every subpart.</p>${[0,1].map(i=>aCard(p,i,s,'exam')).join('')}</section><section class="panel scroll-anchor" id="material"><h2 class="sectionhead">Section A — Classical expressions: material culture <span class="pill">20 marks</span></h2><p>Choose Question 3 or Question 4 and answer every subpart.</p>${[2,3].map(i=>aCard(p,i,s,'exam')).join('')}</section><section class="panel scroll-anchor" id="essay"><h2 class="sectionhead">Section B — Classical perspectives <span class="pill">40 marks</span></h2><p>Choose one essay based on your studied pair. Apply the classical concern and compare both works.</p>${p.b.map((_,i)=>bCard(p,i,s,'exam')).join('')}</section><div class="panel"><button class="primary" data-action="submit">Submit exam and review</button><p class="fine muted">After submission, responses are locked and marking guides become available.</p></div>`}
+function finish(auto=false){const s=data.active;if(!s)return;if(!auto&&!confirm('Submit your exam? Only your final selected questions will be marked. You cannot edit your responses after submission.'))return;s.phase='submitted';s.submitted=Date.now();s.auto=auto;for(const k of selectedKeys(s)){if(!String(s.answers[k.key]||'').trim())s.marks[k.key]=0}data.results.unshift(s);data.active=null;currentResult=s.id;save();screen='review';render();window.scrollTo(0,0)}
+function reviewBody(key,value,mark,max,guide){return `<div class="fine muted">Your submitted response</div><div class="response">${value.trim()?esc(value):'No response — 0 marks'}</div><div class="guide">${esc(guide)}</div><div class="row"><label for="score-${key}">Self-mark (0–${max})</label><input class="score" id="score-${key}" type="number" inputmode="numeric" min="0" max="${max}" step="1" data-score="${key}" data-max="${max}" value="${value.trim()?esc(mark??''):'0'}" ${value.trim()?'':'disabled'}><small>/${max}</small></div>`}
+function resultSummary(s){const t=stats(s);return `<div class="stats"><div class="stat"><strong>${t.complete?t.marks+' / 80':t.marks+' / 80*'}</strong>Raw practice score</div><div class="stat"><strong>${t.graded}/${t.needed}</strong>Selected parts marked</div><div class="stat"><strong>${t.selected}/3</strong>Required choices</div></div><table><thead><tr><th>Area</th><th class="right">Marked points / available</th></tr></thead><tbody><tr><td>Unit 3 AoS1 — Epic tradition</td><td class="right">${t.sections['Epic tradition']} / 20</td></tr><tr><td>Unit 3 AoS2 — Material culture</td><td class="right">${t.sections['Material culture']} / 20</td></tr><tr><td>Unit 4 AoS1 &amp; AoS2 — Concerns and comparisons</td><td class="right">${t.sections['Classical perspectives']} / 40</td></tr></tbody></table><p class="fine muted">${t.complete?'All selected responses marked. Unselected required questions receive zero.':'*Marking incomplete; total is points entered so far, not a final result.'} These are self-assessed practice marks, not VCE grades, study scores, scaling or ATAR predictions.</p>`}
+function renderReview(){const s=data.results.find(x=>x.id===currentResult);if(!s){screen='results';renderResults();return}const p=s.paper;app.innerHTML=`<div class="hero"><div><h2>Exam review</h2><p>Seed ${esc(p.seed)} · ${new Date(s.submitted).toLocaleString()}${s.auto?' · time expired':''}</p></div><button data-action="results">Previous Results</button></div><div class="panel"><h2>Results and Study Design coverage</h2><div id="summary">${resultSummary(s)}</div><div class="row"><button data-action="print-result">Print submitted work &amp; marking guide</button><button data-action="export-results">Export results JSON</button></div>${status()}</div><div class="panel"><h2>Section A — Classical expressions</h2>${[s.choice.epic,s.choice.material].map((i,j)=>i===null?`<p>${j===0?'Epic':'Material'} question not selected — 0/20.</p>`:aCard(p,i,s,'review')).join('')}</div><div class="panel"><h2>Section B — Classical perspectives</h2>${s.choice.essay===null?'<p>Essay not selected — 0/40.</p>':bCard(p,s.choice.essay,s,'review')}</div>`}
+function renderResults(){app.innerHTML=`<div class="hero"><div><h2>Previous results</h2><p>Saved on this browser only. Export a backup before clearing browser data.</p></div><button data-action="export-results">Export results JSON</button></div><div class="panel"><div class="row between"><h2>Completed exams (${data.results.length})</h2><label class="fine">Import backup <input id="import-results" type="file" accept="application/json,.json"></label></div>${data.results.length?data.results.map(s=>{const t=stats(s);return `<div class="choice"><div class="row between"><div><strong>${esc(s.paper.seed)}</strong><div class="fine muted">${new Date(s.submitted).toLocaleString()} · ${t.complete?t.marks+'/80':t.marks+'/80 so far'} · ${t.selected}/3 choices</div></div><div class="row"><button data-action="review" data-id="${esc(s.id)}">Review</button><button class="danger" data-action="delete-result" data-id="${esc(s.id)}">Delete</button></div></div></div>`}).join(''):'<p>No completed exams yet.</p>'}${status()}</div>`}
+function teacherPreview(p){if(!p)return '';return `<div class="panel"><h2>Generated paper · ${esc(p.seed)}</h2><div class="banner">Blueprint: 4 × 20-mark Section A options (choose 2); 8 × 40-mark Section B options (choose 1); attainable total 80. Configured pairs: ${p.config.pairs.filter(x=>x.title).length}/4. Original practice bank, not an official 2027 paper.</div><div class="grid">${OPTIONS.map((o,i)=>`<div class="field"><label for="over-a${i}">A${i+1} — ${esc(o)}</label><select id="over-a${i}">${optionsHTML(eligibleA(o,p.config).map(q=>[q.id,(q.book?'Book '+q.book+' — ':'')+q.stimulus.slice(0,105)]),p.a[i])}</select></div>`).join('')}${p.b.map((id,i)=>`<div class="field"><label for="over-b${i}">B${i+1} — ${esc(pairLabel(p,Math.floor(i/2)))}</label><select id="over-b${i}">${optionsHTML(eligibleB(p.config.pairs[Math.floor(i/2)].concern).map(q=>[q.id,q.q]),id)}</select></div>`).join('')}</div><div class="row"><button data-action="apply-overrides">Apply custom selections</button><button data-action="print-student">Print student paper</button><button data-action="print-teacher">Print teacher guide</button></div><p class="err" id="override-error" role="alert"></p><div class="field"><label for="set-code">Reproducible teacher set code</label><textarea id="set-code" readonly rows="3">${esc(enc(p))}</textarea></div><div class="row"><button data-action="copy-code">Copy set code</button><small id="copy-status" role="status"></small></div><details><summary>View student questions</summary>${paperHTML(p,'student',false)}</details><details><summary>View marking guide</summary>${paperHTML(p,'teacher',false)}</details></div>`}
+function renderTeacher(){app.innerHTML=`<div class="hero"><div><h2>Teacher Tools</h2><p>Set exact question choices, generate reproducible papers and print student and teacher versions.</p></div><button data-action="download">Download App</button></div><div class="panel"><h2>Custom examination builder</h2>${setupHTML(data.setup,'teacher')}<div class="field"><label for="teacher-seed">Seed or set code</label><input id="teacher-seed" value="${esc(preview?.seed||'')}" placeholder="Optional seed or full teacher set code"></div><div class="row"><button class="primary" data-action="generate-teacher">Generate paper</button><button data-action="random-teacher">Random seed</button></div><p class="err" id="teacher-error" role="alert"></p></div><div id="teacher-preview">${teacherPreview(preview)}</div><div class="panel"><h2>School print settings</h2><div class="grid"><div class="field"><label for="school-name">School name</label><input id="school-name" value="${esc(data.school.name)}" maxlength="150"></div><div class="field"><label for="school-color">Print accent colour</label><input id="school-color" type="color" value="${esc(data.school.color)}"></div></div><div class="field"><label for="school-logo">School logo (PNG/JPEG/WebP, up to 500 KB)</label><input id="school-logo" type="file" accept="image/png,image/jpeg,image/webp"></div><div class="row"><button data-action="save-school">Save settings</button><button data-action="clear-logo">Clear logo</button>${data.school.logo?`<img class="logo" src="${data.school.logo}" alt="School logo">`:''}</div>${status()}</div><div class="panel"><h2>Blueprint and diagnostics</h2><p>Current bank: ${A.length} four-part Section A sets (${A.length*4} written subparts), ${B.length} distinct essay propositions, ${Object.keys(FIG).length} original schematics. No multiple choice. Exam choice and raw mark totals follow the current sample. Unverified prescribed works are teacher-configurable.</p><button data-action="diagnostics">Run generator diagnostics</button><pre id="diag" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>${sources()}</div>`}
+function paperHTML(p,mode,lines=true){return `<div class="printdoc"><div class="row between" style="border-bottom:3px solid ${esc(data.school.color)};padding-bottom:12px"><div>${data.school.name?`<strong>${esc(data.school.name)}</strong><br>`:''}<h2>VCE Classical Studies — 2027 practice ${mode==='teacher'?'marking guide':'examination'}</h2><p>Seed: ${esc(p.seed)} · independent, provisional text alignment</p></div>${data.school.logo?`<img class="logo" src="${data.school.logo}" alt="School logo">`:''}</div><p><strong>15 minutes reading · 120 minutes writing · 80 marks</strong></p><p>Choose one epic question, one material culture question and one comparative essay based on your approved pair. Respond in English. Printed English and/or bilingual dictionary permitted in the current official sample. All stimuli are original practice material. Section B rubric is indicative, not official.</p><h2>Section A — Classical expressions (40 marks attempted)</h2>${p.a.map((_,i)=>aCard(p,i,null,mode==='teacher'?'teacher':'student')).join('')}<h2 class="pagebreak">Section B — Classical perspectives (40 marks attempted)</h2>${p.b.map((_,i)=>bCard(p,i,null,mode==='teacher'?'teacher':'student')).join('')}${mode==='student'&&lines?'<h3 class="pagebreak">Selected essay response — question number: ______</h3><div class="lines" style="--h:480px"></div><div class="pagebreak lines" style="--h:650px"></div>':''}<p class="fine">Daniel Kerrison · AI-assisted development · independent resource, not endorsed by VCAA or Southport State High School.</p></div>`}
+function printHTML(s){$('print-area').innerHTML=s;window.print()}function downloadFile(content,name,mime){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type:mime}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function offlineHTML(){const clone=document.documentElement.cloneNode(true);clone.querySelector('#vce-hosted-analytics')?.remove();clone.querySelector('#app').innerHTML='';clone.querySelector('#print-area').innerHTML='';return '<!doctype html>\n'+clone.outerHTML+'\n'}
+function exportResults(){downloadFile(JSON.stringify({version:VERSION,results:data.results},null,2),'classical-studies-exam-results.json','application/json')}
+function importResults(raw){const obj=JSON.parse(raw);if(obj.version!==VERSION||!Array.isArray(obj.results))throw Error('Incompatible backup');const known=new Set(data.results.map(x=>x.id));let count=0;for(const r of obj.results){if(!r||typeof r.id!=='string'||known.has(r.id)||r.phase!=='submitted'||!Number.isFinite(r.submitted))continue;const paper=makePaper(r.paper.seed,r.paper.config,{a:r.paper.a,b:r.paper.b});if(JSON.stringify(paper.a)!==JSON.stringify(r.paper.a)||JSON.stringify(paper.b)!==JSON.stringify(r.paper.b))throw Error('Invalid paper in backup');const choice={epic:[0,1].includes(r.choice?.epic)?r.choice.epic:null,material:[2,3].includes(r.choice?.material)?r.choice.material:null,essay:Number.isInteger(r.choice?.essay)&&r.choice.essay>=0&&r.choice.essay<8&&pairEligible(paper,Math.floor(r.choice.essay/2))?r.choice.essay:null};const s={id:r.id,paper,phase:'submitted',submitted:r.submitted,created:Number(r.created)||r.submitted,choice,answers:{},marks:{},timed:!!r.timed};for(const k of selectedKeys(s)){s.answers[k.key]=String(r.answers?.[k.key]||'').slice(0,200000);if(r.marks?.[k.key]!==undefined)s.marks[k.key]=clamp(r.marks[k.key],0,k.max)}data.results.push(s);known.add(s.id);count++}data.results.sort((a,b)=>b.submitted-a.submitted);save();return count}
+function diagnostic(){const errs=[],sig=new Set();let tested=0;for(const q of A){if(q.parts.length!==4||q.parts.some((p,i)=>p.mark!==MARKS[i]||!p.q||!p.g)||!q.stimulus||q.figure&&!FIG[q.figure])errs.push(q.id)}if(new Set(A.map(x=>x.id)).size!==A.length||new Set(B.map(x=>x.id)).size!==B.length)errs.push('duplicate ID');for(const q of B)if(!q.q||!q.g||!CONCERNS.includes(q.concern))errs.push(q.id);for(let i=0;i<100;i++){const p=makePaper('diagnostic-'+i,DEFAULT());if(p.a.length!==4||p.b.length!==8||new Set(p.b).size!==8||JSON.stringify(dec(enc(p)))!==JSON.stringify(p)||p.a.some((id,j)=>Amap[id].option!==OPTIONS[j]))errs.push('paper '+i);sig.add(JSON.stringify([p.a,p.b]));tested++}return{errors:errs,sectionASets:A.length,essayPrompts:B.length,generated:tested,distinct:sig.size,total:80}}
+function doAction(action,e){const s=data.active;switch(action){case'resume':go('exam');break;case'discard':if(s&&confirm('Discard this unsaved exam? Previous results are not affected.')){data.active=null;save();go('new')}break;case'start':start();break;case'random-seed':$('seed').value=newSeed();break;case'random-teacher':$('teacher-seed').value=newSeed();break;case'pause-view':go('new');break;case'jump':$(e.dataset.target)?.scrollIntoView({behavior:'smooth'});break;case'skip':if(s&&s.phase==='reading'&&confirm('End reading time now and begin the full 120-minute writing period?')){s.phase='writing';s.readEnd=Date.now();s.writeEnd=s.readEnd+120*60000;save();render()}break;case'submit':finish();break;case'results':go('results');break;case'review':currentResult=e.dataset.id;go('review');break;case'delete-result':if(confirm('Delete this completed result?')){data.results=data.results.filter(x=>x.id!==e.dataset.id);save();renderResults()}break;case'export-results':exportResults();break;case'generate-teacher':try{const c=readSetup('teacher');preview=fromInput($('teacher-seed').value,c);data.setup=preview.config;save();renderTeacher()}catch(err){$('teacher-error').textContent=err.message}break;case'apply-overrides':try{const a=OPTIONS.map((_,i)=>$('over-a'+i).value),b=Array.from({length:8},(_,i)=>$('over-b'+i).value);preview=makePaper(preview.seed,preview.config,{a,b});$('teacher-preview').innerHTML=teacherPreview(preview)}catch(err){$('override-error').textContent=err.message}break;case'copy-code':{const x=$('set-code');x.select();if(navigator.clipboard?.writeText)navigator.clipboard.writeText(x.value).then(()=>$('copy-status').textContent='Copied.').catch(()=>$('copy-status').textContent='Selected — use Ctrl/Cmd+C.');else $('copy-status').textContent='Selected — use Ctrl/Cmd+C.';break}case'print-student':if(preview)printHTML(paperHTML(preview,'student'));break;case'print-teacher':if(preview)printHTML(paperHTML(preview,'teacher'));break;case'print-result':{const r=data.results.find(x=>x.id===currentResult);if(r)printHTML('<div class="printdoc"><h2>Classical Studies — submitted practice examination</h2>'+resultSummary(r)+[r.choice.epic,r.choice.material].filter(i=>i!==null).map(i=>aCard(r.paper,i,r,'review')).join('')+(r.choice.essay===null?'':bCard(r.paper,r.choice.essay,r,'review'))+'</div>');break}case'save-school':data.school.name=$('school-name').value.trim();data.school.color=/^#[0-9a-f]{6}$/i.test($('school-color').value)?$('school-color').value:'#345586';save();break;case'clear-logo':data.school.logo='';save();renderTeacher();break;case'download':downloadFile(offlineHTML(),'vce-classical-studies-exam.html','text/html;charset=utf-8');break;case'diagnostics':$('diag').textContent=JSON.stringify(diagnostic(),null,2);break}}
+document.addEventListener('click',e=>{const n=e.target.closest('[data-nav]');if(n){go(n.dataset.nav);return}const a=e.target.closest('[data-action]');if(a&&!a.disabled)doAction(a.dataset.action,a)});
+document.addEventListener('change',async e=>{const t=e.target,s=data.active;if(t.dataset.choice&&s){const group=t.dataset.choice,i=Number(t.value);if(group==='essay'&&!pairEligible(s.paper,Math.floor(i/2)))return;s.choice[group]=i;save();const y=window.scrollY;renderExam();window.scrollTo(0,y);updateClock()}else if(t.id==='import-results'&&t.files?.[0]){try{const n=importResults(await t.files[0].text());alert(n+' result(s) imported.');renderResults()}catch(err){alert(err.message)}}else if(t.id==='school-logo'&&t.files?.[0]){const f=t.files[0];if(!['image/png','image/jpeg','image/webp'].includes(f.type)||f.size>500000){alert('Use a PNG, JPEG or WebP under 500 KB.');return}const reader=new FileReader();reader.onload=()=>{data.school.logo=String(reader.result);save();renderTeacher()};reader.readAsDataURL(f)}});
+document.addEventListener('input',e=>{const t=e.target,s=data.active;if(t.dataset.answer&&s&&s.phase==='writing'){s.answers[t.dataset.answer]=t.value;save();if($('completion'))$('completion').textContent=chosenCount(s)+'/3 choices · '+stats(s).answered+'/9 responses';if(t.dataset.answer.startsWith('B')&&$('essaywords'))$('essaywords').textContent=wordCount(t.value)+' words'}else if(t.dataset.score&&screen==='review'){const r=data.results.find(x=>x.id===currentResult);if(!r)return;if(t.value==='')delete r.marks[t.dataset.score];else{const n=clamp(t.value,0,+t.dataset.max);r.marks[t.dataset.score]=n;if(+t.value!==n)t.value=n}save();$('summary').innerHTML=resultSummary(r)}});
+// Public diagnostics provide deterministic testing of exactly this artifact, not remote services.
+window.ClassicalExam={bank:BANK,makePaper,encode:enc,decode:dec,diagnostic,stats,selectedKeys,defaultConfig:DEFAULT,offlineHTML,getState:()=>JSON.parse(JSON.stringify(data)),version:VERSION,storageKey:KEY};if(data.active)screen='exam';render();save();setInterval(updateClock,500);window.addEventListener('focus',updateClock);
+})();
+</script></body></html>
