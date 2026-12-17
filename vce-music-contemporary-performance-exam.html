@@ -56,7 +56,7 @@
 <label class="check"><input type="checkbox" data-perf="majority"> More than 50% of my program uses the nominated principal instrument.</label>
 <label class="check"><input type="checkbox" data-perf="reimagined"> My program includes a reimagined work.</label>
 <label class="check"><input type="checkbox" data-perf="australian"> My program includes a post-1990 Australian work, different from the reimagined work.</label>
-<label class="check"><input type="checkbox" data-perf="ensemble"> The total number of other performers across the program is within the current limit.</label>
+<label class="check"><input type="checkbox" data-perf="ensemble"> The total number of performers across the whole program is no more than eight.</label>
 <label class="field" for="perfInstrument">Principal instrument</label><input type="text" id="perfInstrument" placeholder="Your nominated instrument or voice">
 <label class="field" for="perfGoal">Next rehearsal goal</label><textarea id="perfGoal" placeholder="Name one specific technical or expressive goal and how you will check progress."></textarea>
 <div class="actions"><button class="btn primary" id="savePerformance">Save rehearsal notes</button><span class="status" id="perfStatus" role="status"></span></div></div>
@@ -120,7 +120,7 @@ function scales(){return[
 function makePaper(raw){
  const seed=normalSeed(raw),r=rng('MCP-EXAM-v1:'+seed),root=60+choose(r,[0,2,4,5,7,9,10]),rootLabel=noteName(root),bpm=choose(r,[84,92,100,108,116]),created=Date.now();
  const motif=[root,root+2,root+4,root+7,root,root+2,root+5,root+9];
- const q1clip={kind:'phrase',notes:motif,durations:[1,1,1,1,1,1,1,1],bpm:bpm,wave:'triangle',gate:.82,volume:.12,bass:[root-12,root-12,root-17,root-12],changeAt:4,dynamic:[.6,.7,.75,.8,.72,.84,1,.95]};
+ const q1clip={kind:'phrase',notes:motif,durations:[1,1,1,1,1,1,1,1],bpm:bpm,wave:'triangle',gate:.82,gates:[.96,.96,.96,.96,.55,.5,.45,.4],volume:.12,bass:[root-12,root-12,root-17,root-12],changeAt:4,dynamic:[.6,.7,.75,.8,.72,.84,1,.95]};
  const q1={id:'A1',section:'A',number:1,marks:8,title:'Listening and interpretation',prompt:'Listen to the original excerpt. (a) Describe one way a musical idea is repeated and one way it is varied. (4 marks) (b) Explain how articulation and dynamics shape the phrase character. Use audible evidence. (4 marks)',plays:[{id:'a1',label:'Play excerpt',max:4,audio:q1clip}],guide:{model:'The four-note idea returns at the start of the second phrase. Its ending changes: the final notes rise beyond the first phrase’s ending. The second phrase grows louder and uses shorter note lengths, creating a more emphatic close. A strong answer names the audible features and explains their effect.',criteria:[[2,'Identify a feature that repeats accurately.'],[2,'Identify a specific variation with evidence from the phrase.'],[2,'Describe the articulation and/or dynamic shaping accurately.'],[2,'Explain the effect of those choices using relevant vocabulary.']]}};
  const q2base=[root+7,root+9,root+11,root+14,root+11,root+9,root+7,root+4];
  const q2a={kind:'phrase',notes:q2base,durations:[1,1,1,1,1,1,1,1],bpm:84,wave:'sine',gate:.96,volume:.1,bass:[root-12,root-12,root-17,root-12],dynamic:[.72,.74,.76,.8,.77,.75,.7,.65]};
@@ -150,8 +150,8 @@ function makePaper(raw){
  const spelling=shuffle(r,chordBank).slice(0,4);
  const q8={id:'B8',section:'B',number:8,marks:4,title:'Chord spelling',prompt:'Write the letter names of every note in each chord, including the bass note. Use the given chord name and keep notes in root-position order.',visual:'<ol>'+spelling.map(x=>'<li>'+esc(x.name)+'</li>').join('')+'</ol>',guide:{model:spelling.map((x,i)=>(i+1)+'. '+x.notes.join(' ')).join('; ')+'. Award one mark for each chord with all notes correct.',criteria:[[4,'One mark for each chord spelled completely and correctly.']]}};
  const patterns=[
-[1,0,1,0,1,0,1,0],[1,0,0,1,1,0,0,1],[1,1,0,1,1,1,0,1],
-[1,0,1,1,0,1,0,1],[1,1,1,0,1,0,1,0],[1,0,0,1,1,1,0,1]];
+[1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0],[1,0,0,1,1,0,0,1,1,0,0,1,1,0,0,1],[1,1,0,1,1,1,0,1,1,1,0,1,1,1,0,1],
+[1,0,1,1,0,1,0,1,1,0,1,1,0,1,0,1],[1,1,1,0,1,0,1,0,1,1,1,0,1,0,1,0],[1,0,0,1,1,1,0,1,1,0,0,1,1,1,0,1]];
  const opts=shuffle(r,patterns).slice(0,6),sequence=shuffle(r,opts).slice(0,4),letters=['A','B','C','D','E','F'],patternByLetter={};
  opts.forEach((p,i)=>patternByLetter[letters[i]]=p);
  const rhythmOptions='<table class="pattern-table"><tr><th>Fragment</th><th>1 &amp; 2 &amp; 3 &amp; 4 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp;</th></tr>'+letters.map((l,i)=>'<tr><th>'+l+'</th><td class="sequence">'+opts[i].map(x=>x?'x':'·').join(' ')+'</td></tr>').join('')+'</table>';
@@ -201,7 +201,7 @@ function tone(ctx,midi,start,duration,wave,volume,pan){let o=ctx.createOscillato
 function chord(ctx,notes,start,duration,vol){notes.forEach((n,i)=>tone(ctx,n,start,duration,i%2?'sine':'triangle',vol||.055,(i-(notes.length-1)/2)*.18))}
 function playPhrase(ctx,cfg,start){
  let beat=60/(cfg.bpm||100),elapsed=0;
- cfg.notes.forEach((n,i)=>{let d=(cfg.durations&&cfg.durations[i])||1,when=start+elapsed*beat,gate=cfg.gate||.8,vol=(cfg.volume||.1)*(cfg.dynamic&&cfg.dynamic[i]||1);tone(ctx,n,when,d*beat*gate,cfg.wave||'triangle',vol,0);if(cfg.chordal&&i%2===0)chord(ctx,[n-12,n-5,n],when,d*beat*.72,.025);elapsed+=d});
+ cfg.notes.forEach((n,i)=>{let d=(cfg.durations&&cfg.durations[i])||1,when=start+elapsed*beat,gate=(cfg.gates&&cfg.gates[i])||cfg.gate||.8,vol=(cfg.volume||.1)*(cfg.dynamic&&cfg.dynamic[i]||1);tone(ctx,n,when,d*beat*gate,cfg.wave||'triangle',vol,0);if(cfg.chordal&&i%2===0)chord(ctx,[n-12,n-5,n],when,d*beat*.72,.025);elapsed+=d});
  if(cfg.bass){let step=elapsed*beat/Math.max(1,cfg.bass.length);cfg.bass.forEach((n,i)=>tone(ctx,n,start+i*step,step*.84,'sine',.035,-.25))}
 }
 function playAudioConfig(cfg){
@@ -213,7 +213,7 @@ function playAudioConfig(cfg){
  if(cfg.kind==='melody'){cfg.notes.forEach((n,i)=>tone(ctx,n,start+(cfg.starts[i]||0)*beat,(cfg.durations[i]||.38)*beat,cfg.wave||'triangle',cfg.volume||.12));end=start+4.5*beat}
  if(cfg.kind==='chords'){cfg.items.forEach((it,i)=>{let t=start+i*1.55*beat,ns=it.steps.map(x=>it.root+x);chord(ctx,ns,t,.72*beat,.065);ns.forEach((n,j)=>tone(ctx,n,t+.78*beat+j*.13*beat,.12*beat,'sine',.045))});end=start+cfg.items.length*1.55*beat+1}
  if(cfg.kind==='progression'){const roots={I:0,ii:2,iii:4,IV:5,V:7,vi:9,'vii°':11};cfg.items.forEach((roman,i)=>{let d=roots[roman]||0,minor=['ii','iii','vi'].includes(roman),notes=[cfg.root+d,cfg.root+d+(minor?3:4),cfg.root+d+7];chord(ctx,notes,start+i*beat,beat*.8,.055)});end=start+cfg.items.length*beat+1}
- if(cfg.kind==='drumSequence'){let t=start;cfg.items.forEach(p=>{p.forEach((hit,i)=>{if(hit){let when=t+i*.5*beat,src=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),g=ctx.createGain();src.buffer=makeNoiseBuffer(ctx);filter.type='highpass';filter.frequency.value=6000;g.gain.setValueAtTime(.0001,when);g.gain.linearRampToValueAtTime(.065,when+.002);g.gain.exponentialRampToValueAtTime(.0001,when+.05);src.connect(filter);filter.connect(g);g.connect(ctx.destination);src.start(when)}});t+=4*beat});end=t+1}
+ if(cfg.kind==='drumSequence'){let t=start;cfg.items.forEach(p=>{p.forEach((hit,i)=>{if(hit){let when=t+i*.5*beat,src=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),g=ctx.createGain();src.buffer=makeNoiseBuffer(ctx);filter.type='highpass';filter.frequency.value=6000;g.gain.setValueAtTime(.0001,when);g.gain.linearRampToValueAtTime(.065,when+.002);g.gain.exponentialRampToValueAtTime(.0001,when+.05);src.connect(filter);filter.connect(g);g.connect(ctx.destination);src.start(when)}});t+=8*beat});end=t+1}
  if(cfg.kind==='rhythm'){cfg.pattern.forEach((hit,i)=>{if(hit)tone(ctx,72,start+i*.5*beat,.16*beat,'sine',.12)});end=start+8*beat+1}
  setTimeout(()=>{try{ctx.close()}catch(e){}},Math.max(2500,(end-ctx.currentTime)*1000))
 }
