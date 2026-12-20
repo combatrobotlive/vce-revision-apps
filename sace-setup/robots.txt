@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://combatrobotlive.github.io/sace-revision-apps/sitemap.xml
